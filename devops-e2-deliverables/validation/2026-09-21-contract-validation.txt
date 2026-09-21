@@ -1,0 +1,19 @@
+DevOps E2 contract validation record
+Date: 2026-09-21
+Pair: A10-B10
+Environment: Windows NT 10.0.26200.0
+PowerShell: 7.6.6
+Git: 2.42.0.windows.2
+Command: .\validate.ps1
+
+PASS valid/draft.request.json
+PASS valid/full-check.request.json
+PASS valid/incremental-check.request.json
+PASS valid/repair.request.json
+PASS invalid/incremental-baseline-mismatch.request.json: rejected as expected
+PASS invalid/incremental-missing-baseline.request.json: rejected as expected
+PASS invalid/repair-redundant.request.json: rejected as expected
+PASS invalid/unknown-job-type.request.json: rejected as expected
+
+8/8 checks passed
+

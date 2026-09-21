@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "job_id": "job-full-001",
+  "trace_id": "trace-a10-b10-demo01",
+  "job_type": "FULL_CHECK",
+  "status": "SUCCEEDED",
+  "execution": {
+    "started_at": "2026-09-20T14:31:00Z",
+    "finished_at": "2026-09-20T14:34:20Z",
+    "exit_code": 0
+  },
+  "output": {
+    "repository_commit": "1111111111111111111111111111111111111111",
+    "configuration_id": "gcc-debug",
+    "artifacts": [
+      {
+        "artifact_id": "graph-001",
+        "type": "ACTUAL_GRAPH",
+        "uri": "artifact://a10-b10/job-full-001/actual-graph.json",
+        "media_type": "application/json",
+        "producer_job_id": "job-full-001"
+      },
+      {
+        "artifact_id": "report-001",
+        "type": "ERROR_REPORT",
+        "uri": "artifact://a10-b10/job-full-001/error-report.json",
+        "media_type": "application/json",
+        "producer_job_id": "job-full-001"
+      }
+    ],
+    "summary": {
+      "missing_count": 1,
+      "redundant_count": 0
+    }
+  },
+  "error": null
+}

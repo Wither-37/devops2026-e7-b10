@@ -1,0 +1,22 @@
+{
+  "schema_version": "0.1.0",
+  "trace_id": "trace-a10-b10-demo01",
+  "job_type": "REPAIR",
+  "input": {
+    "repository": {
+      "url": "https://github.com/example/tiny-c-project.git",
+      "commit": "2222222222222222222222222222222222222222",
+      "project_root": "."
+    },
+    "environment": {
+      "image_ref": "a10-b10/tiny-c-project:1111111",
+      "configuration_id": "gcc-debug"
+    },
+    "makefile_path": "Makefile",
+    "error_report_uri": "artifact://a10-b10/job-incremental-001/md-report.json",
+    "report_type": "MISSING",
+    "build_command": "make clean && make -j2",
+    "verify_command": "make test && echecker --commit 2222222222222222222222222222222222222222",
+    "timeout_seconds": 1800
+  }
+}

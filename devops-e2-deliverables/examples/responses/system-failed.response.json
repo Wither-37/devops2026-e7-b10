@@ -1,0 +1,19 @@
+{
+  "schema_version": "0.1.0",
+  "job_id": "job-draft-002",
+  "trace_id": "trace-a10-b10-demo02",
+  "job_type": "DRAFT",
+  "status": "FAILED",
+  "execution": {
+    "started_at": "2026-09-20T15:00:00Z",
+    "finished_at": "2026-09-20T15:02:10Z",
+    "exit_code": 1
+  },
+  "output": null,
+  "error": {
+    "code": "ENV_3002",
+    "message": "docker image build failed",
+    "retryable": false,
+    "details_uri": "artifact://a10-b10/job-draft-002/build.log"
+  }
+}

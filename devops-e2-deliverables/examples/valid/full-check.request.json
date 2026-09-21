@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.1.0",
+  "trace_id": "trace-a10-b10-demo01",
+  "job_type": "FULL_CHECK",
+  "input": {
+    "repository": {
+      "url": "https://github.com/example/tiny-c-project.git",
+      "commit": "1111111111111111111111111111111111111111",
+      "project_root": "."
+    },
+    "environment": {
+      "image_ref": "a10-b10/tiny-c-project:1111111",
+      "configuration_id": "gcc-debug"
+    },
+    "clean_build_command": "make clean && make -j2",
+    "timeout_seconds": 1800
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://git.nju.edu.cn/devops2026/devops2026/-/raw/main/devops-e2-deliverables/schema/task.schema.json",
+  "title": "DevOps E2 Job Creation Request",
+  "type": "object",
+  "required": ["schema_version", "trace_id", "job_type", "input"],
+  "properties": {
+    "schema_version": { "const": "0.1.0" },
+    "trace_id": { "type": "string", "minLength": 1 },
+    "job_type": {
+      "enum": ["DRAFT", "FULL_CHECK", "INCREMENTAL_CHECK", "REPAIR"]
+    },
+    "input": { "type": "object" }
+  },
+  "additionalProperties": false,
+  "oneOf": [
+    {
+      "properties": {
+        "job_type": { "const": "DRAFT" },
+        "input": { "$ref": "#/$defs/draftInput" }
+      }
+    },
+    {
+      "properties": {
+        "job_type": { "const": "FULL_CHECK" },
+        "input": { "$ref": "#/$defs/fullCheckInput" }
+      }
+    },
+    {
+      "properties": {
+        "job_type": { "const": "INCREMENTAL_CHECK" },
+        "input": { "$ref": "#/$defs/incrementalCheckInput" }
+      }
+    },
+    {
+      "properties": {
+        "job_type": { "const": "REPAIR" },
+        "input": { "$ref": "#/$defs/repairInput" }
+      }
+    }
+  ],
+  "$defs": {
+    "gitSha": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "artifactUri": {
+      "type": "string",
+      "pattern": "^artifact://[^/]+/[^/]+/.+$"
+    },
+    "repository": {
+      "type": "object",
+      "required": ["url", "commit"],
+      "properties": {
+        "url": { "type": "string", "minLength": 1 },
+        "commit": { "$ref": "#/$defs/gitSha" },
+        "project_root": { "type": "string", "minLength": 1 }
+      },
+      "additionalProperties": false
+    },
+    "environment": {
+      "type": "object",
+      "required": ["image_ref", "configuration_id"],
+      "properties": {
+        "image_ref": { "type": "string", "minLength": 1 },
+        "configuration_id": { "type": "string", "minLength": 1 }
+      },
+      "additionalProperties": false
+    },
+    "draftInput": {
+      "type": "object",
+      "required": ["repository", "build", "max_iterations", "timeout_seconds"],
+      "properties": {
+        "repository": { "$ref": "#/$defs/repository" },
+        "build": {
+          "type": "object",
+          "required": ["command", "verify_command"],
+          "properties": {
+            "command": { "type": "string", "minLength": 1 },
+            "verify_command": { "type": "string", "minLength": 1 }
+          },
+          "additionalProperties": false
+        },
+        "max_iterations": { "type": "integer", "minimum": 1, "maximum": 20 },
+        "timeout_seconds": { "type": "integer", "minimum": 60, "maximum": 7200 }
+      },
+      "additionalProperties": false
+    },
+    "fullCheckInput": {
+      "type": "object",
+      "required": ["repository", "environment", "clean_build_command"],
+      "properties": {
+        "repository": { "$ref": "#/$defs/repository" },
+        "environment": { "$ref": "#/$defs/environment" },
+        "clean_build_command": { "type": "string", "minLength": 1 },
+        "timeout_seconds": { "type": "integer", "minimum": 60, "maximum": 7200 }
+      },
+      "additionalProperties": false
+    },
+    "baseline": {
+      "type": "object",
+      "required": ["actual_graph_uri", "commit", "configuration_id"],
+      "properties": {
+        "actual_graph_uri": { "$ref": "#/$defs/artifactUri" },
+        "commit": { "$ref": "#/$defs/gitSha" },
+        "configuration_id": { "type": "string", "minLength": 1 }
+      },
+      "additionalProperties": false
+    },
+    "incrementalCheckInput": {
+      "type": "object",
+      "required": ["repository", "environment", "base_commit", "baseline", "build_command"],
+      "properties": {
+        "repository": { "$ref": "#/$defs/repository" },
+        "environment": { "$ref": "#/$defs/environment" },
+        "base_commit": { "$ref": "#/$defs/gitSha" },
+        "baseline": { "$ref": "#/$defs/baseline" },
+        "build_command": { "type": "string", "minLength": 1 },
+        "timeout_seconds": { "type": "integer", "minimum": 60, "maximum": 7200 }
+      },
+      "additionalProperties": false
+    },
+    "repairInput": {
+      "type": "object",
+      "required": ["repository", "environment", "makefile_path", "error_report_uri", "report_type", "build_command", "verify_command"],
+      "properties": {
+        "repository": { "$ref": "#/$defs/repository" },
+        "environment": { "$ref": "#/$defs/environment" },
+        "makefile_path": { "type": "string", "minLength": 1 },
+        "error_report_uri": { "$ref": "#/$defs/artifactUri" },
+        "report_type": { "const": "MISSING" },
+        "build_command": { "type": "string", "minLength": 1 },
+        "verify_command": { "type": "string", "minLength": 1 },
+        "timeout_seconds": { "type": "integer", "minimum": 60, "maximum": 7200 }
+      },
+      "additionalProperties": false
+    }
+  }
+}

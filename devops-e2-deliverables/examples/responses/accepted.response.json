@@ -1,0 +1,8 @@
+{
+  "schema_version": "0.1.0",
+  "job_id": "job-full-001",
+  "trace_id": "trace-a10-b10-demo01",
+  "job_type": "FULL_CHECK",
+  "status": "QUEUED",
+  "created_at": "2026-09-20T14:30:00Z"
+}

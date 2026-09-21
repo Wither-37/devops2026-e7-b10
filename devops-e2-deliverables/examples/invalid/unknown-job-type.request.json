@@ -1,0 +1,6 @@
+{
+  "schema_version": "0.1.0",
+  "trace_id": "trace-a10-b10-invalid01",
+  "job_type": "ABC",
+  "input": {}
+}
