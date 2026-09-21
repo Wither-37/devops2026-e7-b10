@@ -12,14 +12,14 @@
 
 | 成员 | 建议 Issue 标题 | 建议分支 | 主要文件 |
 | --- | --- | --- | --- |
-| 陆俊达（A1） | `[E2][A1] 评审统一 Job 模型和版本策略` | `e2/a1-job-model` | `schema/task.schema.json`、ADR |
-| 陈夏桢（A2） | `[E2][A2] 评审 BuildChecker 全量检测契约` | `e2/a2-full-check` | FULL_CHECK 请求与响应样例 |
-| 张靖宇（A3） | `[E2][A3] 评审 EChecker baseline 约束` | `e2/a3-incremental-check` | INCREMENTAL_CHECK 与非法样例 |
-| 曾杨洋（A4） | `[E2][A4] 复核契约校验和运行记录` | `e2/a4-contract-tests` | 校验脚本、验证记录 |
-| 苗子轩（B1） | `[E2][B1] 评审 DRAFT 输入输出契约` | `e2/b1-draft-contract` | DRAFT 请求和产物说明 |
-| 韩笑（B2） | `[E2][B2] 调研首个 C/Make 实验项目` | `e2/b2-project-candidates` | 候选项目与选择标准 |
-| 吴雨泽（B3） | `[E2][B3] 评审 MDFixer 修复契约` | `e2/b3-repair-contract` | REPAIR 请求、Patch 与拒绝规则 |
-| 茶子奕（B4） | `[E2][B4] 评审产物 URI 和错误码` | `e2/b4-artifact-protocol` | 接口契约、失败响应、ADR |
+| 陆俊达 | `[E2] 评审统一 Job 模型和版本策略` | `e2/lujunda-job-model` | `schema/task.schema.json`、ADR |
+| 陈夏桢 | `[E2] 评审 BuildChecker 全量检测契约` | `e2/chenxiazhen-full-check` | FULL_CHECK 请求与响应样例 |
+| 张靖宇 | `[E2] 评审 EChecker baseline 约束` | `e2/zhangjingyu-incremental-check` | INCREMENTAL_CHECK 与非法样例 |
+| 曾杨洋 | `[E2] 复核契约校验和运行记录` | `e2/zengyangyang-contract-tests` | 校验脚本、验证记录 |
+| 苗子轩 | `[E2] 评审 DRAFT 输入输出契约` | `e2/miaozixuan-draft-contract` | DRAFT 请求和产物说明 |
+| 韩笑 | `[E2] 调研首个 C/Make 实验项目` | `e2/hanxiao-project-candidates` | 候选项目与选择标准 |
+| 吴雨泽 | `[E2] 评审 MDFixer 修复契约` | `e2/wuyuze-repair-contract` | REPAIR 请求、Patch 与拒绝规则 |
+| 茶子奕 | `[E2] 评审产物 URI 和错误码` | `e2/chaziyi-artifact-protocol` | 接口契约、失败响应、ADR |
 
 ## 每个人的工作要求
 
@@ -49,4 +49,3 @@ docs(e2): record A10-B10 artifact URI decision
 未完成项：
 希望评审人重点检查：
 ```
-
