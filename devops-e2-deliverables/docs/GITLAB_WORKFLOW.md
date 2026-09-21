@@ -6,24 +6,24 @@
 - 默认分支：`main`
 - 配对组：A10-B10
 
-`main` 保存已评审内容。每位成员使用自己的 Issue、分支和 Merge Request，避免八个人的工作集中在一个提交中。
+`main` 保存已评审内容。工作采用待办池模式，成员按时间和兴趣认领 Issue，通过个人分支和 Merge Request 留下实际贡献。
 
-## 首轮 Issue 与分支
+## 待办池
 
-| 成员 | 建议 Issue 标题 | 建议分支 | 主要文件 |
+| 建议 Issue 标题 | 主要产物 | 验收方式 | 状态 |
 | --- | --- | --- | --- |
-| 陆俊达 | `[E2] 评审统一 Job 模型和版本策略` | `e2/lujunda-job-model` | `schema/task.schema.json`、ADR |
-| 陈夏桢 | `[E2] 评审 BuildChecker 全量检测契约` | `e2/chenxiazhen-full-check` | FULL_CHECK 请求与响应样例 |
-| 张靖宇 | `[E2] 评审 EChecker baseline 约束` | `e2/zhangjingyu-incremental-check` | INCREMENTAL_CHECK 与非法样例 |
-| 曾杨洋 | `[E2] 复核契约校验和运行记录` | `e2/zengyangyang-contract-tests` | 校验脚本、验证记录 |
-| 苗子轩 | `[E2] 评审 DRAFT 输入输出契约` | `e2/miaozixuan-draft-contract` | DRAFT 请求和产物说明 |
-| 韩笑 | `[E2] 调研首个 C/Make 实验项目` | `e2/hanxiao-project-candidates` | 候选项目与选择标准 |
-| 吴雨泽 | `[E2] 评审 MDFixer 修复契约` | `e2/wuyuze-repair-contract` | REPAIR 请求、Patch 与拒绝规则 |
-| 茶子奕 | `[E2] 评审产物 URI 和错误码` | `e2/chaziyi-artifact-protocol` | 接口契约、失败响应、ADR |
+| `[E2] 评审统一 Job 模型和版本策略` | `schema/task.schema.json`、ADR | Schema 可校验，版本变化规则明确 | 待认领 |
+| `[E2] 评审 BuildChecker 全量检测契约` | FULL_CHECK 请求与响应样例 | 输出包含图、MD/RD 和日志引用 | 待认领 |
+| `[E2] 评审 EChecker baseline 约束` | INCREMENTAL_CHECK 与非法样例 | 缺失或不匹配 baseline 被拒绝 | 待认领 |
+| `[E2] 复核契约校验和运行记录` | 校验脚本、验证记录 | 独立运行并记录结果 | 待认领 |
+| `[E2] 评审 DRAFT 输入输出契约` | DRAFT 请求和产物说明 | 构建与验证成功判据明确 | 待认领 |
+| `[E2] 调研首个 C/Make 实验项目` | 候选项目与选择标准 | 至少比较两个可构建项目 | 待认领 |
+| `[E2] 评审 MDFixer 修复契约` | REPAIR 请求、Patch 与拒绝规则 | 只消费 MD，失败候选不接受 | 待认领 |
+| `[E2] 评审产物 URI 和错误码` | 接口契约、失败响应、ADR | 双方能定位和读取产物 | 待认领 |
 
 ## 每个人的工作要求
 
-1. 从自己的 Issue 开始，并在描述中写明产物和验收方法。
+1. 从待办池认领 Issue，把自己设为 Assignee，并在描述中写明产物和验收方法。
 2. 从最新 `main` 创建个人分支。
 3. 至少完成一次有意义的文件修改，不用为了产生提交而修改无关空格。
 4. 运行 `validate.ps1`，把结果写入 MR 描述。
