@@ -29,7 +29,7 @@
 
 | 日期 | 成员 | Issue | 提交 SHA | 文件/内容 | 验证命令与结果 | 评审人 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 待填写 | 陆俊达 |  |  |  |  |  |
+| 2026-09-22 | 陆俊达 | Issue 待建，链接待补 | `7e7762c16978f4f5e3ff9c614075bde41a393885` | E2-07 独立复核：`validation/lujunda-2026-09-22.txt`（Windows/Python 3.12.6 环境差异说明）；E3-01 候选调研初稿：`experiment/candidates.md`（含上游真实 MD 候选核对） | `python devops-e2-deliverables/validate.py`：`9/9 checks passed` | 待 B10 成员评审 |
 | 待填写 | 陈夏桢 |  |  |  |  |  |
 | 待填写 | 张靖宇 |  |  |  |  |  |
 | 待填写 | 苗子轩 |  |  |  |  |  |
