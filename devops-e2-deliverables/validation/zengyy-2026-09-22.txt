@@ -9,12 +9,12 @@ Name: jsonschema
 Version: 4.26.0
 Summary: An implementation of JSON Schema validation for Python
 Home-page: https://github.com/python-jsonschema/jsonschema
-Author: 
+Author:
 Author-email: Julian Berman <Julian+jsonschema@GrayVines.com>
 License-Expression: MIT
 Location: /private/tmp/e2-validation-venv/lib/python3.13/site-packages
 Requires: attrs, jsonschema-specifications, referencing, rpds-py
-Required-by: 
+Required-by:
 
 WARNING: The directory '/Users/zengyy/Library/Caches/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
 

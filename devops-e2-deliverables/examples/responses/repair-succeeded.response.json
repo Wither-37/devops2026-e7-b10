@@ -21,7 +21,7 @@
         "producer_job_id": "job-repair-001",
         "commit": "2222222222222222222222222222222222222222",
         "configuration_id": "gcc-debug",
-        "sha256": "f3b20c29b811244d507627674566f74b99157921f39ba89c61b137efd912ab9c"
+        "sha256": "66e1d85533d1225a5b30710a0d69f079ba2ac31d0a5e9e33450f6ca59ffbd0fd"
       },
       {
         "artifact_id": "job-repair-001-repair_report",
