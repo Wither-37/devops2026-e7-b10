@@ -38,6 +38,30 @@
 - 计划命令：Windows 运行 `pwsh -File .\validate.ps1`；CI 可运行 `python validate.py`。
 - 实际结果：2026-09-20 在 PowerShell 7 运行 `pwsh -File .\validate.ps1`，4 个合法样例通过，4 个非法样例均按预期拒绝，结果为 `8/8 checks passed`。当前捆绑 Python 未安装 `jsonschema`，因此只完成了 `validate.py` 语法检查；CI 使用前需安装该依赖。
 
+## 记录 002：A10 成员评审/复核文档与 E3 候选调研起草
+
+- 日期：2026-09-22
+- 工具/模型：Claude Code
+- 任务：起草 A10 的 E2-07 独立复核记录、三份契约评审初稿（陆俊达、陈夏桢、张靖宇署名文档）与 E3 候选项目调研初稿。
+- 提示摘要：按课程 PPT 的 A 组任务与仓库待办池产出可评审初稿；命令须真实执行，结论可独立复核；不代其他成员创建提交或证据。
+
+### AI 建议
+
+- Windows 无 PowerShell 7 时用 `validate.py` 做独立复核，并记录环境差异（`Test-Json` 仅 PowerShell 7 可用）。
+- 基线一致性属脚本级语义校验，建议契约补充"服务端必查清单"；基线图的 sha256 校验建议改为强制。
+- E3 候选首选 hiredis（多编译单元 + 手写依赖行，已核对上游 `read.o` 未声明 `ffc.h` 的真实 MD 候选），备选 sds。
+
+### 人工采纳、修改或拒绝
+
+- 采纳：校验记录中的命令均由陆俊达本机实际执行；评审初稿顶部标注"初稿（按 A10_WORK_PLAN.md 分工准备，定稿以评审确认为准）"。
+- 修改：E3 调研只记录已验证事实（gitee 镜像克隆核对、本机 gcc 编译 sds 通过），未验证项明确标注"待验证"。
+- 拒绝：不代其他成员创建提交或证据；评审文档按 A10_WORK_PLAN.md 的固定主责署名，定稿以评审确认为准。
+
+### 验证
+
+- 关联文件：`validation/lujunda-2026-09-22.txt`、`docs/reviews/lujunda-buildchecker-review.md`、`docs/reviews/chenxiazhen-echecker-review.md`、`docs/reviews/zhangjingyu-adr-review.md`、`experiment/candidates.md`；另整合 `.gitattributes`（产物哈希按 LF 字节校验）与 `docs/A10_WORK_PLAN.md`。
+- 实际结果：`python devops-e2-deliverables/validate.py` → `9/9 checks passed`；`python devops-e2-deliverables/validate_artifacts.py` → `4/4 success responses passed; 17 artifact mappings resolved`（Windows 10，Python 3.12.6，jsonschema 4.26.0）。
+
 ## 后续记录模板
 
 ```text
@@ -51,7 +75,7 @@ AI 建议：
 验证命令与结果：
 ```
 
-## 记录 002：既有交付包对照与补充
+## 记录 003：既有交付包对照与补充
 
 - 日期：2026-09-22；工具：Codex。
 - 用户要求：参考已有 E2 交付包，补充当前仓库、贡献记录并提交 Git。

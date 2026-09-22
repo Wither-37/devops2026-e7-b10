@@ -15,6 +15,17 @@
 | 吴雨泽 | B10 |
 | 茶子奕 | B10 |
 
+## A10 固定主责
+
+A10 四人的主责、依赖顺序与完成标准见 [A10_WORK_PLAN.md](A10_WORK_PLAN.md)：
+
+| 成员 | 主责产物 |
+| --- | --- |
+| 陆俊达 | 统一 Job 模型与 BuildChecker 全量契约（E2-01/E2-03） |
+| 陈夏桢 | EChecker baseline 与增量输出（E2-04） |
+| 张靖宇 | 接口交接、错误码与 ADR（E2-06） |
+| 曾杨洋 | 契约验证与提交整合（E2-07/E2-08） |
+
 ## 待办认领规则
 
 - 所有任务统一列入 `BACKLOG.md` 和 GitLab Issues，不预先固定到个人。
@@ -29,7 +40,8 @@
 
 | 日期 | 成员 | Issue | 提交 SHA | 文件/内容 | 验证命令与结果 | 评审人 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 待填写 | 陆俊达 |  |  |  |  |  |
+| 2026-09-22 | 陆俊达 | Issue 待建，链接待补 | `7e7762c16978f4f5e3ff9c614075bde41a393885` | E2-07 独立复核：`validation/lujunda-2026-09-22.txt`（Windows/Python 3.12.6 环境差异说明）；E3-01 候选调研初稿：`experiment/candidates.md`（含上游真实 MD 候选核对） | `python devops-e2-deliverables/validate.py`：`9/9 checks passed` | 待 B10 成员评审 |
+| 2026-09-22 | 陆俊达 | Issue 待建，链接待补 | `2ba9b3e25a4dfb11820d15ac8971bef9661e2298` | E2 整合：引入 [A10_WORK_PLAN.md](A10_WORK_PLAN.md) 四人固定主责与 `.gitattributes`（修复 Windows 检出后产物 SHA-256 不匹配，17 个映射恢复可校验）；三份契约评审初稿按主责归位（陆俊达/陈夏桢/张靖宇署名）；BACKLOG、ADR、GITLAB_WORKFLOW、SUBMISSION、AI_USAGE 同步对齐 | `python devops-e2-deliverables/validate.py`：`9/9 checks passed`；`python devops-e2-deliverables/validate_artifacts.py`：`4/4`，17 个产物映射可解析 | 待 B10 成员评审 |
 | 待填写 | 陈夏桢 |  |  |  |  |  |
 | 待填写 | 张靖宇 |  |  |  |  |  |
 | 待填写 | 苗子轩 |  |  |  |  |  |

@@ -1,0 +1,51 @@
+E2 契约校验独立复核记录（E2-07）
+日期：2026-09-22
+成员：陆俊达（A10）
+系统：Windows 10.0.26200（win32）
+Git：2.37.0.windows.1
+Python：3.12.6
+依赖：jsonschema 4.26.0
+范围：请求契约校验（validate.py）与产物映射校验（validate_artifacts.py）的独立复核；非真实工具运行，未部署 HTTP 服务。
+环境差异说明：本机未安装 PowerShell 7，validate.ps1 依赖的 Test-Json 命令在系统自带的
+Windows PowerShell 5.1 中不存在，因此沿用 AI_USAGE 记录 001 的做法改用 validate.py。
+如需在 Windows 自带环境运行 PowerShell 版脚本，需先安装 PowerShell 7 或降级脚本写法。
+
+$ python --version
+Python 3.12.6
+
+$ python -m pip show jsonschema
+Name: jsonschema
+Version: 4.26.0
+
+$ python devops-e2-deliverables/validate.py
+PASS valid/draft.request.json
+PASS valid/full-check.request.json
+PASS valid/incremental-check.request.json
+PASS valid/repair.request.json
+PASS invalid/incremental-baseline-mismatch.request.json: rejected as expected
+PASS invalid/incremental-configuration-mismatch.request.json: rejected as expected
+PASS invalid/incremental-missing-baseline.request.json: rejected as expected
+PASS invalid/repair-redundant.request.json: rejected as expected
+PASS invalid/unknown-job-type.request.json: rejected as expected
+
+9/9 checks passed
+
+$ python devops-e2-deliverables/validate_artifacts.py
+PASS response/draft-succeeded.response.json
+PASS response/full-check-succeeded.response.json
+PASS response/incremental-check-succeeded.response.json
+PASS response/repair-succeeded.response.json
+
+4/4 success responses passed; 17 artifact mappings resolved and all
+request/response URI references resolved
+
+跨平台说明：首次运行 validate_artifacts.py 时 17 个产物 SHA-256 全部不匹配。
+原因是 Windows 的 core.autocrlf=true 在检出时把 Git 中的 LF 字节改写为 CRLF，
+而映射文件记录的是 Git blob 的 LF 哈希。仓库新增 .gitattributes
+（artifact-fixtures/** -text）并重新检出产物后，两个平台均通过校验。
+
+结论：请求契约校验与产物映射校验在本机（Windows 10 + Python 3.12.6 + jsonschema 4.26.0）独立复核通过，
+与吴雨泽（2026-09-21，Windows / PowerShell 7）和曾杨洋（2026-09-22，macOS / Python 3.13.9）
+的记录一致，三套环境结果相同。
+
+AI 辅助说明：本记录由 Claude Code 协助整理，所列命令均在本机实际执行，结果为真实输出。
