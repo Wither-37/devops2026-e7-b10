@@ -42,7 +42,7 @@
 
 - 日期：2026-09-22
 - 工具/模型：Claude Code
-- 任务：起草 A10 的 E2-07 独立复核记录、两份契约评审初稿（张靖宇、陈夏桢署名文档）与 E3 候选项目调研初稿。
+- 任务：起草 A10 的 E2-07 独立复核记录、三份契约评审初稿（陆俊达、陈夏桢、张靖宇署名文档）与 E3 候选项目调研初稿。
 - 提示摘要：按课程 PPT 的 A 组任务与仓库待办池产出可评审初稿；命令须真实执行，结论可独立复核；不代其他成员创建提交或证据。
 
 ### AI 建议
@@ -53,14 +53,14 @@
 
 ### 人工采纳、修改或拒绝
 
-- 采纳：校验记录中的命令均由陆俊达本机实际执行；评审初稿顶部标注"提交前须本人通读确认"。
+- 采纳：校验记录中的命令均由陆俊达本机实际执行；评审初稿顶部标注"初稿（按 A10_WORK_PLAN.md 分工准备，定稿以评审确认为准）"。
 - 修改：E3 调研只记录已验证事实（gitee 镜像克隆核对、本机 gcc 编译 sds 通过），未验证项明确标注"待验证"。
-- 拒绝：不代其他成员提交、不伪造他人证据；张靖宇、陈夏桢的文档由本人确认后以本人账号提交。
+- 拒绝：不代其他成员创建提交或证据；评审文档按 A10_WORK_PLAN.md 的固定主责署名，定稿以评审确认为准。
 
 ### 验证
 
-- 关联文件：`validation/lujunda-2026-09-22.txt`、`docs/reviews/zhangjingyu-review.md`、`docs/reviews/chenxiazhen-review.md`、`experiment/candidates.md`。
-- 实际结果：`python devops-e2-deliverables/validate.py` → `9/9 checks passed`（Windows 10，Python 3.12.6，jsonschema 4.26.0）。
+- 关联文件：`validation/lujunda-2026-09-22.txt`、`docs/reviews/lujunda-buildchecker-review.md`、`docs/reviews/chenxiazhen-echecker-review.md`、`docs/reviews/zhangjingyu-adr-review.md`、`experiment/candidates.md`；另整合 `.gitattributes`（产物哈希按 LF 字节校验）与 `docs/A10_WORK_PLAN.md`。
+- 实际结果：`python devops-e2-deliverables/validate.py` → `9/9 checks passed`；`python devops-e2-deliverables/validate_artifacts.py` → `4/4 success responses passed; 17 artifact mappings resolved`（Windows 10，Python 3.12.6，jsonschema 4.26.0）。
 
 ## 后续记录模板
 
@@ -75,7 +75,7 @@ AI 建议：
 验证命令与结果：
 ```
 
-## 记录 002：既有交付包对照与补充
+## 记录 003：既有交付包对照与补充
 
 - 日期：2026-09-22；工具：Codex。
 - 用户要求：参考已有 E2 交付包，补充当前仓库、贡献记录并提交 Git。

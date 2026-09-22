@@ -14,9 +14,9 @@
 1. 定义 DRAFT、FULL_CHECK、INCREMENTAL_CHECK、REPAIR 四类异步任务。
 2. 约定统一 Job 字段、状态、系统错误和分析发现的表示方式。
 3. 约定通过 `artifact://` URI 传递依赖图、日志、错误报告和 Patch。
-4. 提供四类合法请求、四类非法请求和三类响应样例。
+4. 提供四类合法请求、五类非法请求和全部四类成功响应样例，并附 17 个本地演示产物的 SHA-256 映射。
 5. 提供 JSON Schema 和 PowerShell/Python 验证脚本。
-6. 提供 ADR、Backlog、AI 使用记录和八人贡献登记表。
+6. 提供 ADR、Backlog、AI 使用记录和 A10 四人分工/贡献登记表。
 
 ## 验证
 
@@ -44,6 +44,14 @@ PASS invalid/unknown-job-type.request.json: rejected as expected
 
 完整记录见 `devops-e2-deliverables/validation/2026-09-21-contract-validation.txt`。
 
+2026-09-22 Windows 独立复核（完整记录见 `devops-e2-deliverables/validation/lujunda-2026-09-22.txt`）：
+
+```text
+python validate.py           -> 9/9 checks passed（含配置不匹配反例）
+python validate_artifacts.py -> 4/4 success responses passed;
+                                17 artifact mappings resolved
+```
+
 ## 当前未完成内容
 
 - 第一个真实 C/Make 实验项目尚未确定，样例中的仓库 URL、提交 SHA 和镜像名只用于验证契约。
@@ -64,7 +72,7 @@ PASS invalid/unknown-job-type.request.json: rejected as expected
 - [x] 接口契约与四类请求样例已提供
 - [x] 错误、状态与产物传递规则已提供
 - [x] ADR、Backlog、AI 使用记录已提供
-- [x] 契约测试为 8/8 通过
+- [x] 请求校验 9/9 通过，四类响应与产物映射 4/4 通过
 - [ ] 最终 `main` 提交 SHA 已填写
 - [ ] 八名成员的 Issue、提交和 MR 证据已填写
 - [ ] A10、B10 接口负责人已完成 ADR 签字

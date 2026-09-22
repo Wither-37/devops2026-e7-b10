@@ -1,0 +1,2 @@
+# Artifact hashes are calculated from the exact LF bytes stored in Git.
+devops-e2-deliverables/examples/artifact-fixtures/** -text

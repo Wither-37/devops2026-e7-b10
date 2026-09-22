@@ -1,7 +1,7 @@
-# [E2] 评审 EChecker baseline 约束
+# [E2-A10] EChecker baseline 与增量输出评审
 
-- 评审人：张靖宇（A10）
-- 状态：初稿（提交前须本人通读、按本人理解修改并确认）
+- 评审人：陈夏桢（A10）
+- 状态：初稿（按 A10_WORK_PLAN.md 分工准备，定稿以评审确认为准）
 - 关联 Issue：待建后补链接
 - 评审对象：`schema/task.schema.json` 的 `incrementalCheckInput`、`INTERFACE_CONTRACT.md` §5.3 与 §8、`examples/valid/incremental-check.request.json`、`examples/invalid/` 三个增量样例、两个校验脚本的语义检查函数
 
