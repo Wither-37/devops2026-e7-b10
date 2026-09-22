@@ -33,7 +33,7 @@
 | 待填写 | 陈夏桢 |  |  |  |  |  |
 | 待填写 | 张靖宇 |  |  |  |  |  |
 | 待填写 | 苗子轩 |  |  |  |  |  |
-| 待填写 | 韩笑 |  |  |  |  |  |
+| 2026-09-22 | 韩笑 | 对应 E2-05/06/07；远端 Issue 待补 | `761346cfc20be4801b24f5d7639feccfb22b5219` | B10 侧评审 DRAFT、MDFixer/REPAIR 契约与产物 URI/错误码；ADR-0001 B10 侧签字；独立复核校验脚本并记录 Windows 下 SHA-256 换行符不匹配问题 | `python devops-e2-deliverables/validate_artifacts.py`：因 `core.autocrlf=true` 导致 CRLF 与 LF 摘要不一致，从首个产物起报 `SHA-256 mismatch`（非内容错误）；`validate.py` 因本机缺 jsonschema 未运行、无 pwsh。详见 [本机复核记录](../validation/hanxiao-2026-09-22.txt) 与 [B10 走查](reviews/hanxiao-review.md) | 待 A10 成员评审 |
 | 2026-09-21 | 吴雨泽 | 首次推送时尚未建 Issue，待补链接 | `c54e26bda6d39953663789a2ca0466b1795a4eb1` | 整理并首次推送 A10-B10 的 E2 接口契约初稿与提交材料 | `.\validate.ps1`：`8/8 checks passed` | 待 A10 成员评审 |
 | 待填写 | 茶子奕 |  |  |  |  |  |
 | 2026-09-22 | 曾杨洋 | 对应 E2-02/03/04/05/07；远端 Issue 待补 | `23ca0bb61c10cf1e42b40159d9fb7c12894c4078` | 对照已有 E2 接口契约交付包，补齐 DRAFT/增量检测/修复成功响应；补全全量检测声明图和日志；新增 17 个本地演示产物映射、SHA-256 校验、配置不匹配反例、产物校验脚本及接口走查记录 | `python3 devops-e2-deliverables/validate.py`（临时 venv 安装 jsonschema）：9/9；`python3 devops-e2-deliverables/validate_artifacts.py`：4 类成功响应、17 个映射通过；4 个负向回归通过。详见 [本机验证记录](../validation/zengyy-2026-09-22.txt) | 待 B10 成员评审 |
@@ -45,6 +45,14 @@
 - 本次由 Codex 辅助编辑、验证并提交，使用现有 Git 作者配置 `ZengYY1117 <ZengYY1117@noreply.gitcode.com>`，贡献登记姓名为曾杨洋。
 - 上表 SHA 指向实际内容及验证证据提交；本贡献登记通过后续文档提交保留，避免在提交自身内填写尚未生成的 SHA。
 - 所有工具输出均为明确标记的演示数据；真实工具运行、跨组评审、远端 Issue/MR、最终 ZIP 复核仍待完成。
+
+### 韩笑：本次贡献说明（2026-09-22）
+
+- 按待办池认领 B 组侧任务：评审 DRAFT 与 MDFixer/REPAIR 契约、产物 URI 与错误码，并对 ADR-0001 完成 B10 侧签字。
+- 独立复核校验脚本，发现 Windows 默认 `core.autocrlf=true` 使文本产物检出为 CRLF，与响应中按 LF 计算的 `sha256` 不一致，`validate_artifacts.py` 从首个产物起报 `SHA-256 mismatch`（非内容错误）；详见 [B10 走查](reviews/hanxiao-review.md) 第 4 节。
+- 设计判断：演示 `sha256` 应与换行符规范绑定，否则跨平台检出不可复现；建议通过 `.gitattributes`（`* text eol=lf`）或校验脚本规范化换行后计算摘要，待双方协商，本次未改动仓库。
+- 本机无 `jsonschema`（pip 受代理限制）且无 `pwsh`，故 `validate.py` 与 `validate.ps1` 未复跑，`validate_artifacts.py` 已运行并定位问题；证据见 [本机复核记录](../validation/hanxiao-2026-09-22.txt)。
+- 上表 SHA 为本次文档提交 `761346cfc20be4801b24f5d7639feccfb22b5219`（随本行回填另行提交）；真实工具运行、A10 交叉评审、远端 Issue/MR、最终 ZIP 复核仍待完成。
 
 ## 推荐的 Git 工作流
 
