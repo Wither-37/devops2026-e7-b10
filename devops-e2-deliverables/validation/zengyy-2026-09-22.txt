@@ -1,0 +1,52 @@
+日期：2026-09-22
+成员：曾杨洋（A10）；Codex 辅助执行
+系统：macOS-27.0-arm64-arm-64bit-Mach-O
+Python：3.13.9 (v3.13.9:8183fa5e3f7, Oct 14 2025, 10:27:13) [Clang 16.0.0 (clang-1600.0.26.6)]
+范围：本地 E2 演示契约检查，非真实工具运行；未运行 PowerShell、未打包 ZIP。
+
+$ /private/tmp/e2-validation-venv/bin/python -m pip show jsonschema
+Name: jsonschema
+Version: 4.26.0
+Summary: An implementation of JSON Schema validation for Python
+Home-page: https://github.com/python-jsonschema/jsonschema
+Author:
+Author-email: Julian Berman <Julian+jsonschema@GrayVines.com>
+License-Expression: MIT
+Location: /private/tmp/e2-validation-venv/lib/python3.13/site-packages
+Requires: attrs, jsonschema-specifications, referencing, rpds-py
+Required-by:
+
+WARNING: The directory '/Users/zengyy/Library/Caches/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+
+exit_code=0
+
+$ /private/tmp/e2-validation-venv/bin/python devops-e2-deliverables/validate.py
+PASS valid/draft.request.json
+PASS valid/full-check.request.json
+PASS valid/incremental-check.request.json
+PASS valid/repair.request.json
+PASS invalid/incremental-baseline-mismatch.request.json: rejected as expected
+PASS invalid/incremental-configuration-mismatch.request.json: rejected as expected
+PASS invalid/incremental-missing-baseline.request.json: rejected as expected
+PASS invalid/repair-redundant.request.json: rejected as expected
+PASS invalid/unknown-job-type.request.json: rejected as expected
+
+9/9 checks passed
+
+
+exit_code=0
+
+$ python3 devops-e2-deliverables/validate_artifacts.py
+PASS response/draft-succeeded.response.json
+PASS response/full-check-succeeded.response.json
+PASS response/incremental-check-succeeded.response.json
+PASS response/repair-succeeded.response.json
+4/4 success responses passed; 17 artifact mappings resolved and all request/response URI references resolved
+Demo contract checks only; no real tool execution or HTTP integration.
+
+
+exit_code=0
+PASS negative regression: missing declared graph rejected: required artifact type missing
+PASS negative regression: wrong checksum rejected: SHA-256 mismatch
+PASS negative regression: wrong producer rejected: producer mismatch
+PASS negative regression: wrong finding count rejected: finding count mismatch

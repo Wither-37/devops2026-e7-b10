@@ -1,0 +1,7 @@
+{
+  "demo": true,
+  "commit": "1111111111111111111111111111111111111111",
+  "configuration_id": "gcc-debug",
+  "producer_job_id": "job-draft-001",
+  "image_ref": "a10-b10/tiny-c-project:1111111"
+}

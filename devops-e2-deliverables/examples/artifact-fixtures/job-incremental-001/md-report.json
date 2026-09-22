@@ -1,0 +1,22 @@
+{
+  "demo": true,
+  "commit": "2222222222222222222222222222222222222222",
+  "configuration_id": "gcc-debug",
+  "producer_job_id": "job-incremental-001",
+  "base_commit": "1111111111111111111111111111111111111111",
+  "detector": "INSTRUCTOR_ORACLE",
+  "findings": [
+    {
+      "finding_id": "md-version",
+      "type": "MISSING",
+      "target": "main.o",
+      "dependency": "version.h"
+    }
+  ],
+  "added_findings": [
+    "md-version"
+  ],
+  "resolved_findings": [
+    "md-config"
+  ]
+}

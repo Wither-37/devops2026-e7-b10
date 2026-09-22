@@ -1,0 +1,6 @@
+diff --git a/Makefile b/Makefile
+--- a/Makefile
++++ b/Makefile
+@@ -1 +1 @@
+-main.o: main.c
++main.o: main.c version.h

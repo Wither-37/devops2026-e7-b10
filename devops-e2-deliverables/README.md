@@ -42,7 +42,7 @@ python -m pip install jsonschema
 python validate.py
 ```
 
-预期结果为 4 个合法样例通过、4 个非法样例按预期拒绝，最后显示 `8/8 checks passed`。
+预期结果为 4 个合法样例通过、5 个非法样例按预期拒绝，最后显示 `9/9 checks passed`。
 
 ## 建议的实验推进顺序
 
@@ -61,3 +61,13 @@ python validate.py
 - 每位成员至少有一个独立 Issue、一次可识别提交和一条验证记录。
 - A、B 双方各自运行任一校验脚本，在 `CONTRIBUTIONS.md` 中记录命令和结果。
 - 合并前由对方小组检查：能否仅凭 URI 读取产物，能否解释 MD 与系统执行失败的区别。
+
+## 2026-09-22 补充验证
+
+四类成功响应和本地演示产物见 `examples/responses/`、`artifact-map.json` 和 [产物映射说明](docs/ARTIFACT_MAPPING.md)。
+
+```bash
+python3 validate_artifacts.py
+```
+
+预期四类成功响应通过，17 个映射及合法请求/响应中的 URI 均可解析。此脚本不依赖 jsonschema。请求 Schema 校验仍需运行 `validate.py`；本次未运行 PowerShell。演示数据不代表真实工具执行。

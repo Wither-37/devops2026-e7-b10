@@ -1,0 +1,12 @@
+{
+  "demo": true,
+  "commit": "2222222222222222222222222222222222222222",
+  "configuration_id": "gcc-debug",
+  "producer_job_id": "job-incremental-001",
+  "edges": [
+    {
+      "target": "main.o",
+      "dependency": "version.h"
+    }
+  ]
+}

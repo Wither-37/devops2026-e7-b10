@@ -1,0 +1,24 @@
+{
+  "schema_version": "0.1.0",
+  "trace_id": "trace-a10-b10-demo01",
+  "job_type": "INCREMENTAL_CHECK",
+  "input": {
+    "repository": {
+      "url": "https://github.com/example/tiny-c-project.git",
+      "commit": "2222222222222222222222222222222222222222",
+      "project_root": "."
+    },
+    "environment": {
+      "image_ref": "a10-b10/tiny-c-project:1111111",
+      "configuration_id": "gcc-debug"
+    },
+    "base_commit": "1111111111111111111111111111111111111111",
+    "baseline": {
+      "actual_graph_uri": "artifact://a10-b10/job-full-001/actual-graph.json",
+      "commit": "1111111111111111111111111111111111111111",
+      "configuration_id": "gcc-release"
+    },
+    "build_command": "make -j2",
+    "timeout_seconds": 1800
+  }
+}

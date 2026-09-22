@@ -1,0 +1,75 @@
+{
+  "schema_version": "0.1.0",
+  "job_id": "job-repair-001",
+  "trace_id": "trace-a10-b10-demo01",
+  "job_type": "REPAIR",
+  "status": "SUCCEEDED",
+  "execution": {
+    "started_at": "2026-09-20T14:31:00Z",
+    "finished_at": "2026-09-20T14:34:20Z",
+    "exit_code": 0
+  },
+  "output": {
+    "repository_commit": "2222222222222222222222222222222222222222",
+    "configuration_id": "gcc-debug",
+    "artifacts": [
+      {
+        "artifact_id": "job-repair-001-git_patch",
+        "type": "GIT_PATCH",
+        "uri": "artifact://a10-b10/job-repair-001/fix.patch",
+        "media_type": "text/x-diff",
+        "producer_job_id": "job-repair-001",
+        "commit": "2222222222222222222222222222222222222222",
+        "configuration_id": "gcc-debug",
+        "sha256": "66e1d85533d1225a5b30710a0d69f079ba2ac31d0a5e9e33450f6ca59ffbd0fd"
+      },
+      {
+        "artifact_id": "job-repair-001-repair_report",
+        "type": "REPAIR_REPORT",
+        "uri": "artifact://a10-b10/job-repair-001/repair-report.json",
+        "media_type": "application/json",
+        "producer_job_id": "job-repair-001",
+        "commit": "2222222222222222222222222222222222222222",
+        "configuration_id": "gcc-debug",
+        "sha256": "607df4404c373300abe14d5ab2a1b37a7c1d3f6659549cf8c7eb7fc9b8f8dfa8"
+      },
+      {
+        "artifact_id": "job-repair-001-build_log",
+        "type": "BUILD_LOG",
+        "uri": "artifact://a10-b10/job-repair-001/build.log",
+        "media_type": "text/plain",
+        "producer_job_id": "job-repair-001",
+        "commit": "2222222222222222222222222222222222222222",
+        "configuration_id": "gcc-debug",
+        "sha256": "b35c8b8850da2951b5db2ca138429f8292e474b2c4d2062b0eaefa485f964b7a"
+      },
+      {
+        "artifact_id": "job-repair-001-verify_log",
+        "type": "VERIFY_LOG",
+        "uri": "artifact://a10-b10/job-repair-001/verify.log",
+        "media_type": "text/plain",
+        "producer_job_id": "job-repair-001",
+        "commit": "2222222222222222222222222222222222222222",
+        "configuration_id": "gcc-debug",
+        "sha256": "9a346787663d48765b996471b40bf080d54c4022045aa5ebcdc33880b54da84a"
+      },
+      {
+        "artifact_id": "job-repair-001-error_report",
+        "type": "ERROR_REPORT",
+        "uri": "artifact://a10-b10/job-repair-001/recheck-report.json",
+        "media_type": "application/json",
+        "producer_job_id": "job-repair-001",
+        "commit": "2222222222222222222222222222222222222222",
+        "configuration_id": "gcc-debug",
+        "sha256": "ac112a565eed29e499226695057ddc25af111db90a431403e322dd75187951b5"
+      }
+    ],
+    "summary": {
+      "accepted": true,
+      "build_passed": true,
+      "tests_passed": true,
+      "recheck_missing_count": 0
+    }
+  },
+  "error": null
+}

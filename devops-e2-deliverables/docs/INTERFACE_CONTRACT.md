@@ -120,7 +120,7 @@ Idempotency-Key: a10-b10-c0-full-check-01
 }
 ```
 
-`artifact://<pair>/<job>/<filename>` 映射到双方都可读的共享目录。E2 阶段允许把映射写在 README；部署后可增加 `GET /v1/artifacts/{artifact_id}`。消费者需校验 `producer_job_id`、提交 SHA、`configuration_id`，必要时校验 `sha256`。
+`artifact://<pair>/<job>/<filename>` 映射到双方都可读的共享目录。本仓库 E2 演示映射见 `../artifact-map.json`，读取和 SHA-256 校验规则见 [ARTIFACT_MAPPING.md](ARTIFACT_MAPPING.md)；真实共享目录待确定；部署后可增加 `GET /v1/artifacts/{artifact_id}`。消费者需校验 `producer_job_id`、提交 SHA、`configuration_id`，必要时校验 `sha256`。
 
 ## 7. 发现记录
 

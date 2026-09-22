@@ -14,18 +14,44 @@
     "configuration_id": "gcc-debug",
     "artifacts": [
       {
-        "artifact_id": "graph-001",
+        "artifact_id": "job-full-001-actual_graph",
         "type": "ACTUAL_GRAPH",
         "uri": "artifact://a10-b10/job-full-001/actual-graph.json",
         "media_type": "application/json",
-        "producer_job_id": "job-full-001"
+        "producer_job_id": "job-full-001",
+        "commit": "1111111111111111111111111111111111111111",
+        "configuration_id": "gcc-debug",
+        "sha256": "1fe2254d2c587be76006fb47239fafa7794eccd33a7e27ea38a38c7e720cf244"
       },
       {
-        "artifact_id": "report-001",
+        "artifact_id": "job-full-001-declared_graph",
+        "type": "DECLARED_GRAPH",
+        "uri": "artifact://a10-b10/job-full-001/declared-graph.json",
+        "media_type": "application/json",
+        "producer_job_id": "job-full-001",
+        "commit": "1111111111111111111111111111111111111111",
+        "configuration_id": "gcc-debug",
+        "sha256": "37842058716e57dafceaf652f9ea757e9856b85327d05b7209cc6612331f3430"
+      },
+      {
+        "artifact_id": "job-full-001-error_report",
         "type": "ERROR_REPORT",
         "uri": "artifact://a10-b10/job-full-001/error-report.json",
         "media_type": "application/json",
-        "producer_job_id": "job-full-001"
+        "producer_job_id": "job-full-001",
+        "commit": "1111111111111111111111111111111111111111",
+        "configuration_id": "gcc-debug",
+        "sha256": "eb4d8bf9d3629644281b904df62ec2a6be51b8a83269ee0bc4bb76781baf0bc3"
+      },
+      {
+        "artifact_id": "job-full-001-execution_log",
+        "type": "EXECUTION_LOG",
+        "uri": "artifact://a10-b10/job-full-001/execution.log",
+        "media_type": "text/plain",
+        "producer_job_id": "job-full-001",
+        "commit": "1111111111111111111111111111111111111111",
+        "configuration_id": "gcc-debug",
+        "sha256": "1b3bde9da64717e433a6ba3b3a38c46716a4d18b82bbf106944d9f1fe331eccc"
       }
     ],
     "summary": {
