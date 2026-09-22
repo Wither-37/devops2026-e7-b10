@@ -1,0 +1,13 @@
+{
+  "demo": true,
+  "commit": "2222222222222222222222222222222222222222",
+  "configuration_id": "gcc-debug",
+  "producer_job_id": "job-repair-001",
+  "source_finding_ids": [
+    "md-version"
+  ],
+  "accepted": true,
+  "build_passed": true,
+  "tests_passed": true,
+  "recheck_missing_count": 0
+}

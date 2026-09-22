@@ -1,0 +1,19 @@
+{
+  "artifact://a10-b10/job-draft-001/Dockerfile": "examples/artifact-fixtures/job-draft-001/Dockerfile",
+  "artifact://a10-b10/job-draft-001/build.log": "examples/artifact-fixtures/job-draft-001/build.log",
+  "artifact://a10-b10/job-draft-001/verify.log": "examples/artifact-fixtures/job-draft-001/verify.log",
+  "artifact://a10-b10/job-draft-001/image.json": "examples/artifact-fixtures/job-draft-001/image.json",
+  "artifact://a10-b10/job-full-001/actual-graph.json": "examples/artifact-fixtures/job-full-001/actual-graph.json",
+  "artifact://a10-b10/job-full-001/declared-graph.json": "examples/artifact-fixtures/job-full-001/declared-graph.json",
+  "artifact://a10-b10/job-full-001/error-report.json": "examples/artifact-fixtures/job-full-001/error-report.json",
+  "artifact://a10-b10/job-full-001/execution.log": "examples/artifact-fixtures/job-full-001/execution.log",
+  "artifact://a10-b10/job-incremental-001/actual-graph.json": "examples/artifact-fixtures/job-incremental-001/actual-graph.json",
+  "artifact://a10-b10/job-incremental-001/md-report.json": "examples/artifact-fixtures/job-incremental-001/md-report.json",
+  "artifact://a10-b10/job-incremental-001/execution.log": "examples/artifact-fixtures/job-incremental-001/execution.log",
+  "artifact://a10-b10/job-repair-001/fix.patch": "examples/artifact-fixtures/job-repair-001/fix.patch",
+  "artifact://a10-b10/job-repair-001/repair-report.json": "examples/artifact-fixtures/job-repair-001/repair-report.json",
+  "artifact://a10-b10/job-repair-001/build.log": "examples/artifact-fixtures/job-repair-001/build.log",
+  "artifact://a10-b10/job-repair-001/verify.log": "examples/artifact-fixtures/job-repair-001/verify.log",
+  "artifact://a10-b10/job-repair-001/recheck-report.json": "examples/artifact-fixtures/job-repair-001/recheck-report.json",
+  "artifact://a10-b10/job-draft-002/build.log": "examples/artifact-fixtures/job-draft-002/build.log"
+}

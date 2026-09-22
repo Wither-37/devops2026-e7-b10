@@ -1,0 +1,64 @@
+{
+  "schema_version": "0.1.0",
+  "job_id": "job-draft-001",
+  "trace_id": "trace-a10-b10-demo01",
+  "job_type": "DRAFT",
+  "status": "SUCCEEDED",
+  "execution": {
+    "started_at": "2026-09-20T14:31:00Z",
+    "finished_at": "2026-09-20T14:34:20Z",
+    "exit_code": 0
+  },
+  "output": {
+    "repository_commit": "1111111111111111111111111111111111111111",
+    "configuration_id": "gcc-debug",
+    "artifacts": [
+      {
+        "artifact_id": "job-draft-001-dockerfile",
+        "type": "DOCKERFILE",
+        "uri": "artifact://a10-b10/job-draft-001/Dockerfile",
+        "media_type": "text/plain",
+        "producer_job_id": "job-draft-001",
+        "commit": "1111111111111111111111111111111111111111",
+        "configuration_id": "gcc-debug",
+        "sha256": "7cb39a27302527247636dc2cd3cb9ffcbe00748745cab954c1e0e6b826cc7067"
+      },
+      {
+        "artifact_id": "job-draft-001-build_log",
+        "type": "BUILD_LOG",
+        "uri": "artifact://a10-b10/job-draft-001/build.log",
+        "media_type": "text/plain",
+        "producer_job_id": "job-draft-001",
+        "commit": "1111111111111111111111111111111111111111",
+        "configuration_id": "gcc-debug",
+        "sha256": "b343732e727c4906a94ec17fa6b5022577ab27fd613b2975cefff86c6a0d4a96"
+      },
+      {
+        "artifact_id": "job-draft-001-verify_log",
+        "type": "VERIFY_LOG",
+        "uri": "artifact://a10-b10/job-draft-001/verify.log",
+        "media_type": "text/plain",
+        "producer_job_id": "job-draft-001",
+        "commit": "1111111111111111111111111111111111111111",
+        "configuration_id": "gcc-debug",
+        "sha256": "0a3fdb8e2aeff3755c5f2a83c8593c9d763cd484ba0511efa9dde59a3406f091"
+      },
+      {
+        "artifact_id": "job-draft-001-image_ref",
+        "type": "IMAGE_REF",
+        "uri": "artifact://a10-b10/job-draft-001/image.json",
+        "media_type": "application/json",
+        "producer_job_id": "job-draft-001",
+        "commit": "1111111111111111111111111111111111111111",
+        "configuration_id": "gcc-debug",
+        "sha256": "de0180f4ae7c57a5ef598fcb6483d4225cf18a597c9301a8fbb04a91a2861707"
+      }
+    ],
+    "summary": {
+      "iterations": 2,
+      "build_passed": true,
+      "verification_passed": true
+    }
+  },
+  "error": null
+}

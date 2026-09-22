@@ -1,0 +1,54 @@
+{
+  "schema_version": "0.1.0",
+  "job_id": "job-incremental-001",
+  "trace_id": "trace-a10-b10-demo01",
+  "job_type": "INCREMENTAL_CHECK",
+  "status": "SUCCEEDED",
+  "execution": {
+    "started_at": "2026-09-20T14:31:00Z",
+    "finished_at": "2026-09-20T14:34:20Z",
+    "exit_code": 0
+  },
+  "output": {
+    "repository_commit": "2222222222222222222222222222222222222222",
+    "configuration_id": "gcc-debug",
+    "artifacts": [
+      {
+        "artifact_id": "job-incremental-001-actual_graph",
+        "type": "ACTUAL_GRAPH",
+        "uri": "artifact://a10-b10/job-incremental-001/actual-graph.json",
+        "media_type": "application/json",
+        "producer_job_id": "job-incremental-001",
+        "commit": "2222222222222222222222222222222222222222",
+        "configuration_id": "gcc-debug",
+        "sha256": "4b22f65b65dfd0fdf75333b09d630ab4e3db4d8ad20f1d51ba39d075d9da8d78"
+      },
+      {
+        "artifact_id": "job-incremental-001-error_report",
+        "type": "ERROR_REPORT",
+        "uri": "artifact://a10-b10/job-incremental-001/md-report.json",
+        "media_type": "application/json",
+        "producer_job_id": "job-incremental-001",
+        "commit": "2222222222222222222222222222222222222222",
+        "configuration_id": "gcc-debug",
+        "sha256": "343019e6c7dff45002c86f538666209e21b74257b4e4dfc054b7b0ea90a584c4"
+      },
+      {
+        "artifact_id": "job-incremental-001-execution_log",
+        "type": "EXECUTION_LOG",
+        "uri": "artifact://a10-b10/job-incremental-001/execution.log",
+        "media_type": "text/plain",
+        "producer_job_id": "job-incremental-001",
+        "commit": "2222222222222222222222222222222222222222",
+        "configuration_id": "gcc-debug",
+        "sha256": "14f32a1cf4b13d4a01faa4bba60fb110ec72b6a06605a7b29c016a1b43f7b74f"
+      }
+    ],
+    "summary": {
+      "current_findings": 1,
+      "added_findings": 1,
+      "resolved_findings": 1
+    }
+  },
+  "error": null
+}
