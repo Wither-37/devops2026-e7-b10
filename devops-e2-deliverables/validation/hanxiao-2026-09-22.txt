@@ -1,0 +1,31 @@
+日期：2026-09-22
+成员：韩笑（B10）；Claude 辅助执行
+系统：Windows 11 Home China 10.0.26200
+Python：3.13（Python313，本机自带；无 jsonschema，pip 因代理错误无法联网安装）
+范围：本地 E2 演示契约复核，非真实工具运行；未运行 PowerShell（本机无 pwsh）、未打包 ZIP。
+
+# 1) validate.py（请求 Schema 校验）
+$ python devops-e2-deliverables/validate.py
+Missing dependency: install it with 'python -m pip install jsonschema'.
+
+exit_code=2
+（本机未安装 jsonschema，且 pip 无法联网，故未复跑请求 Schema 校验。）
+
+# 2) validate_artifacts.py（成功响应与产物交接校验）
+$ python devops-e2-deliverables/validate_artifacts.py
+Traceback (most recent call last):
+  ...
+  File "validate_artifacts.py", line 42, in check_response
+    require(hashlib.sha256(path.read_bytes()).hexdigest() == artifact['sha256'], 'SHA-256 mismatch')
+ValueError: SHA-256 mismatch
+
+exit_code=1
+（原因：Windows 默认 core.autocrlf=true，文本产物被 checkout 成 CRLF；响应中 sha256 按 LF 计算。
+ 实测 actual-graph.json 期望 1fe2254d2c58… 实际 1365c33a2e2c…；fix.patch 期望 66e1d85533d1… 实际 26b79c969e63…。
+ 详见 docs/reviews/hanxiao-review.md 第 4 节。）
+
+# 3) git 环境
+$ git config --get core.autocrlf
+true
+
+（确认为 Windows 检出导致的换行符差异，非产物内容错误。）
