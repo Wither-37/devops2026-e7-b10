@@ -1,13 +1,13 @@
 # E3：A10 测试基线与本地验证
 
-本目录在本地 `zengyy` 分支准备，用于 A 组基线验证与证据整合。使用依据课件重新编写的小型 C/Make 人工样本，不是课程原实验包，也不是 hiredis 复现。四人分工见 [A10_WORK_PLAN.md](docs/A10_WORK_PLAN.md)，个人清单见 [ZENGYY_TASKS.md](docs/ZENGYY_TASKS.md)，交付总览见 [SUBMISSION.md](SUBMISSION.md)。
+使用依据课件重新编写的小型 C/Make 人工样本，不是课程原实验包，也不是 hiredis 复现。四人分工见 [A10_WORK_PLAN.md](docs/A10_WORK_PLAN.md)，交付总览见 [SUBMISSION.md](SUBMISSION.md)。
 
 ## 已完成与未完成
 
 - macOS 本地构建验证：18/18 检查通过，包含 MD/RD 行为、C0/C1/C2 输出、命令变化和真实提交检查。
 - 已保存完整 SHA、源代码快照、命令/退出码/输出、人工答案、历史补丁与 Git bundle。
 - Linux 构建与 strace：2026-10-10 已完成。GNU Make 4.3、GCC 12.2.0、strace 6.1、Linux aarch64。18/18 构建检查通过，原始 trace 捕获编译器读取 config.h；原样本 SHA 恢复复跑 6/6 通过。
-- 尚未执行 BuildChecker/EChecker，未计算检测准确率，未完成组内交叉复核或远端提交。
+- 尚未执行 BuildChecker/EChecker，未计算检测准确率，未完成组内交叉复核。
 
 ## 一键复现
 

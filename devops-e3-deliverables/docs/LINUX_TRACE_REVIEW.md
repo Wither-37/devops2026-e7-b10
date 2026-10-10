@@ -1,6 +1,6 @@
 # Linux 原始跟踪观察
 
-日期：2026-10-10。证据：`evidence/docker-20261010-104153-874920/`。
+证据：`evidence/docker-20261010-104153-874920/`。
 
 - 环境：Linux aarch64（Docker Desktop LinuxKit 6.12.76）；GNU Make 4.3；GCC 12.2.0；strace 6.1。
 - 实际镜像：`sha256:a15e0c7cf5bc1e4478b151aeb1143ddf5fd40097d4af1877b7d7cc5173e2417c`。完整镜像/容器元信息、构建与执行日志已保存。
