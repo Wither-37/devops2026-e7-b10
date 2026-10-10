@@ -1,0 +1,25 @@
+{
+  "status": "PASSED",
+  "files_verified": 125,
+  "checks": "ZIP CRC, extracted SHA-256, evidence verification, original Git bundle replay",
+  "runs": [
+    {
+      "argv": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "/var/folders/h7/zc66k9p17yl7k86vv9lcfjb40000gn/T/e3-a10-archive-vafl8y1b/devops-e3-deliverables/scripts/verify_delivery.py"
+      ],
+      "exit_code": 0,
+      "stdout": "PASS 262 checks; baselines=2; linux_traces=1; linux_containers=1\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "/var/folders/h7/zc66k9p17yl7k86vv9lcfjb40000gn/T/e3-a10-archive-vafl8y1b/devops-e3-deliverables/scripts/replay_bundle.py"
+      ],
+      "exit_code": 0,
+      "stdout": "EVIDENCE_DIR=/private/var/folders/h7/zc66k9p17yl7k86vv9lcfjb40000gn/T/e3-a10-archive-vafl8y1b/devops-e3-deliverables/evidence/replay-20261010-104512-926209\nSTATUS=PASSED\n",
+      "stderr": ""
+    }
+  ]
+}

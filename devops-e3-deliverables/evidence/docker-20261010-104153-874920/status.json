@@ -1,0 +1,12 @@
+{
+  "status": "PASSED",
+  "container": "e3-a10-zengyy-20261010-104153-874920",
+  "image": "nju-e3-a10:20261010-104153-874920",
+  "evidence_dir": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/evidence/docker-20261010-104153-874920",
+  "linux_results": [
+    "linux-evidence/replay-20261010-104247-171027/status.json",
+    "linux-evidence/20261010-104244-639817/status.json",
+    "linux-evidence/linux-20261010-104247-309752/status.json"
+  ],
+  "evidence_copied": true
+}

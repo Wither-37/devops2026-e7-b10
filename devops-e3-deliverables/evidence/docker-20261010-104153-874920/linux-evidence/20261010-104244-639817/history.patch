@@ -1,0 +1,112 @@
+commit 053a737ecae8a67032047821966b3f3997a201ce
+Author:     ZengYY1117 <ZengYY1117@noreply.gitcode.com>
+AuthorDate: Sat Oct 10 02:42:46 2026 +0000
+Commit:     ZengYY1117 <ZengYY1117@noreply.gitcode.com>
+CommitDate: Sat Oct 10 02:42:46 2026 +0000
+
+    C0: E3 course baseline
+
+diff --git a/.gitignore b/.gitignore
+new file mode 100644
+index 0000000..f216c56
+--- /dev/null
++++ b/.gitignore
+@@ -0,0 +1,2 @@
++app
++main.o
+diff --git a/Makefile b/Makefile
+new file mode 100644
+index 0000000..acf70ef
+--- /dev/null
++++ b/Makefile
+@@ -0,0 +1,12 @@
++CC = cc
++CFLAGS = -O0
++
++app: main.o
++	$(CC) main.o -o app
++
++main.o: main.c config.h
++	$(CC) $(CFLAGS) -c main.c -o main.o
++
++.PHONY: clean
++clean:
++	rm -f main.o app
+diff --git a/config.h b/config.h
+new file mode 100644
+index 0000000..2f9fed8
+--- /dev/null
++++ b/config.h
+@@ -0,0 +1 @@
++#define BASE 10
+diff --git a/main.c b/main.c
+new file mode 100644
+index 0000000..d4c3a0a
+--- /dev/null
++++ b/main.c
+@@ -0,0 +1,11 @@
++#include <stdio.h>
++#include "config.h"
++
++#ifndef MODE
++#define MODE 0
++#endif
++
++int main(void) {
++    printf("%d\n", BASE + MODE);
++    return 0;
++}
+
+commit 87aca622764a8a7dc10aab3683f4f4558d17d7ce
+Author:     ZengYY1117 <ZengYY1117@noreply.gitcode.com>
+AuthorDate: Sat Oct 10 02:42:46 2026 +0000
+Commit:     ZengYY1117 <ZengYY1117@noreply.gitcode.com>
+CommitDate: Sat Oct 10 02:42:46 2026 +0000
+
+    C1: E3 course baseline
+
+diff --git a/feature.h b/feature.h
+new file mode 100644
+index 0000000..f1480bd
+--- /dev/null
++++ b/feature.h
+@@ -0,0 +1 @@
++#define FEATURE 2
+diff --git a/main.c b/main.c
+index d4c3a0a..7864a84 100644
+--- a/main.c
++++ b/main.c
+@@ -1,11 +1,12 @@
+ #include <stdio.h>
+ #include "config.h"
++#include "feature.h"
+ 
+ #ifndef MODE
+ #define MODE 0
+ #endif
+ 
+ int main(void) {
+-    printf("%d\n", BASE + MODE);
++    printf("%d\n", BASE + FEATURE + MODE);
+     return 0;
+ }
+
+commit c1822a8e619af8b22f4ece04870e2534a30d9c69
+Author:     ZengYY1117 <ZengYY1117@noreply.gitcode.com>
+AuthorDate: Sat Oct 10 02:42:47 2026 +0000
+Commit:     ZengYY1117 <ZengYY1117@noreply.gitcode.com>
+CommitDate: Sat Oct 10 02:42:47 2026 +0000
+
+    C2: E3 course baseline
+
+diff --git a/Makefile b/Makefile
+index acf70ef..1c35af4 100644
+--- a/Makefile
++++ b/Makefile
+@@ -1,5 +1,5 @@
+ CC = cc
+-CFLAGS = -O0
++CFLAGS = -O0 -DMODE=7
+ 
+ app: main.o
+ 	$(CC) main.o -o app

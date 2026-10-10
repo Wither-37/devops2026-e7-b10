@@ -1,0 +1,97 @@
+[
+  {
+    "argv": [
+      "docker",
+      "version"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables",
+    "exit_code": 0,
+    "log": "docker-version.log"
+  },
+  {
+    "argv": [
+      "docker",
+      "build",
+      "--progress=plain",
+      "-f",
+      "Dockerfile.lab",
+      "-t",
+      "nju-e3-a10:20261010-104153-874920",
+      "."
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables",
+    "exit_code": 0,
+    "log": "image-build.log"
+  },
+  {
+    "argv": [
+      "docker",
+      "image",
+      "inspect",
+      "nju-e3-a10:20261010-104153-874920"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables",
+    "exit_code": 0,
+    "log": "image-inspect.json"
+  },
+  {
+    "argv": [
+      "docker",
+      "create",
+      "--name",
+      "e3-a10-zengyy-20261010-104153-874920",
+      "--network",
+      "none",
+      "--cpus",
+      "2",
+      "--memory",
+      "1g",
+      "nju-e3-a10:20261010-104153-874920"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables",
+    "exit_code": 0,
+    "log": "container-create.log"
+  },
+  {
+    "argv": [
+      "docker",
+      "start",
+      "-a",
+      "e3-a10-zengyy-20261010-104153-874920"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables",
+    "exit_code": 0,
+    "log": "container-run.log"
+  },
+  {
+    "argv": [
+      "docker",
+      "inspect",
+      "e3-a10-zengyy-20261010-104153-874920"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables",
+    "exit_code": 0,
+    "log": "container-inspect.json"
+  },
+  {
+    "argv": [
+      "docker",
+      "cp",
+      "e3-a10-zengyy-20261010-104153-874920:/lab/evidence",
+      "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/evidence/docker-20261010-104153-874920/linux-evidence"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables",
+    "exit_code": 0,
+    "log": "copy-evidence.log"
+  },
+  {
+    "argv": [
+      "docker",
+      "rm",
+      "e3-a10-zengyy-20261010-104153-874920"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables",
+    "exit_code": 0,
+    "log": "container-remove.log"
+  }
+]

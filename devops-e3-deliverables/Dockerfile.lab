@@ -1,0 +1,12 @@
+FROM debian:bookworm-slim
+
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends gcc make libc6-dev git python3 strace ca-certificates \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /lab
+COPY fixtures ./fixtures
+COPY scripts ./scripts
+COPY evidence/20261009-175307-177907/baseline.bundle ./baseline.bundle
+
+CMD ["sh", "-c", "python3 scripts/run_baseline.py && python3 scripts/replay_bundle.py baseline.bundle && python3 scripts/capture_linux_trace.py"]

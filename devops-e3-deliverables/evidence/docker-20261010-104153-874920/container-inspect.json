@@ -1,0 +1,189 @@
+[
+    {
+        "Id": "8666962912b9b25483a2ad703f5f2e817802ee50a7917877ccb04955ce5bf26b",
+        "Created": "2026-10-10T02:42:44.481863464Z",
+        "Path": "sh",
+        "Args": [
+            "-c",
+            "python3 scripts/run_baseline.py \u0026\u0026 python3 scripts/replay_bundle.py baseline.bundle \u0026\u0026 python3 scripts/capture_linux_trace.py"
+        ],
+        "State": {
+            "Status": "exited",
+            "Running": false,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 0,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-10-10T02:42:44.543780589Z",
+            "FinishedAt": "2026-10-10T02:42:47.573022799Z"
+        },
+        "Image": "sha256:a15e0c7cf5bc1e4478b151aeb1143ddf5fd40097d4af1877b7d7cc5173e2417c",
+        "ResolvConfPath": "/var/lib/docker/containers/8666962912b9b25483a2ad703f5f2e817802ee50a7917877ccb04955ce5bf26b/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/8666962912b9b25483a2ad703f5f2e817802ee50a7917877ccb04955ce5bf26b/hostname",
+        "HostsPath": "/var/lib/docker/containers/8666962912b9b25483a2ad703f5f2e817802ee50a7917877ccb04955ce5bf26b/hosts",
+        "LogPath": "/var/lib/docker/containers/8666962912b9b25483a2ad703f5f2e817802ee50a7917877ccb04955ce5bf26b/8666962912b9b25483a2ad703f5f2e817802ee50a7917877ccb04955ce5bf26b-json.log",
+        "Name": "/e3-a10-zengyy-20261010-104153-874920",
+        "RestartCount": 0,
+        "Driver": "overlay2",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": null,
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "none",
+            "PortBindings": {},
+            "RestartPolicy": {
+                "Name": "no",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "private",
+            "Dns": null,
+            "DnsOptions": [],
+            "DnsSearch": [],
+            "ExtraHosts": null,
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 1073741824,
+            "NanoCpus": 2000000000,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": [],
+            "BlkioDeviceReadBps": [],
+            "BlkioDeviceWriteBps": [],
+            "BlkioDeviceReadIOps": [],
+            "BlkioDeviceWriteIOps": [],
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": [],
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 2147483648,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": null,
+            "Ulimits": [],
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/acpi",
+                "/proc/asound",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/sys/devices/virtual/powercap",
+                "/sys/firmware"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "GraphDriver": {
+            "Data": {
+                "ID": "8666962912b9b25483a2ad703f5f2e817802ee50a7917877ccb04955ce5bf26b",
+                "LowerDir": "/var/lib/docker/overlay2/bedae790ff07c0d1a4da44e33142b8c1c76cfd5ba5062da80075041f51114a94-init/diff:/var/lib/docker/overlay2/z5ts3g4puro34r9tqjy08l00t/diff:/var/lib/docker/overlay2/qlgk3bprwds15x1c7k82298uw/diff:/var/lib/docker/overlay2/888fwg1wfi075nsm7f1u3qn0g/diff:/var/lib/docker/overlay2/wcpc5527upf8w9q5ivole5vcr/diff:/var/lib/docker/overlay2/v6u4ep05hxm83x43ii0p1wun9/diff:/var/lib/docker/overlay2/0879be508945c0673d2a62f745aba34fb66ab18e3cd464393a3e0f5b82a1a72e/diff",
+                "MergedDir": "/var/lib/docker/overlay2/bedae790ff07c0d1a4da44e33142b8c1c76cfd5ba5062da80075041f51114a94/merged",
+                "UpperDir": "/var/lib/docker/overlay2/bedae790ff07c0d1a4da44e33142b8c1c76cfd5ba5062da80075041f51114a94/diff",
+                "WorkDir": "/var/lib/docker/overlay2/bedae790ff07c0d1a4da44e33142b8c1c76cfd5ba5062da80075041f51114a94/work"
+            },
+            "Name": "overlay2"
+        },
+        "Mounts": [],
+        "Config": {
+            "Hostname": "8666962912b9",
+            "Domainname": "",
+            "User": "",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+            ],
+            "Cmd": [
+                "sh",
+                "-c",
+                "python3 scripts/run_baseline.py \u0026\u0026 python3 scripts/replay_bundle.py baseline.bundle \u0026\u0026 python3 scripts/capture_linux_trace.py"
+            ],
+            "Image": "nju-e3-a10:20261010-104153-874920",
+            "Volumes": null,
+            "WorkingDir": "/lab",
+            "Entrypoint": null,
+            "Labels": {}
+        },
+        "NetworkSettings": {
+            "SandboxID": "",
+            "SandboxKey": "",
+            "Ports": {},
+            "Networks": {
+                "none": {
+                    "IPAMConfig": null,
+                    "Links": null,
+                    "Aliases": null,
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "a00ce632d098a256a7911f9c3da04d9ba36b2500e3ae97a4fc41f20cb21756ad",
+                    "EndpointID": "",
+                    "Gateway": "",
+                    "IPAddress": "",
+                    "MacAddress": "",
+                    "IPPrefixLen": 0,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": null
+                }
+            }
+        }
+    }
+]

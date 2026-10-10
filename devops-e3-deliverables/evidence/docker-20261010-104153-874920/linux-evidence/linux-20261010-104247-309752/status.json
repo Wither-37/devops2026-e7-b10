@@ -1,0 +1,6 @@
+{
+  "status": "CAPTURED",
+  "provenance": "RAW_LINUX_TRACE",
+  "detector_executed": false,
+  "note": "Raw accesses only; no dependency inference or MD/RD detection"
+}

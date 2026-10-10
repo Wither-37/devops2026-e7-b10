@@ -1,0 +1,11 @@
+{
+  "status": "PASSED",
+  "run_id": "20261010-104244-639817",
+  "work_dir": "/lab/work/20261010-104244-639817",
+  "evidence_dir": "/lab/evidence/20261010-104244-639817",
+  "provenance": "LOCAL_BUILD_OBSERVATION",
+  "detector_executed": false,
+  "linux_trace": "NOT_RUN",
+  "checks_passed": 18,
+  "note": "Real local build observations; not detector accuracy or Linux tracing"
+}

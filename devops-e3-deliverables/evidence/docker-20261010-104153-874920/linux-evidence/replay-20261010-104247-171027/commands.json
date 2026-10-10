@@ -1,0 +1,209 @@
+[
+  {
+    "argv": [
+      "git",
+      "clone",
+      "/lab/baseline.bundle",
+      "/lab/work/replay-20261010-104247-171027"
+    ],
+    "cwd": "/lab",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "Cloning into '/lab/work/replay-20261010-104247-171027'...\n"
+  },
+  {
+    "argv": [
+      "git",
+      "switch",
+      "--detach",
+      "C0"
+    ],
+    "cwd": "/lab/work/replay-20261010-104247-171027",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "HEAD is now at d7b80ca C0: E3 course baseline\n"
+  },
+  {
+    "argv": [
+      "git",
+      "rev-parse",
+      "HEAD"
+    ],
+    "cwd": "/lab/work/replay-20261010-104247-171027",
+    "exit_code": 0,
+    "stdout": "d7b80ca46543a012b0a4161a87db1164505fcd43\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "make",
+      "clean"
+    ],
+    "cwd": "/lab/work/replay-20261010-104247-171027",
+    "exit_code": 0,
+    "stdout": "rm -f main.o app\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "make"
+    ],
+    "cwd": "/lab/work/replay-20261010-104247-171027",
+    "exit_code": 0,
+    "stdout": "cc -O0 -c main.c -o main.o\ncc main.o -o app\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "./app"
+    ],
+    "cwd": "/lab/work/replay-20261010-104247-171027",
+    "exit_code": 0,
+    "stdout": "10\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "git",
+      "switch",
+      "--detach",
+      "C1"
+    ],
+    "cwd": "/lab/work/replay-20261010-104247-171027",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "Previous HEAD position was d7b80ca C0: E3 course baseline\nHEAD is now at ab7f38f C1: E3 course baseline\n"
+  },
+  {
+    "argv": [
+      "git",
+      "rev-parse",
+      "HEAD"
+    ],
+    "cwd": "/lab/work/replay-20261010-104247-171027",
+    "exit_code": 0,
+    "stdout": "ab7f38f676d8d63f5c8ce7d51b0bd53cf64cd2cb\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "make",
+      "clean"
+    ],
+    "cwd": "/lab/work/replay-20261010-104247-171027",
+    "exit_code": 0,
+    "stdout": "rm -f main.o app\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "make"
+    ],
+    "cwd": "/lab/work/replay-20261010-104247-171027",
+    "exit_code": 0,
+    "stdout": "cc -O0 -c main.c -o main.o\ncc main.o -o app\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "./app"
+    ],
+    "cwd": "/lab/work/replay-20261010-104247-171027",
+    "exit_code": 0,
+    "stdout": "12\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "git",
+      "switch",
+      "--detach",
+      "C2"
+    ],
+    "cwd": "/lab/work/replay-20261010-104247-171027",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "Previous HEAD position was ab7f38f C1: E3 course baseline\nHEAD is now at dd07243 C2: E3 course baseline\n"
+  },
+  {
+    "argv": [
+      "git",
+      "rev-parse",
+      "HEAD"
+    ],
+    "cwd": "/lab/work/replay-20261010-104247-171027",
+    "exit_code": 0,
+    "stdout": "dd07243e387fb0d7abf79b50a3933c436857a905\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "git",
+      "diff",
+      "--name-only",
+      "C1",
+      "C2"
+    ],
+    "cwd": "/lab/work/replay-20261010-104247-171027",
+    "exit_code": 0,
+    "stdout": "Makefile\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "make"
+    ],
+    "cwd": "/lab/work/replay-20261010-104247-171027",
+    "exit_code": 0,
+    "stdout": "make: 'app' is up to date.\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "./app"
+    ],
+    "cwd": "/lab/work/replay-20261010-104247-171027",
+    "exit_code": 0,
+    "stdout": "12\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "make",
+      "clean"
+    ],
+    "cwd": "/lab/work/replay-20261010-104247-171027",
+    "exit_code": 0,
+    "stdout": "rm -f main.o app\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "make"
+    ],
+    "cwd": "/lab/work/replay-20261010-104247-171027",
+    "exit_code": 0,
+    "stdout": "cc -O0 -DMODE=7 -c main.c -o main.o\ncc main.o -o app\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "./app"
+    ],
+    "cwd": "/lab/work/replay-20261010-104247-171027",
+    "exit_code": 0,
+    "stdout": "19\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "git",
+      "status",
+      "--porcelain"
+    ],
+    "cwd": "/lab/work/replay-20261010-104247-171027",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  }
+]

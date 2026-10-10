@@ -1,0 +1,4 @@
+{
+  "C1": "cc -O0 -c main.c -o main.o",
+  "C2": "cc -O0 -DMODE=7 -c main.c -o main.o"
+}

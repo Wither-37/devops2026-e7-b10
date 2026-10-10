@@ -1,0 +1,22 @@
+{
+  "provenance": "INSTRUCTOR_ORACLE",
+  "scope": "main.o 的项目内文件读取/声明，不含系统头文件、链接、Makefile 读取",
+  "edge_direction": "target -> dependency",
+  "source": "E3 课件派生小样本的人工推导；不是 BuildChecker/EChecker 运行输出",
+  "md-rd": {
+    "actual_edges": [["main.o", "main.c"], ["main.o", "config.h"]],
+    "declared_edges": [["main.o", "main.c"], ["main.o", "unused.h"]]
+  },
+  "C0": {
+    "actual_edges": [["main.o", "main.c"], ["main.o", "config.h"]],
+    "declared_edges": [["main.o", "main.c"], ["main.o", "config.h"]]
+  },
+  "C1": {
+    "actual_edges": [["main.o", "main.c"], ["main.o", "config.h"], ["main.o", "feature.h"]],
+    "declared_edges": [["main.o", "main.c"], ["main.o", "config.h"]]
+  },
+  "C2": {
+    "actual_edges": [["main.o", "main.c"], ["main.o", "config.h"], ["main.o", "feature.h"]],
+    "declared_edges": [["main.o", "main.c"], ["main.o", "config.h"]]
+  }
+}

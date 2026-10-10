@@ -1,0 +1,49 @@
+[
+    {
+        "Id": "sha256:a15e0c7cf5bc1e4478b151aeb1143ddf5fd40097d4af1877b7d7cc5173e2417c",
+        "RepoTags": [
+            "nju-e3-a10:20261010-104153-874920"
+        ],
+        "RepoDigests": [],
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-10-10T02:42:43.363691005Z",
+        "Config": {
+            "Env": [
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+            ],
+            "Cmd": [
+                "sh",
+                "-c",
+                "python3 scripts/run_baseline.py && python3 scripts/replay_bundle.py baseline.bundle && python3 scripts/capture_linux_trace.py"
+            ],
+            "WorkingDir": "/lab",
+            "ArgsEscaped": true
+        },
+        "Architecture": "arm64",
+        "Os": "linux",
+        "Size": 409069849,
+        "GraphDriver": {
+            "Data": {
+                "LowerDir": "/var/lib/docker/overlay2/qlgk3bprwds15x1c7k82298uw/diff:/var/lib/docker/overlay2/888fwg1wfi075nsm7f1u3qn0g/diff:/var/lib/docker/overlay2/wcpc5527upf8w9q5ivole5vcr/diff:/var/lib/docker/overlay2/v6u4ep05hxm83x43ii0p1wun9/diff:/var/lib/docker/overlay2/0879be508945c0673d2a62f745aba34fb66ab18e3cd464393a3e0f5b82a1a72e/diff",
+                "MergedDir": "/var/lib/docker/overlay2/z5ts3g4puro34r9tqjy08l00t/merged",
+                "UpperDir": "/var/lib/docker/overlay2/z5ts3g4puro34r9tqjy08l00t/diff",
+                "WorkDir": "/var/lib/docker/overlay2/z5ts3g4puro34r9tqjy08l00t/work"
+            },
+            "Name": "overlay2"
+        },
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:dca69811453d69d10b6c0345a5c49147162abe20a2f77802d66efc60667949ea",
+                "sha256:9836aa2530f4ed81318bd19aa0d02c7d1ddb7a8bf355dcea14fead21c1536559",
+                "sha256:e957fa650c782d6f36bc0dfd15d9b42491c9c765e688f0eae4a4eb22bcb494e5",
+                "sha256:b34b7c50871fb9a0c76ea4e2e1646e5af4e1cf0a48228d4b63803ec681365324",
+                "sha256:491343f163c32515b7b7e74695a1948601e1a7cc8158d1ca21b970660644d9d1",
+                "sha256:34aee1cb3f4d86bba350f02f28beb74428a8fe2bbf278a1a3968dcc71d6acc4e"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-10-10T02:42:44.393048589Z"
+        }
+    }
+]

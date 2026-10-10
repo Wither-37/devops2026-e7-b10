@@ -1,0 +1,760 @@
+[
+  {
+    "argv": [
+      "git",
+      "--version"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817",
+    "exit_code": 0,
+    "stdout": "git version 2.39.5\n",
+    "stderr": "",
+    "seconds": 0.001024
+  },
+  {
+    "argv": [
+      "make",
+      "--version"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817",
+    "exit_code": 0,
+    "stdout": "GNU Make 4.3\nBuilt for aarch64-unknown-linux-gnu\nCopyright (C) 1988-2020 Free Software Foundation, Inc.\nLicense GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>\nThis is free software: you are free to change and redistribute it.\nThere is NO WARRANTY, to the extent permitted by law.\n",
+    "stderr": "",
+    "seconds": 0.00061
+  },
+  {
+    "argv": [
+      "cc",
+      "--version"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817",
+    "exit_code": 0,
+    "stdout": "cc (Debian 12.2.0-14+deb12u1) 12.2.0\nCopyright (C) 2022 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+    "stderr": "",
+    "seconds": 0.000827
+  },
+  {
+    "argv": [
+      "python3",
+      "--version"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817",
+    "exit_code": 0,
+    "stdout": "Python 3.11.2\n",
+    "stderr": "",
+    "seconds": 0.000551
+  },
+  {
+    "argv": [
+      "make"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/md-rd",
+    "exit_code": 0,
+    "stdout": "cc -O0 -c main.c -o main.o\ncc main.o -o app\n",
+    "stderr": "",
+    "seconds": 0.03172
+  },
+  {
+    "argv": [
+      "./app"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/md-rd",
+    "exit_code": 0,
+    "stdout": "1\n",
+    "stderr": "",
+    "seconds": 0.000386
+  },
+  {
+    "argv": [
+      "make"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/md-rd",
+    "exit_code": 0,
+    "stdout": "make: 'app' is up to date.\n",
+    "stderr": "",
+    "seconds": 0.002352
+  },
+  {
+    "argv": [
+      "./app"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/md-rd",
+    "exit_code": 0,
+    "stdout": "1\n",
+    "stderr": "",
+    "seconds": 0.000847
+  },
+  {
+    "argv": [
+      "make",
+      "clean"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/md-rd",
+    "exit_code": 0,
+    "stdout": "rm -f main.o app\n",
+    "stderr": "",
+    "seconds": 0.002139
+  },
+  {
+    "argv": [
+      "make"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/md-rd",
+    "exit_code": 0,
+    "stdout": "cc -O0 -c main.c -o main.o\ncc main.o -o app\n",
+    "stderr": "",
+    "seconds": 0.032247
+  },
+  {
+    "argv": [
+      "./app"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/md-rd",
+    "exit_code": 0,
+    "stdout": "2\n",
+    "stderr": "",
+    "seconds": 0.000455
+  },
+  {
+    "argv": [
+      "make"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/md-rd",
+    "exit_code": 0,
+    "stdout": "cc -O0 -c main.c -o main.o\ncc main.o -o app\n",
+    "stderr": "",
+    "seconds": 0.035215
+  },
+  {
+    "argv": [
+      "./app"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/md-rd",
+    "exit_code": 0,
+    "stdout": "2\n",
+    "stderr": "",
+    "seconds": 0.000446
+  },
+  {
+    "argv": [
+      "make",
+      "-pn"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/md-rd",
+    "exit_code": 0,
+    "stdout": "make: 'app' is up to date.\n# GNU Make 4.3\n# Built for aarch64-unknown-linux-gnu\n# Copyright (C) 1988-2020 Free Software Foundation, Inc.\n# License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>\n# This is free software: you are free to change and redistribute it.\n# There is NO WARRANTY, to the extent permitted by law.\n\n# Make data base, printed on Sat Oct 10 02:42:46 2026\n\n# Variables\n\n# default\nPREPROCESS.S = $(CC) -E $(CPPFLAGS)\n# default\nCOMPILE.m = $(OBJC) $(OBJCFLAGS) $(CPPFLAGS) $(TARGET_ARCH) -c\n# default\nARFLAGS = rv\n# default\nAS = as\n# environment\nLC_ALL = C\n# default\nAR = ar\n# default\nOBJC = cc\n# default\nLINK.S = $(CC) $(ASFLAGS) $(CPPFLAGS) $(LDFLAGS) $(TARGET_MACH)\n# default\nLINK.s = $(CC) $(ASFLAGS) $(LDFLAGS) $(TARGET_MACH)\n# default\nMAKE_COMMAND := make\n# automatic\n@D = $(patsubst %/,%,$(dir $@))\n# default\nCOFLAGS = \n# default\nCOMPILE.mod = $(M2C) $(M2FLAGS) $(MODFLAGS) $(TARGET_ARCH)\n# default\n.VARIABLES := \n# environment\nPWD = /lab\n# automatic\n%D = $(patsubst %/,%,$(dir $%))\n# environment\nHOSTNAME = 8666962912b9\n# default\nLINK.o = $(CC) $(LDFLAGS) $(TARGET_ARCH)\n# default\nTEXI2DVI = texi2dvi\n# automatic\n^D = $(patsubst %/,%,$(dir $^))\n# automatic\n%F = $(notdir $%)\n# default\nLEX.l = $(LEX) $(LFLAGS) -t\n# default\n.LOADED := \n# default\n.INCLUDE_DIRS = /usr/local/include /usr/include /usr/include\n# default\nCOMPILE.c = $(CC) $(CFLAGS) $(CPPFLAGS) $(TARGET_ARCH) -c\n# makefile\nMAKEFLAGS = np\n# default\nLINK.f = $(FC) $(FFLAGS) $(LDFLAGS) $(TARGET_ARCH)\n# default\nTANGLE = tangle\n# makefile\nCURDIR := /lab/work/20261010-104244-639817/md-rd\n# default\nPREPROCESS.F = $(FC) $(FFLAGS) $(CPPFLAGS) $(TARGET_ARCH) -F\n# automatic\n*D = $(patsubst %/,%,$(dir $*))\n# environment\nMFLAGS = -np\n# default\nCOMPILE.p = $(PC) $(PFLAGS) $(CPPFLAGS) $(TARGET_ARCH) -c\n# default\n.SHELLFLAGS := -c\n# default\nM2C = m2c\n# default\nCOMPILE.cpp = $(COMPILE.cc)\n# default\nTEX = tex\n# automatic\n+D = $(patsubst %/,%,$(dir $+))\n# makefile (from 'Makefile', line 1)\nMAKEFILE_LIST := Makefile\n# default\nF77FLAGS = $(FFLAGS)\n# automatic\n@F = $(notdir $@)\n# automatic\n?D = $(patsubst %/,%,$(dir $?))\n# default\nCOMPILE.def = $(M2C) $(M2FLAGS) $(DEFFLAGS) $(TARGET_ARCH)\n# default\nCTANGLE = ctangle\n# automatic\n*F = $(notdir $*)\n# automatic\n<D = $(patsubst %/,%,$(dir $<))\n# default\nCOMPILE.C = $(COMPILE.cc)\n# default\nYACC.m = $(YACC) $(YFLAGS)\n# default\nLINK.C = $(LINK.cc)\n# default\nMAKE_HOST := aarch64-unknown-linux-gnu\n# default\nLINK.c = $(CC) $(CFLAGS) $(CPPFLAGS) $(LDFLAGS) $(TARGET_ARCH)\n# default\nSHELL := /bin/sh\n# default\nLINK.F = $(FC) $(FFLAGS) $(CPPFLAGS) $(LDFLAGS) $(TARGET_ARCH)\n# environment\nGIT_CONFIG_NOSYSTEM = 1\n# environment\nMAKELEVEL := 0\n# default\nMAKE = $(MAKE_COMMAND)\n# default\nFC = f77\n# environment\nPATH = /usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin\n# default\nLINT = lint\n# default\nPC = pc\n# default\nMAKEFILES := \n# automatic\n^F = $(notdir $^)\n# default\nLEX.m = $(LEX) $(LFLAGS) -t\n# default\n.LIBPATTERNS = lib%.so lib%.a\n# default\nCPP = $(CC) -E\n# default\nLINK.cc = $(CXX) $(CXXFLAGS) $(CPPFLAGS) $(LDFLAGS) $(TARGET_ARCH)\n# default\nCHECKOUT,v = +$(if $(wildcard $@),,$(CO) $(COFLAGS) $< $@)\n# default\nCOMPILE.f = $(FC) $(FFLAGS) $(TARGET_ARCH) -c\n# default\nCOMPILE.r = $(FC) $(FFLAGS) $(RFLAGS) $(TARGET_ARCH) -c\n# default\nCOMPILE.S = $(CC) $(ASFLAGS) $(CPPFLAGS) $(TARGET_MACH) -c\n# automatic\n?F = $(notdir $?)\n# default\nGET = get\n# default\nLINK.r = $(FC) $(FFLAGS) $(RFLAGS) $(LDFLAGS) $(TARGET_ARCH)\n# automatic\n+F = $(notdir $+)\n# environment\nGIT_CONFIG_GLOBAL = /dev/null\n# default\nMAKEINFO = makeinfo\n# 'override' directive\nGNUMAKEFLAGS := \n# default\nPREPROCESS.r = $(FC) $(FFLAGS) $(RFLAGS) $(TARGET_ARCH) -F\n# default\nLINK.m = $(OBJC) $(OBJCFLAGS) $(CPPFLAGS) $(LDFLAGS) $(TARGET_ARCH)\n# default\nLINK.p = $(PC) $(PFLAGS) $(CPPFLAGS) $(LDFLAGS) $(TARGET_ARCH)\n# default\nYACC = yacc\n# makefile\n.DEFAULT_GOAL := app\n# default\nRM = rm -f\n# default\nWEAVE = weave\n# default\nMAKE_VERSION := 4.3\n# default\nF77 = $(FC)\n# default\nCWEAVE = cweave\n# default\nYACC.y = $(YACC) $(YFLAGS)\n# default\nLINK.cpp = $(LINK.cc)\n# default\nCO = co\n# makefile (from 'Makefile', line 2)\nCFLAGS = -O0\n# environment\nLC_CTYPE = C.UTF-8\n# default\nOUTPUT_OPTION = -o $@\n# default\nCOMPILE.s = $(AS) $(ASFLAGS) $(TARGET_MACH)\n# environment\nHOME = /root\n# default\nLEX = lex\n# default\nLINT.c = $(LINT) $(LINTFLAGS) $(CPPFLAGS) $(TARGET_ARCH)\n# default\nCOMPILE.F = $(FC) $(FFLAGS) $(CPPFLAGS) $(TARGET_ARCH) -c\n# default\n.RECIPEPREFIX := \n# automatic\n<F = $(notdir $<)\n# default\nSUFFIXES := .out .a .ln .o .c .cc .C .cpp .p .f .F .m .r .y .l .ym .yl .s .S .mod .sym .def .h .info .dvi .tex .texinfo .texi .txinfo .w .ch .web .sh .elc .el\n# default\nLD = ld\n# default\n.FEATURES := target-specific order-only second-expansion else-if shortest-stem undefine oneshell nocomment grouped-target extra-prereqs archives jobserver output-sync check-symlink load\n# default\nCXX = g++\n# makefile (from 'Makefile', line 1)\nCC = cc\n# default\nCOMPILE.cc = $(CXX) $(CXXFLAGS) $(CPPFLAGS) $(TARGET_ARCH) -c\n# variable set hash-table stats:\n# Load=106/1024=10%, Rehash=0, Collisions=4/136=3%\n\n# Pattern-specific Variable Values\n\n# No pattern-specific variable values.\n\n# Directories\n\n# RCS: could not be stat'd.\n# SCCS: could not be stat'd.\n# . (device 63, inode 8460): 8 files, 22 impossibilities.\n\n# 8 files, 22 impossibilities in 3 directories.\n\n# Implicit Rules\n\n%.out:\n\n%.a:\n\n%.ln:\n\n%.o:\n\n%: %.o\n#  recipe to execute (built-in):\n\t$(LINK.o) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n%.c:\n\n%: %.c\n#  recipe to execute (built-in):\n\t$(LINK.c) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n%.ln: %.c\n#  recipe to execute (built-in):\n\t$(LINT.c) -C$* $<\n\n%.o: %.c\n#  recipe to execute (built-in):\n\t$(COMPILE.c) $(OUTPUT_OPTION) $<\n\n%.cc:\n\n%: %.cc\n#  recipe to execute (built-in):\n\t$(LINK.cc) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n%.o: %.cc\n#  recipe to execute (built-in):\n\t$(COMPILE.cc) $(OUTPUT_OPTION) $<\n\n%.C:\n\n%: %.C\n#  recipe to execute (built-in):\n\t$(LINK.C) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n%.o: %.C\n#  recipe to execute (built-in):\n\t$(COMPILE.C) $(OUTPUT_OPTION) $<\n\n%.cpp:\n\n%: %.cpp\n#  recipe to execute (built-in):\n\t$(LINK.cpp) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n%.o: %.cpp\n#  recipe to execute (built-in):\n\t$(COMPILE.cpp) $(OUTPUT_OPTION) $<\n\n%.p:\n\n%: %.p\n#  recipe to execute (built-in):\n\t$(LINK.p) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n%.o: %.p\n#  recipe to execute (built-in):\n\t$(COMPILE.p) $(OUTPUT_OPTION) $<\n\n%.f:\n\n%: %.f\n#  recipe to execute (built-in):\n\t$(LINK.f) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n%.o: %.f\n#  recipe to execute (built-in):\n\t$(COMPILE.f) $(OUTPUT_OPTION) $<\n\n%.F:\n\n%: %.F\n#  recipe to execute (built-in):\n\t$(LINK.F) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n%.o: %.F\n#  recipe to execute (built-in):\n\t$(COMPILE.F) $(OUTPUT_OPTION) $<\n\n%.f: %.F\n#  recipe to execute (built-in):\n\t$(PREPROCESS.F) $(OUTPUT_OPTION) $<\n\n%.m:\n\n%: %.m\n#  recipe to execute (built-in):\n\t$(LINK.m) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n%.o: %.m\n#  recipe to execute (built-in):\n\t$(COMPILE.m) $(OUTPUT_OPTION) $<\n\n%.r:\n\n%: %.r\n#  recipe to execute (built-in):\n\t$(LINK.r) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n%.o: %.r\n#  recipe to execute (built-in):\n\t$(COMPILE.r) $(OUTPUT_OPTION) $<\n\n%.f: %.r\n#  recipe to execute (built-in):\n\t$(PREPROCESS.r) $(OUTPUT_OPTION) $<\n\n%.y:\n\n%.ln: %.y\n#  recipe to execute (built-in):\n\t$(YACC.y) $< \n\t $(LINT.c) -C$* y.tab.c \n\t $(RM) y.tab.c\n\n%.c: %.y\n#  recipe to execute (built-in):\n\t$(YACC.y) $< \n\t mv -f y.tab.c $@\n\n%.l:\n\n%.ln: %.l\n#  recipe to execute (built-in):\n\t@$(RM) $*.c\n\t $(LEX.l) $< > $*.c\n\t$(LINT.c) -i $*.c -o $@\n\t $(RM) $*.c\n\n%.c: %.l\n#  recipe to execute (built-in):\n\t@$(RM) $@ \n\t $(LEX.l) $< > $@\n\n%.r: %.l\n#  recipe to execute (built-in):\n\t$(LEX.l) $< > $@ \n\t mv -f lex.yy.r $@\n\n%.ym:\n\n%.m: %.ym\n#  recipe to execute (built-in):\n\t$(YACC.m) $< \n\t mv -f y.tab.c $@\n\n%.yl:\n\n%.s:\n\n%: %.s\n#  recipe to execute (built-in):\n\t$(LINK.s) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n%.o: %.s\n#  recipe to execute (built-in):\n\t$(COMPILE.s) -o $@ $<\n\n%.S:\n\n%: %.S\n#  recipe to execute (built-in):\n\t$(LINK.S) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n%.o: %.S\n#  recipe to execute (built-in):\n\t$(COMPILE.S) -o $@ $<\n\n%.s: %.S\n#  recipe to execute (built-in):\n\t$(PREPROCESS.S) $< > $@\n\n%.mod:\n\n%: %.mod\n#  recipe to execute (built-in):\n\t$(COMPILE.mod) -o $@ -e $@ $^\n\n%.o: %.mod\n#  recipe to execute (built-in):\n\t$(COMPILE.mod) -o $@ $<\n\n%.sym:\n\n%.def:\n\n%.sym: %.def\n#  recipe to execute (built-in):\n\t$(COMPILE.def) -o $@ $<\n\n%.h:\n\n%.info:\n\n%.dvi:\n\n%.tex:\n\n%.dvi: %.tex\n#  recipe to execute (built-in):\n\t$(TEX) $<\n\n%.texinfo:\n\n%.info: %.texinfo\n#  recipe to execute (built-in):\n\t$(MAKEINFO) $(MAKEINFO_FLAGS) $< -o $@\n\n%.dvi: %.texinfo\n#  recipe to execute (built-in):\n\t$(TEXI2DVI) $(TEXI2DVI_FLAGS) $<\n\n%.texi:\n\n%.info: %.texi\n#  recipe to execute (built-in):\n\t$(MAKEINFO) $(MAKEINFO_FLAGS) $< -o $@\n\n%.dvi: %.texi\n#  recipe to execute (built-in):\n\t$(TEXI2DVI) $(TEXI2DVI_FLAGS) $<\n\n%.txinfo:\n\n%.info: %.txinfo\n#  recipe to execute (built-in):\n\t$(MAKEINFO) $(MAKEINFO_FLAGS) $< -o $@\n\n%.dvi: %.txinfo\n#  recipe to execute (built-in):\n\t$(TEXI2DVI) $(TEXI2DVI_FLAGS) $<\n\n%.w:\n\n%.c: %.w\n#  recipe to execute (built-in):\n\t$(CTANGLE) $< - $@\n\n%.tex: %.w\n#  recipe to execute (built-in):\n\t$(CWEAVE) $< - $@\n\n%.ch:\n\n%.web:\n\n%.p: %.web\n#  recipe to execute (built-in):\n\t$(TANGLE) $<\n\n%.tex: %.web\n#  recipe to execute (built-in):\n\t$(WEAVE) $<\n\n%.sh:\n\n%: %.sh\n#  recipe to execute (built-in):\n\tcat $< >$@ \n\t chmod a+x $@\n\n%.elc:\n\n%.el:\n\n(%): %\n#  recipe to execute (built-in):\n\t$(AR) $(ARFLAGS) $@ $<\n\n%.out: %\n#  recipe to execute (built-in):\n\t@rm -f $@ \n\t cp $< $@\n\n%.c: %.w %.ch\n#  recipe to execute (built-in):\n\t$(CTANGLE) $^ $@\n\n%.tex: %.w %.ch\n#  recipe to execute (built-in):\n\t$(CWEAVE) $^ $@\n\n%:: %,v\n#  recipe to execute (built-in):\n\t$(CHECKOUT,v)\n\n%:: RCS/%,v\n#  recipe to execute (built-in):\n\t$(CHECKOUT,v)\n\n%:: RCS/%\n#  recipe to execute (built-in):\n\t$(CHECKOUT,v)\n\n%:: s.%\n#  recipe to execute (built-in):\n\t$(GET) $(GFLAGS) $(SCCS_OUTPUT_OPTION) $<\n\n%:: SCCS/s.%\n#  recipe to execute (built-in):\n\t$(GET) $(GFLAGS) $(SCCS_OUTPUT_OPTION) $<\n\n# 92 implicit rules, 5 (5.4%) terminal.\n# Files\n\n# Not a target:\n.cpp:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(LINK.cpp) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n# Not a target:\n.c.o:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(COMPILE.c) $(OUTPUT_OPTION) $<\n\n# Not a target:\n.h:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.sh:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\tcat $< >$@ \n\t chmod a+x $@\n\n# Not a target:\n.ch:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\napp: main.o\n#  Implicit rule search has not been done.\n#  Last modified 2026-10-10 02:42:46.088650006\n#  File has been updated.\n#  Successfully updated.\n#  recipe to execute (from 'Makefile', line 5):\n\t$(CC) main.o -o app\n\n# Not a target:\n.r.f:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(PREPROCESS.r) $(OUTPUT_OPTION) $<\n\n# Not a target:\n.dvi:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.def.sym:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(COMPILE.def) -o $@ $<\n\n# Not a target:\n.m.o:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(COMPILE.m) $(OUTPUT_OPTION) $<\n\n# Not a target:\n.lm.m:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t@$(RM) $@ \n\t $(LEX.m) $< > $@\n\n# Not a target:\n.p.o:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(COMPILE.p) $(OUTPUT_OPTION) $<\n\n# Not a target:\n.texinfo:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.ln:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.C:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(LINK.C) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n# Not a target:\n.web:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\nunused.h:\n#  Implicit rule search has been done.\n#  Last modified 2026-10-10 02:42:46.053650006\n#  File has been updated.\n#  Successfully updated.\n\n# Not a target:\n.elc:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.y.ln:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(YACC.y) $< \n\t $(LINT.c) -C$* y.tab.c \n\t $(RM) y.tab.c\n\n# Not a target:\n.l.c:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t@$(RM) $@ \n\t $(LEX.l) $< > $@\n\n# Not a target:\nMakefile:\n#  Implicit rule search has been done.\n#  Last modified 2026-10-09 09:53:06.681907186\n#  File has been updated.\n#  Successfully updated.\n\n# Not a target:\n.sym:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.r.o:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(COMPILE.r) $(OUTPUT_OPTION) $<\n\n# Not a target:\n.mod:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(COMPILE.mod) -o $@ -e $@ $^\n\n# Not a target:\n.def:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.S:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(LINK.S) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n# Not a target:\n.texi.dvi:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(TEXI2DVI) $(TEXI2DVI_FLAGS) $<\n\n# Not a target:\n.txinfo.dvi:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(TEXI2DVI) $(TEXI2DVI_FLAGS) $<\n\n# Not a target:\n.y.c:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(YACC.y) $< \n\t mv -f y.tab.c $@\n\nclean:\n#  Phony target (prerequisite of .PHONY).\n#  Implicit rule search has not been done.\n#  File does not exist.\n#  File has not been updated.\n#  recipe to execute (from 'Makefile', line 12):\n\trm -f main.o app\n\n# Not a target:\n.cpp.o:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(COMPILE.cpp) $(OUTPUT_OPTION) $<\n\n# Not a target:\n.el:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.cc:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(LINK.cc) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n# Not a target:\n.tex:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.m:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(LINK.m) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n# Not a target:\n.F:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(LINK.F) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n# Not a target:\n.web.tex:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(WEAVE) $<\n\n# Not a target:\n.texinfo.info:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(MAKEINFO) $(MAKEINFO_FLAGS) $< -o $@\n\n# Not a target:\n.ym.m:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(YACC.m) $< \n\t mv -f y.tab.c $@\n\n# Not a target:\n.l:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.f:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(LINK.f) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n# Not a target:\n.texi:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.DEFAULT:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.r:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(LINK.r) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n# Not a target:\n.a:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.w.tex:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(CWEAVE) $< - $@\n\n# Not a target:\n.s.o:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(COMPILE.s) -o $@ $<\n\n# Not a target:\n.txinfo:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.c.ln:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(LINT.c) -C$* $<\n\n# Not a target:\n.tex.dvi:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(TEX) $<\n\n# Not a target:\n.info:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.out:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.texinfo.dvi:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(TEXI2DVI) $(TEXI2DVI_FLAGS) $<\n\n# Not a target:\n.F.o:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(COMPILE.F) $(OUTPUT_OPTION) $<\n\n# Not a target:\nmain.c:\n#  Implicit rule search has been done.\n#  Last modified 2026-10-09 09:53:06.629830194\n#  File has been updated.\n#  Successfully updated.\n\nmain.o: main.c unused.h\n#  Implicit rule search has not been done.\n#  Last modified 2026-10-10 02:42:46.076650006\n#  File has been updated.\n#  Successfully updated.\n#  recipe to execute (from 'Makefile', line 8):\n\t$(CC) $(CFLAGS) -c main.c -o main.o\n\n# Not a target:\n.yl:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.s:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(LINK.s) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n# Not a target:\n.S.o:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(COMPILE.S) -o $@ $<\n\n# Not a target:\n.o:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(LINK.o) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n# Not a target:\n.C.o:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(COMPILE.C) $(OUTPUT_OPTION) $<\n\n# Not a target:\n.c:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(LINK.c) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n# Not a target:\n.txinfo.info:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(MAKEINFO) $(MAKEINFO_FLAGS) $< -o $@\n\n# Not a target:\n.texi.info:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(MAKEINFO) $(MAKEINFO_FLAGS) $< -o $@\n\n# Not a target:\n.y:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.l.r:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(LEX.l) $< > $@ \n\t mv -f lex.yy.r $@\n\n# Not a target:\n.p:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(LINK.p) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n# Not a target:\n.l.ln:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t@$(RM) $*.c\n\t $(LEX.l) $< > $*.c\n\t$(LINT.c) -i $*.c -o $@\n\t $(RM) $*.c\n\n# Not a target:\n.w:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.SUFFIXES: .out .a .ln .o .c .cc .C .cpp .p .f .F .m .r .y .l .ym .yl .s .S .mod .sym .def .h .info .dvi .tex .texinfo .texi .txinfo .w .ch .web .sh .elc .el\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n.PHONY: clean\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.mod.o:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(COMPILE.mod) -o $@ $<\n\n# Not a target:\n.web.p:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(TANGLE) $<\n\n# Not a target:\n.S.s:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(PREPROCESS.S) $< > $@\n\n# Not a target:\n.f.o:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(COMPILE.f) $(OUTPUT_OPTION) $<\n\n# Not a target:\n.ym:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.cc.o:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(COMPILE.cc) $(OUTPUT_OPTION) $<\n\n# Not a target:\n.F.f:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(PREPROCESS.F) $(OUTPUT_OPTION) $<\n\n# Not a target:\n.w.c:\n#  Builtin rule\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  recipe to execute (built-in):\n\t$(CTANGLE) $< - $@\n\n# files hash-table stats:\n# Load=79/1024=8%, Rehash=0, Collisions=119/1521=8%\n# VPATH Search Paths\n\n# No 'vpath' search paths.\n\n# No general ('VPATH' variable) search path.\n\n# strcache buffers: 1 (0) / strings = 274 / storage = 2813 B / avg = 10 B\n# current buf: size = 8162 B / used = 2813 B / count = 274 / avg = 10 B\n\n# strcache performance: lookups = 481 / hit rate = 43%\n# hash-table stats:\n# Load=274/8192=3%, Rehash=0, Collisions=9/481=2%\n# Finished Make data base on Sat Oct 10 02:42:46 2026\n\n",
+    "stderr": "",
+    "seconds": 0.001753
+  },
+  {
+    "argv": [
+      "git",
+      "init",
+      "-b",
+      "baseline"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "Initialized empty Git repository in /lab/work/20261010-104244-639817/commits/.git/\n",
+    "stderr": "",
+    "seconds": 0.001992
+  },
+  {
+    "argv": [
+      "git",
+      "config",
+      "user.name",
+      "ZengYY1117"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "seconds": 0.000742
+  },
+  {
+    "argv": [
+      "git",
+      "config",
+      "user.email",
+      "ZengYY1117@noreply.gitcode.com"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "seconds": 0.00071
+  },
+  {
+    "argv": [
+      "git",
+      "add",
+      "."
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "seconds": 0.001602
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "core.hooksPath=/dev/null",
+      "-c",
+      "commit.gpgsign=false",
+      "commit",
+      "-m",
+      "C0: E3 course baseline"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "[baseline (root-commit) 053a737] C0: E3 course baseline\n 4 files changed, 26 insertions(+)\n create mode 100644 .gitignore\n create mode 100644 Makefile\n create mode 100644 config.h\n create mode 100644 main.c\n",
+    "stderr": "",
+    "seconds": 0.003229
+  },
+  {
+    "argv": [
+      "git",
+      "tag",
+      "C0"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "seconds": 0.000835
+  },
+  {
+    "argv": [
+      "git",
+      "rev-parse",
+      "HEAD"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "053a737ecae8a67032047821966b3f3997a201ce\n",
+    "stderr": "",
+    "seconds": 0.000601
+  },
+  {
+    "argv": [
+      "git",
+      "show",
+      "-s",
+      "--format=%P",
+      "HEAD"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "\n",
+    "stderr": "",
+    "seconds": 0.000802
+  },
+  {
+    "argv": [
+      "git",
+      "ls-files"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": ".gitignore\nMakefile\nconfig.h\nmain.c\n",
+    "stderr": "",
+    "seconds": 0.000633
+  },
+  {
+    "argv": [
+      "make",
+      "clean"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "rm -f main.o app\n",
+    "stderr": "",
+    "seconds": 0.001228
+  },
+  {
+    "argv": [
+      "make"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "cc -O0 -c main.c -o main.o\ncc main.o -o app\n",
+    "stderr": "",
+    "seconds": 0.027582
+  },
+  {
+    "argv": [
+      "./app"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "10\n",
+    "stderr": "",
+    "seconds": 0.000422
+  },
+  {
+    "argv": [
+      "git",
+      "add",
+      "."
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "seconds": 0.001317
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "core.hooksPath=/dev/null",
+      "-c",
+      "commit.gpgsign=false",
+      "commit",
+      "-m",
+      "C1: E3 course baseline"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "[baseline 87aca62] C1: E3 course baseline\n 2 files changed, 3 insertions(+), 1 deletion(-)\n create mode 100644 feature.h\n",
+    "stderr": "",
+    "seconds": 0.002694
+  },
+  {
+    "argv": [
+      "git",
+      "tag",
+      "C1"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "seconds": 0.000863
+  },
+  {
+    "argv": [
+      "git",
+      "rev-parse",
+      "HEAD"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "87aca622764a8a7dc10aab3683f4f4558d17d7ce\n",
+    "stderr": "",
+    "seconds": 0.000671
+  },
+  {
+    "argv": [
+      "git",
+      "show",
+      "-s",
+      "--format=%P",
+      "HEAD"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "053a737ecae8a67032047821966b3f3997a201ce\n",
+    "stderr": "",
+    "seconds": 0.000834
+  },
+  {
+    "argv": [
+      "git",
+      "ls-files"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": ".gitignore\nMakefile\nconfig.h\nfeature.h\nmain.c\n",
+    "stderr": "",
+    "seconds": 0.000632
+  },
+  {
+    "argv": [
+      "make",
+      "clean"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "rm -f main.o app\n",
+    "stderr": "",
+    "seconds": 0.00122
+  },
+  {
+    "argv": [
+      "make"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "cc -O0 -c main.c -o main.o\ncc main.o -o app\n",
+    "stderr": "",
+    "seconds": 0.026586
+  },
+  {
+    "argv": [
+      "./app"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "12\n",
+    "stderr": "",
+    "seconds": 0.000399
+  },
+  {
+    "argv": [
+      "make",
+      "-n",
+      "-B",
+      "main.o"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "cc -O0 -c main.c -o main.o\n",
+    "stderr": "",
+    "seconds": 0.000931
+  },
+  {
+    "argv": [
+      "make"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "make: 'app' is up to date.\n",
+    "stderr": "",
+    "seconds": 0.002579
+  },
+  {
+    "argv": [
+      "./app"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "12\n",
+    "stderr": "",
+    "seconds": 0.000724
+  },
+  {
+    "argv": [
+      "make",
+      "clean"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "rm -f main.o app\n",
+    "stderr": "",
+    "seconds": 0.002444
+  },
+  {
+    "argv": [
+      "make"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "cc -O0 -c main.c -o main.o\ncc main.o -o app\n",
+    "stderr": "",
+    "seconds": 0.032001
+  },
+  {
+    "argv": [
+      "./app"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "13\n",
+    "stderr": "",
+    "seconds": 0.00047
+  },
+  {
+    "argv": [
+      "git",
+      "restore",
+      "feature.h"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "seconds": 0.001223
+  },
+  {
+    "argv": [
+      "make",
+      "clean"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "rm -f main.o app\n",
+    "stderr": "",
+    "seconds": 0.001316
+  },
+  {
+    "argv": [
+      "make"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "cc -O0 -c main.c -o main.o\ncc main.o -o app\n",
+    "stderr": "",
+    "seconds": 0.028453
+  },
+  {
+    "argv": [
+      "./app"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "12\n",
+    "stderr": "",
+    "seconds": 0.000436
+  },
+  {
+    "argv": [
+      "git",
+      "add",
+      "."
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "seconds": 0.001284
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "core.hooksPath=/dev/null",
+      "-c",
+      "commit.gpgsign=false",
+      "commit",
+      "-m",
+      "C2: E3 course baseline"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "[baseline c1822a8] C2: E3 course baseline\n 1 file changed, 1 insertion(+), 1 deletion(-)\n",
+    "stderr": "",
+    "seconds": 0.002516
+  },
+  {
+    "argv": [
+      "git",
+      "tag",
+      "C2"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "seconds": 0.000827
+  },
+  {
+    "argv": [
+      "git",
+      "rev-parse",
+      "HEAD"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "c1822a8e619af8b22f4ece04870e2534a30d9c69\n",
+    "stderr": "",
+    "seconds": 0.000644
+  },
+  {
+    "argv": [
+      "git",
+      "show",
+      "-s",
+      "--format=%P",
+      "HEAD"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "87aca622764a8a7dc10aab3683f4f4558d17d7ce\n",
+    "stderr": "",
+    "seconds": 0.000829
+  },
+  {
+    "argv": [
+      "git",
+      "ls-files"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": ".gitignore\nMakefile\nconfig.h\nfeature.h\nmain.c\n",
+    "stderr": "",
+    "seconds": 0.00074
+  },
+  {
+    "argv": [
+      "git",
+      "diff",
+      "--name-only",
+      "C1",
+      "C2"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "Makefile\n",
+    "stderr": "",
+    "seconds": 0.001933
+  },
+  {
+    "argv": [
+      "make",
+      "-n",
+      "-B",
+      "main.o"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "cc -O0 -DMODE=7 -c main.c -o main.o\n",
+    "stderr": "",
+    "seconds": 0.000894
+  },
+  {
+    "argv": [
+      "make"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "make: 'app' is up to date.\n",
+    "stderr": "",
+    "seconds": 0.000812
+  },
+  {
+    "argv": [
+      "./app"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "12\n",
+    "stderr": "",
+    "seconds": 0.000359
+  },
+  {
+    "argv": [
+      "make",
+      "clean"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "rm -f main.o app\n",
+    "stderr": "",
+    "seconds": 0.001231
+  },
+  {
+    "argv": [
+      "make"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "cc -O0 -DMODE=7 -c main.c -o main.o\ncc main.o -o app\n",
+    "stderr": "",
+    "seconds": 0.027585
+  },
+  {
+    "argv": [
+      "./app"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "19\n",
+    "stderr": "",
+    "seconds": 0.000411
+  },
+  {
+    "argv": [
+      "git",
+      "status",
+      "--porcelain"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "seconds": 0.001256
+  },
+  {
+    "argv": [
+      "git",
+      "cat-file",
+      "-t",
+      "053a737ecae8a67032047821966b3f3997a201ce"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "commit\n",
+    "stderr": "",
+    "seconds": 0.000679
+  },
+  {
+    "argv": [
+      "git",
+      "cat-file",
+      "-t",
+      "87aca622764a8a7dc10aab3683f4f4558d17d7ce"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "commit\n",
+    "stderr": "",
+    "seconds": 0.000666
+  },
+  {
+    "argv": [
+      "git",
+      "cat-file",
+      "-t",
+      "c1822a8e619af8b22f4ece04870e2534a30d9c69"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "commit\n",
+    "stderr": "",
+    "seconds": 0.000687
+  },
+  {
+    "argv": [
+      "git",
+      "bundle",
+      "create",
+      "/lab/evidence/20261010-104244-639817/baseline.bundle",
+      "--all"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "seconds": 0.003052
+  },
+  {
+    "argv": [
+      "git",
+      "bundle",
+      "verify",
+      "/lab/evidence/20261010-104244-639817/baseline.bundle"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "The bundle contains these 5 refs:\nc1822a8e619af8b22f4ece04870e2534a30d9c69 refs/heads/baseline\n053a737ecae8a67032047821966b3f3997a201ce refs/tags/C0\n87aca622764a8a7dc10aab3683f4f4558d17d7ce refs/tags/C1\nc1822a8e619af8b22f4ece04870e2534a30d9c69 refs/tags/C2\nc1822a8e619af8b22f4ece04870e2534a30d9c69 HEAD\nThe bundle records a complete history.\nThe bundle uses this hash algorithm: sha1\n",
+    "stderr": "/lab/evidence/20261010-104244-639817/baseline.bundle is okay\n",
+    "seconds": 0.000989
+  },
+  {
+    "argv": [
+      "git",
+      "log",
+      "--reverse",
+      "-p",
+      "--format=fuller"
+    ],
+    "cwd": "/lab/work/20261010-104244-639817/commits",
+    "exit_code": 0,
+    "stdout": "commit 053a737ecae8a67032047821966b3f3997a201ce\nAuthor:     ZengYY1117 <ZengYY1117@noreply.gitcode.com>\nAuthorDate: Sat Oct 10 02:42:46 2026 +0000\nCommit:     ZengYY1117 <ZengYY1117@noreply.gitcode.com>\nCommitDate: Sat Oct 10 02:42:46 2026 +0000\n\n    C0: E3 course baseline\n\ndiff --git a/.gitignore b/.gitignore\nnew file mode 100644\nindex 0000000..f216c56\n--- /dev/null\n+++ b/.gitignore\n@@ -0,0 +1,2 @@\n+app\n+main.o\ndiff --git a/Makefile b/Makefile\nnew file mode 100644\nindex 0000000..acf70ef\n--- /dev/null\n+++ b/Makefile\n@@ -0,0 +1,12 @@\n+CC = cc\n+CFLAGS = -O0\n+\n+app: main.o\n+\t$(CC) main.o -o app\n+\n+main.o: main.c config.h\n+\t$(CC) $(CFLAGS) -c main.c -o main.o\n+\n+.PHONY: clean\n+clean:\n+\trm -f main.o app\ndiff --git a/config.h b/config.h\nnew file mode 100644\nindex 0000000..2f9fed8\n--- /dev/null\n+++ b/config.h\n@@ -0,0 +1 @@\n+#define BASE 10\ndiff --git a/main.c b/main.c\nnew file mode 100644\nindex 0000000..d4c3a0a\n--- /dev/null\n+++ b/main.c\n@@ -0,0 +1,11 @@\n+#include <stdio.h>\n+#include \"config.h\"\n+\n+#ifndef MODE\n+#define MODE 0\n+#endif\n+\n+int main(void) {\n+    printf(\"%d\\n\", BASE + MODE);\n+    return 0;\n+}\n\ncommit 87aca622764a8a7dc10aab3683f4f4558d17d7ce\nAuthor:     ZengYY1117 <ZengYY1117@noreply.gitcode.com>\nAuthorDate: Sat Oct 10 02:42:46 2026 +0000\nCommit:     ZengYY1117 <ZengYY1117@noreply.gitcode.com>\nCommitDate: Sat Oct 10 02:42:46 2026 +0000\n\n    C1: E3 course baseline\n\ndiff --git a/feature.h b/feature.h\nnew file mode 100644\nindex 0000000..f1480bd\n--- /dev/null\n+++ b/feature.h\n@@ -0,0 +1 @@\n+#define FEATURE 2\ndiff --git a/main.c b/main.c\nindex d4c3a0a..7864a84 100644\n--- a/main.c\n+++ b/main.c\n@@ -1,11 +1,12 @@\n #include <stdio.h>\n #include \"config.h\"\n+#include \"feature.h\"\n \n #ifndef MODE\n #define MODE 0\n #endif\n \n int main(void) {\n-    printf(\"%d\\n\", BASE + MODE);\n+    printf(\"%d\\n\", BASE + FEATURE + MODE);\n     return 0;\n }\n\ncommit c1822a8e619af8b22f4ece04870e2534a30d9c69\nAuthor:     ZengYY1117 <ZengYY1117@noreply.gitcode.com>\nAuthorDate: Sat Oct 10 02:42:47 2026 +0000\nCommit:     ZengYY1117 <ZengYY1117@noreply.gitcode.com>\nCommitDate: Sat Oct 10 02:42:47 2026 +0000\n\n    C2: E3 course baseline\n\ndiff --git a/Makefile b/Makefile\nindex acf70ef..1c35af4 100644\n--- a/Makefile\n+++ b/Makefile\n@@ -1,5 +1,5 @@\n CC = cc\n-CFLAGS = -O0\n+CFLAGS = -O0 -DMODE=7\n \n app: main.o\n \t$(CC) main.o -o app\n",
+    "stderr": "",
+    "seconds": 0.001285
+  }
+]

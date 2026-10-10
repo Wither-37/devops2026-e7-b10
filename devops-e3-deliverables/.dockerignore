@@ -1,0 +1,7 @@
+work
+__pycache__
+*.zip
+evidence/*
+!evidence/20261009-175307-177907
+evidence/20261009-175307-177907/*
+!evidence/20261009-175307-177907/baseline.bundle

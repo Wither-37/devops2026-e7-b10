@@ -1,0 +1,11 @@
+{
+  "status": "PASSED",
+  "run_id": "20261009-175307-177907",
+  "work_dir": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907",
+  "evidence_dir": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/evidence/20261009-175307-177907",
+  "provenance": "LOCAL_BUILD_OBSERVATION",
+  "detector_executed": false,
+  "linux_trace": "NOT_RUN",
+  "checks_passed": 18,
+  "note": "Real local build observations; not detector accuracy or Linux tracing"
+}

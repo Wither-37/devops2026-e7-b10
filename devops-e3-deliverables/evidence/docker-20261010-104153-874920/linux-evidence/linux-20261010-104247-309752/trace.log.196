@@ -1,0 +1,133 @@
+execve("/usr/bin/cc", ["cc", "main.o", "-o", "app"], 0xaaaacd9c45d0 /* 8 vars */) = 0
+faccessat(AT_FDCWD, "/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=8447, ...}, AT_EMPTY_PATH) = 0
+openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+newfstatat(3, "", {st_mode=S_IFREG|0755, st_size=1651408, ...}, AT_EMPTY_PATH) = 0
+openat(AT_FDCWD, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD, "/usr/share/locale/locale.alias", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = 3
+newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=353616, ...}, AT_EMPTY_PATH) = 0
+openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/gconv/gconv-modules.cache", O_RDONLY) = 3
+newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=27028, ...}, AT_EMPTY_PATH) = 0
+faccessat(AT_FDCWD, "/usr/local/sbin/cc", X_OK) = -1 ENOENT (No such file or directory)
+faccessat(AT_FDCWD, "/usr/local/bin/cc", X_OK) = -1 ENOENT (No such file or directory)
+faccessat(AT_FDCWD, "/usr/sbin/cc", X_OK) = -1 ENOENT (No such file or directory)
+faccessat(AT_FDCWD, "/usr/bin/cc", X_OK) = 0
+newfstatat(AT_FDCWD, "/usr/bin/cc", {st_mode=S_IFREG|0755, st_size=1319624, ...}, 0) = 0
+readlinkat(AT_FDCWD, "/usr", 0xfffff41db5c0, 1023) = -1 EINVAL (Invalid argument)
+readlinkat(AT_FDCWD, "/usr/bin", 0xfffff41db5c0, 1023) = -1 EINVAL (Invalid argument)
+readlinkat(AT_FDCWD, "/usr/bin/cc", "/etc/alternatives/cc", 1023) = 20
+readlinkat(AT_FDCWD, "/etc", 0xfffff41db5c0, 1023) = -1 EINVAL (Invalid argument)
+readlinkat(AT_FDCWD, "/etc/alternatives", 0xfffff41db5c0, 1023) = -1 EINVAL (Invalid argument)
+readlinkat(AT_FDCWD, "/etc/alternatives/cc", "/usr/bin/gcc", 1023) = 12
+readlinkat(AT_FDCWD, "/usr", 0xfffff41db5c0, 1023) = -1 EINVAL (Invalid argument)
+readlinkat(AT_FDCWD, "/usr/bin", 0xfffff41db5c0, 1023) = -1 EINVAL (Invalid argument)
+readlinkat(AT_FDCWD, "/usr/bin/gcc", "gcc-12", 1023) = 6
+readlinkat(AT_FDCWD, "/usr/bin/gcc-12", "aarch64-linux-gnu-gcc-12", 1023) = 24
+readlinkat(AT_FDCWD, "/usr/bin/aarch64-linux-gnu-gcc-12", 0xfffff41db5c0, 1023) = -1 EINVAL (Invalid argument)
+faccessat(AT_FDCWD, "/usr/local/sbin/cc", X_OK) = -1 ENOENT (No such file or directory)
+faccessat(AT_FDCWD, "/usr/local/bin/cc", X_OK) = -1 ENOENT (No such file or directory)
+faccessat(AT_FDCWD, "/usr/sbin/cc", X_OK) = -1 ENOENT (No such file or directory)
+faccessat(AT_FDCWD, "/usr/bin/cc", X_OK) = 0
+newfstatat(AT_FDCWD, "/usr/bin/cc", {st_mode=S_IFREG|0755, st_size=1319624, ...}, 0) = 0
+readlinkat(AT_FDCWD, "/usr", 0xfffff41db5c0, 1023) = -1 EINVAL (Invalid argument)
+readlinkat(AT_FDCWD, "/usr/bin", 0xfffff41db5c0, 1023) = -1 EINVAL (Invalid argument)
+readlinkat(AT_FDCWD, "/usr/bin/cc", "/etc/alternatives/cc", 1023) = 20
+readlinkat(AT_FDCWD, "/etc", 0xfffff41db5c0, 1023) = -1 EINVAL (Invalid argument)
+readlinkat(AT_FDCWD, "/etc/alternatives", 0xfffff41db5c0, 1023) = -1 EINVAL (Invalid argument)
+readlinkat(AT_FDCWD, "/etc/alternatives/cc", "/usr/bin/gcc", 1023) = 12
+readlinkat(AT_FDCWD, "/usr", 0xfffff41db5c0, 1023) = -1 EINVAL (Invalid argument)
+readlinkat(AT_FDCWD, "/usr/bin", 0xfffff41db5c0, 1023) = -1 EINVAL (Invalid argument)
+readlinkat(AT_FDCWD, "/usr/bin/gcc", "gcc-12", 1023) = 6
+readlinkat(AT_FDCWD, "/usr/bin/gcc-12", "aarch64-linux-gnu-gcc-12", 1023) = 24
+readlinkat(AT_FDCWD, "/usr/bin/aarch64-linux-gnu-gcc-12", 0xfffff41db5c0, 1023) = -1 EINVAL (Invalid argument)
+getcwd("/lab/work/linux-20261010-104247-309752", 1024) = 39
+readlinkat(AT_FDCWD, "/lab/work/linux-20261010-104247-309752/main.o", 0xfffff41db6e0, 1023) = -1 EINVAL (Invalid argument)
+getcwd("/lab/work/linux-20261010-104247-309752", 1024) = 39
+readlinkat(AT_FDCWD, "/lab/work/linux-20261010-104247-309752/app", 0xfffff41db6e0, 1023) = -1 ENOENT (No such file or directory)
+faccessat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/", X_OK) = 0
+faccessat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/", X_OK) = 0
+faccessat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/specs", R_OK) = -1 ENOENT (No such file or directory)
+faccessat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/../../../../aarch64-linux-gnu/lib/aarch64-linux-gnu/12/specs", R_OK) = -1 ENOENT (No such file or directory)
+faccessat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/../../../../aarch64-linux-gnu/lib/specs", R_OK) = -1 ENOENT (No such file or directory)
+faccessat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/specs", R_OK) = -1 ENOENT (No such file or directory)
+faccessat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/", X_OK) = 0
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/lto-wrapper", {st_mode=S_IFREG|0755, st_size=1185576, ...}, 0) = 0
+faccessat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/lto-wrapper", X_OK) = 0
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/collect2", {st_mode=S_IFREG|0755, st_size=659648, ...}, 0) = 0
+faccessat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/collect2", X_OK) = 0
+faccessat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/liblto_plugin.so", R_OK) = 0
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/.", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/.", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/.", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/.", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/.", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/../../../../aarch64-linux-gnu/bin/aarch64-linux-gnu/12/.", 0xfffff41dcac0, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/../../../../aarch64-linux-gnu/bin/aarch64-linux-gnu/.", 0xfffff41dcac0, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/../../../../aarch64-linux-gnu/bin/.", 0xfffff41dcac0, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/.", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/../../../../aarch64-linux-gnu/lib/aarch64-linux-gnu/12/.", 0xfffff41dcac0, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/../../../../aarch64-linux-gnu/lib/aarch64-linux-gnu/.", 0xfffff41dcac0, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/../../../../aarch64-linux-gnu/lib/../lib/.", 0xfffff41dcac0, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/12/.", 0xfffff41dcac0, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/.", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/../../../../lib/.", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/lib/aarch64-linux-gnu/12/.", 0xfffff41dcac0, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/lib/aarch64-linux-gnu/.", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/lib/../lib/.", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/12/.", 0xfffff41dcac0, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/.", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/../lib/.", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/../../../../aarch64-linux-gnu/lib/.", 0xfffff41dcac0, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/../../../.", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/lib/.", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/.", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+faccessat(AT_FDCWD, "/tmp", R_OK|W_OK|X_OK) = 0
+newfstatat(AT_FDCWD, "/tmp", {st_mode=S_IFDIR|S_ISVTX|0777, st_size=4096, ...}, 0) = 0
+openat(AT_FDCWD, "/tmp/cc09MCIu.res", O_RDWR|O_CREAT|O_EXCL, 0600) = 3
+faccessat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/Scrt1.o", R_OK) = -1 ENOENT (No such file or directory)
+faccessat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/../../../../aarch64-linux-gnu/lib/aarch64-linux-gnu/12/Scrt1.o", R_OK) = -1 ENOENT (No such file or directory)
+faccessat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/../../../../aarch64-linux-gnu/lib/aarch64-linux-gnu/Scrt1.o", R_OK) = -1 ENOENT (No such file or directory)
+faccessat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/../../../../aarch64-linux-gnu/lib/../lib/Scrt1.o", R_OK) = -1 ENOENT (No such file or directory)
+faccessat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/12/Scrt1.o", R_OK) = -1 ENOENT (No such file or directory)
+faccessat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/Scrt1.o", R_OK) = 0
+faccessat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/crti.o", R_OK) = -1 ENOENT (No such file or directory)
+faccessat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/../../../../aarch64-linux-gnu/lib/aarch64-linux-gnu/12/crti.o", R_OK) = -1 ENOENT (No such file or directory)
+faccessat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/../../../../aarch64-linux-gnu/lib/aarch64-linux-gnu/crti.o", R_OK) = -1 ENOENT (No such file or directory)
+faccessat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/../../../../aarch64-linux-gnu/lib/../lib/crti.o", R_OK) = -1 ENOENT (No such file or directory)
+faccessat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/12/crti.o", R_OK) = -1 ENOENT (No such file or directory)
+faccessat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/crti.o", R_OK) = 0
+faccessat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/crtbeginS.o", R_OK) = 0
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/.", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/../../../../aarch64-linux-gnu/lib/aarch64-linux-gnu/12/.", 0xfffff41dbbc0, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/../../../../aarch64-linux-gnu/lib/aarch64-linux-gnu/.", 0xfffff41dbbc0, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/../../../../aarch64-linux-gnu/lib/../lib/.", 0xfffff41dbbc0, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/12/.", 0xfffff41dbbc0, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/.", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/../../../../lib/.", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/lib/aarch64-linux-gnu/12/.", 0xfffff41dbbc0, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/lib/aarch64-linux-gnu/.", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/lib/../lib/.", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/12/.", 0xfffff41dbbc0, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/.", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/../lib/.", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/../../../../aarch64-linux-gnu/lib/.", 0xfffff41dbbc0, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/../../../.", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+faccessat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/crtendS.o", R_OK) = 0
+faccessat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/crtn.o", R_OK) = -1 ENOENT (No such file or directory)
+faccessat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/../../../../aarch64-linux-gnu/lib/aarch64-linux-gnu/12/crtn.o", R_OK) = -1 ENOENT (No such file or directory)
+faccessat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/../../../../aarch64-linux-gnu/lib/aarch64-linux-gnu/crtn.o", R_OK) = -1 ENOENT (No such file or directory)
+faccessat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/../../../../aarch64-linux-gnu/lib/../lib/crtn.o", R_OK) = -1 ENOENT (No such file or directory)
+faccessat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/12/crtn.o", R_OK) = -1 ENOENT (No such file or directory)
+faccessat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/crtn.o", R_OK) = 0
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/collect2", {st_mode=S_IFREG|0755, st_size=659648, ...}, 0) = 0
+faccessat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/collect2", X_OK) = 0
+clone(child_stack=0xfffff41dbc50, flags=CLONE_VM|CLONE_VFORK|SIGCHLD) = 197
+wait4(197, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 197
+--- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=197, si_uid=0, si_status=0, si_utime=0, si_stime=0} ---
+newfstatat(AT_FDCWD, "/tmp/cc09MCIu.res", {st_mode=S_IFREG|0600, st_size=0, ...}, 0) = 0
+unlinkat(AT_FDCWD, "/tmp/cc09MCIu.res", 0) = 0
+exit_group(0)                           = ?
++++ exited with 0 +++

@@ -1,0 +1,21 @@
+{
+  "provenance": "INSTRUCTOR_ORACLE",
+  "scope": "本样本编译目标 main.o；以下是人工预期，不是增量检测器输出",
+  "C0_to_C1": {
+    "actual_edges_added": [["main.o", "feature.h"]],
+    "actual_edges_removed": [],
+    "findings_added": [{"type": "MISSING", "target": "main.o", "dependency": "feature.h"}],
+    "findings_removed": [],
+    "compile_command_changed": false
+  },
+  "C1_to_C2": {
+    "actual_edges_added": [],
+    "actual_edges_removed": [],
+    "findings_added": [],
+    "findings_removed": [],
+    "compile_command_changed": true,
+    "old_flags": "-O0",
+    "new_flags": "-O0 -DMODE=7",
+    "note": "feature.h 缺失声明仍存在；同一源码的命令变化不应误算成新 MD"
+  }
+}

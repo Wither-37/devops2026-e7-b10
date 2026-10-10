@@ -1,0 +1,34 @@
+execve("/usr/local/sbin/as", ["as", "-EL", "-mabi=lp64", "-o", "main.o", "/tmp/ccvW9NPF.s"], 0x3dff9c40 /* 10 vars */) = -1 ENOENT (No such file or directory)
+execve("/usr/local/bin/as", ["as", "-EL", "-mabi=lp64", "-o", "main.o", "/tmp/ccvW9NPF.s"], 0x3dff9c40 /* 10 vars */) = -1 ENOENT (No such file or directory)
+execve("/usr/sbin/as", ["as", "-EL", "-mabi=lp64", "-o", "main.o", "/tmp/ccvW9NPF.s"], 0x3dff9c40 /* 10 vars */) = -1 ENOENT (No such file or directory)
+execve("/usr/bin/as", ["as", "-EL", "-mabi=lp64", "-o", "main.o", "/tmp/ccvW9NPF.s"], 0x3dff9c40 /* 10 vars */) = 0
+faccessat(AT_FDCWD, "/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=8447, ...}, AT_EMPTY_PATH) = 0
+openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libopcodes-2.40-system.so", O_RDONLY|O_CLOEXEC) = 3
+newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=1119048, ...}, AT_EMPTY_PATH) = 0
+openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libbfd-2.40-system.so", O_RDONLY|O_CLOEXEC) = 3
+newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=1582984, ...}, AT_EMPTY_PATH) = 0
+openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libz.so.1", O_RDONLY|O_CLOEXEC) = 3
+newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=133520, ...}, AT_EMPTY_PATH) = 0
+openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libzstd.so.1", O_RDONLY|O_CLOEXEC) = 3
+newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=657352, ...}, AT_EMPTY_PATH) = 0
+openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+newfstatat(3, "", {st_mode=S_IFREG|0755, st_size=1651408, ...}, AT_EMPTY_PATH) = 0
+openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libsframe.so.0", O_RDONLY|O_CLOEXEC) = 3
+newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=139440, ...}, AT_EMPTY_PATH) = 0
+openat(AT_FDCWD, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD, "/usr/share/locale/locale.alias", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = 3
+newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=353616, ...}, AT_EMPTY_PATH) = 0
+openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/gconv/gconv-modules.cache", O_RDONLY) = 3
+newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=27028, ...}, AT_EMPTY_PATH) = 0
+newfstatat(AT_FDCWD, "main.o", 0xffffd50aab10, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "main.o", 0xffffd50aa950, 0) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD, "main.o", O_RDWR|O_CREAT|O_TRUNC, 0666) = 3
+openat(AT_FDCWD, "/tmp/ccvW9NPF.s", O_RDONLY) = 4
+newfstatat(4, "", {st_mode=S_IFREG|0600, st_size=562, ...}, AT_EMPTY_PATH) = 0
+newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=0, ...}, AT_EMPTY_PATH) = 0
+exit_group(0)                           = ?
++++ exited with 0 +++

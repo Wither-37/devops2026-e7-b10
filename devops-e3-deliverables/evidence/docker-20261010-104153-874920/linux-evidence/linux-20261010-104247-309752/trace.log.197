@@ -1,0 +1,98 @@
+execve("/usr/lib/gcc/aarch64-linux-gnu/12/collect2", ["/usr/lib/gcc/aarch64-linux-gnu/1"..., "-plugin", "/usr/lib/gcc/aarch64-linux-gnu/1"..., "-plugin-opt=/usr/lib/gcc/aarch64"..., "-plugin-opt=-fresolution=/tmp/cc"..., "-plugin-opt=-pass-through=-lgcc", "-plugin-opt=-pass-through=-lgcc_"..., "-plugin-opt=-pass-through=-lc", "-plugin-opt=-pass-through=-lgcc", "-plugin-opt=-pass-through=-lgcc_"..., "--build-id", "--eh-frame-hdr", "--hash-style=gnu", "--as-needed", "-dynamic-linker", "/lib/ld-linux-aarch64.so.1", "-X", "-EL", "-maarch64linux", "--fix-cortex-a53-843419", "-pie", "-o", "app", "/usr/lib/gcc/aarch64-linux-gnu/1"..., "/usr/lib/gcc/aarch64-linux-gnu/1"..., "/usr/lib/gcc/aarch64-linux-gnu/1"..., "-L/usr/lib/gcc/aarch64-linux-gnu"..., "-L/usr/lib/gcc/aarch64-linux-gnu"..., "-L/usr/lib/gcc/aarch64-linux-gnu"..., "-L/lib/aarch64-linux-gnu", "-L/lib/../lib", "-L/usr/lib/aarch64-linux-gnu", ...], 0x1131c0a0 /* 13 vars */) = 0
+faccessat(AT_FDCWD, "/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=8447, ...}, AT_EMPTY_PATH) = 0
+openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+newfstatat(3, "", {st_mode=S_IFREG|0755, st_size=1651408, ...}, AT_EMPTY_PATH) = 0
+openat(AT_FDCWD, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD, "/usr/share/locale/locale.alias", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = 3
+newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=353616, ...}, AT_EMPTY_PATH) = 0
+openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/gconv/gconv-modules.cache", O_RDONLY) = 3
+newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=27028, ...}, AT_EMPTY_PATH) = 0
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/real-ld", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/real-ld", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/real-ld", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/real-ld", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/real-ld", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/collect-ld", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/collect-ld", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/collect-ld", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/collect-ld", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/collect-ld", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/ld", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/ld", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/ld", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/ld", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/ld", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/local/sbin/ld", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/local/bin/ld", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/sbin/ld", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/bin/ld", {st_mode=S_IFREG|0755, st_size=1712784, ...}, 0) = 0
+faccessat(AT_FDCWD, "/usr/bin/ld", X_OK) = 0
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/gnm", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/gnm", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/gnm", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/gnm", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/gnm", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/local/sbin/gnm", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/local/bin/gnm", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/sbin/gnm", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/bin/gnm", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/sbin/gnm", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/bin/gnm", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/nm", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/nm", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/nm", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/nm", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/nm", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/local/sbin/nm", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/local/bin/nm", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/sbin/nm", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/bin/nm", {st_mode=S_IFREG|0755, st_size=69472, ...}, 0) = 0
+faccessat(AT_FDCWD, "/usr/bin/nm", X_OK) = 0
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/gstrip", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/gstrip", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/gstrip", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/gstrip", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/gstrip", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/local/sbin/gstrip", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/local/bin/gstrip", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/sbin/gstrip", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/bin/gstrip", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/sbin/gstrip", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/bin/gstrip", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/strip", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/strip", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/strip", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/strip", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/strip", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/local/sbin/strip", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/local/bin/strip", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/sbin/strip", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/bin/strip", {st_mode=S_IFREG|0755, st_size=204352, ...}, 0) = 0
+faccessat(AT_FDCWD, "/usr/bin/strip", X_OK) = 0
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/cc", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/cc", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/cc", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/12/cc", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/lib/gcc/aarch64-linux-gnu/cc", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/local/sbin/cc", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/local/bin/cc", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/sbin/cc", 0xfffffbe16150, 0) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD, "/usr/bin/cc", {st_mode=S_IFREG|0755, st_size=1319624, ...}, 0) = 0
+faccessat(AT_FDCWD, "/usr/bin/cc", X_OK) = 0
+faccessat(AT_FDCWD, "/tmp", R_OK|W_OK|X_OK) = 0
+newfstatat(AT_FDCWD, "/tmp", {st_mode=S_IFDIR|S_ISVTX|0777, st_size=4096, ...}, 0) = 0
+openat(AT_FDCWD, "/tmp/ccx66Aig.cdtor.c", O_RDWR|O_CREAT|O_EXCL, 0600) = 3
+openat(AT_FDCWD, "/tmp/ccPyJPCn.cdtor.o", O_RDWR|O_CREAT|O_EXCL, 0600) = 3
+clone(child_stack=0xfffffbe16000, flags=CLONE_VM|CLONE_VFORK|SIGCHLD) = 198
+wait4(198, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 198
+--- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=198, si_uid=0, si_status=0, si_utime=1 /* 0.01 s */, si_stime=2 /* 0.02 s */} ---
+newfstatat(AT_FDCWD, "/tmp/ccx66Aig.cdtor.c", {st_mode=S_IFREG|0600, st_size=0, ...}, AT_SYMLINK_NOFOLLOW) = 0
+unlinkat(AT_FDCWD, "/tmp/ccx66Aig.cdtor.c", 0) = 0
+newfstatat(AT_FDCWD, "/tmp/ccPyJPCn.cdtor.o", {st_mode=S_IFREG|0600, st_size=0, ...}, AT_SYMLINK_NOFOLLOW) = 0
+unlinkat(AT_FDCWD, "/tmp/ccPyJPCn.cdtor.o", 0) = 0
+exit_group(0)                           = ?
++++ exited with 0 +++

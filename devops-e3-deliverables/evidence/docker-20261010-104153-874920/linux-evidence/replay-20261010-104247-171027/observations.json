@@ -1,0 +1,38 @@
+[
+  {
+    "name": "C0 clean output",
+    "actual": "10",
+    "expected": "10",
+    "passed": true
+  },
+  {
+    "name": "C1 clean output",
+    "actual": "12",
+    "expected": "12",
+    "passed": true
+  },
+  {
+    "name": "C2 changed files",
+    "actual": "Makefile",
+    "expected": "Makefile",
+    "passed": true
+  },
+  {
+    "name": "C2 incremental output",
+    "actual": "12",
+    "expected": "12",
+    "passed": true
+  },
+  {
+    "name": "C2 clean output",
+    "actual": "19",
+    "expected": "19",
+    "passed": true
+  },
+  {
+    "name": "working tree",
+    "actual": "",
+    "expected": "",
+    "passed": true
+  }
+]

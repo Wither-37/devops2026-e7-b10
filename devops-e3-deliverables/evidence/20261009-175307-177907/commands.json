@@ -1,0 +1,760 @@
+[
+  {
+    "argv": [
+      "git",
+      "--version"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907",
+    "exit_code": 0,
+    "stdout": "git version 2.54.0 (Apple Git-157)\n",
+    "stderr": "",
+    "seconds": 0.009086
+  },
+  {
+    "argv": [
+      "make",
+      "--version"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907",
+    "exit_code": 0,
+    "stdout": "GNU Make 3.81\nCopyright (C) 2006  Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.\nThere is NO warranty; not even for MERCHANTABILITY or FITNESS FOR A\nPARTICULAR PURPOSE.\n\nThis program built for i386-apple-darwin11.3.0\n",
+    "stderr": "",
+    "seconds": 0.008085
+  },
+  {
+    "argv": [
+      "cc",
+      "--version"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907",
+    "exit_code": 0,
+    "stdout": "Apple clang version 21.0.0 (clang-2100.3.34.2)\nTarget: arm64-apple-darwin27.0.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+    "stderr": "",
+    "seconds": 0.010656
+  },
+  {
+    "argv": [
+      "python3",
+      "--version"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907",
+    "exit_code": 0,
+    "stdout": "Python 3.13.9\n",
+    "stderr": "",
+    "seconds": 0.008915
+  },
+  {
+    "argv": [
+      "make"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/md-rd",
+    "exit_code": 0,
+    "stdout": "cc -O0 -c main.c -o main.o\ncc main.o -o app\n",
+    "stderr": "",
+    "seconds": 0.22591
+  },
+  {
+    "argv": [
+      "./app"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/md-rd",
+    "exit_code": 0,
+    "stdout": "1\n",
+    "stderr": "",
+    "seconds": 0.543936
+  },
+  {
+    "argv": [
+      "make"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/md-rd",
+    "exit_code": 0,
+    "stdout": "make: `app' is up to date.\n",
+    "stderr": "",
+    "seconds": 0.012235
+  },
+  {
+    "argv": [
+      "./app"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/md-rd",
+    "exit_code": 0,
+    "stdout": "1\n",
+    "stderr": "",
+    "seconds": 0.002153
+  },
+  {
+    "argv": [
+      "make",
+      "clean"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/md-rd",
+    "exit_code": 0,
+    "stdout": "rm -f main.o app\n",
+    "stderr": "",
+    "seconds": 0.009903
+  },
+  {
+    "argv": [
+      "make"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/md-rd",
+    "exit_code": 0,
+    "stdout": "cc -O0 -c main.c -o main.o\ncc main.o -o app\n",
+    "stderr": "",
+    "seconds": 0.054648
+  },
+  {
+    "argv": [
+      "./app"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/md-rd",
+    "exit_code": 0,
+    "stdout": "2\n",
+    "stderr": "",
+    "seconds": 0.258986
+  },
+  {
+    "argv": [
+      "make"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/md-rd",
+    "exit_code": 0,
+    "stdout": "cc -O0 -c main.c -o main.o\ncc main.o -o app\n",
+    "stderr": "",
+    "seconds": 0.055398
+  },
+  {
+    "argv": [
+      "./app"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/md-rd",
+    "exit_code": 0,
+    "stdout": "2\n",
+    "stderr": "",
+    "seconds": 0.054951
+  },
+  {
+    "argv": [
+      "make",
+      "-pn"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/md-rd",
+    "exit_code": 0,
+    "stdout": "# GNU Make 3.81\n# Copyright (C) 2006  Free Software Foundation, Inc.\n# This is free software; see the source for copying conditions.\n# There is NO warranty; not even for MERCHANTABILITY or FITNESS FOR A\n# PARTICULAR PURPOSE.\n\n# This program built for i386-apple-darwin11.3.0\nmake: `app' is up to date.\n\n# Make data base, printed on Fri Oct  9 17:53:09 2026\n\n# Variables\n\n# automatic\n<D = $(patsubst %/,%,$(dir $<))\n# automatic\n?F = $(notdir $?)\n# environment\nCODEX_APP_TOOLS_PIPE_PATH = /tmp/codex-browser-use/61529a70-7b58-4b22-83e7-e6595396458c.sock\n# environment\nLC_CTYPE = C.UTF-8\n# default\nCWEAVE = cweave\n# environment\nDISABLE_AUTO_UPDATE = true\n# automatic\n?D = $(patsubst %/,%,$(dir $?))\n# environment\nCODEX_SANDBOX_NETWORK_DISABLED = 1\n# automatic\n@D = $(patsubst %/,%,$(dir $@))\n# automatic\n@F = $(notdir $@)\n# default\nPC = pc\n# makefile\nCURDIR := /Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/md-rd\n# makefile\nSHELL = /bin/sh\n# default\nRM = rm -f\n# default\nCO = co\n# environment\n_ = /Library/Frameworks/Python.framework/Versions/3.13/bin/python3\n# default\nPREPROCESS.F = $(FC) $(FFLAGS) $(CPPFLAGS) $(TARGET_ARCH) -F\n# default\nLINK.m = $(LINK.c)\n# default\nLINK.o = $(CC) $(LDFLAGS) $(TARGET_ARCH)\n# default\nOUTPUT_OPTION = -o $@\n# environment\nMAVEN_HOME = /Users/zengyy/develop/apache-maven-3.9.13\n# default\nCOMPILE.cpp = $(COMPILE.cc)\n# environment\n_CONDA_EXE = /Users/zengyy/miniconda3/bin/conda\n# environment\nNO_COLOR = 1\n# default\nLINK.p = $(PC) $(PFLAGS) $(CPPFLAGS) $(LDFLAGS) $(TARGET_ARCH)\n# environment\nDASHSCOPE_BASE_URL = https://dashscope.aliyuncs.com/compatible-mode/v1\n# makefile (from `Makefile', line 1)\nCC = cc\n# environment\nGIT_CONFIG_NOSYSTEM = 1\n# default\nCHECKOUT,v = +$(if $(wildcard $@),,$(CO) $(COFLAGS) $< $@)\n# environment\nCODEX_TECTONIC_PATH = /Applications/ChatGPT.app/Contents/Resources/tectonic/tectonic\n# default\nLEX.m = $(LEX) $(LFLAGS) -t\n# default\nCPP = $(CC) -E\n# default\nLINK.cc = $(CXX) $(CXXFLAGS) $(CPPFLAGS) $(LDFLAGS) $(TARGET_ARCH)\n# environment\nPATH = /Applications/ChatGPT.app/Contents/Resources/codex-cli/codex-path:/Users/zengyy/.local/bin:/Library/Frameworks/Python.framework/Versions/3.13/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/pkg/env/global/bin:/Applications/VMware Fusion.app/Contents/Public:/opt/homebrew/bin:/Users/zengyy/.codex/tmp/arg0/codex-arg0F7S1NV:/Applications/ChatGPT.app/Contents/Resources/codex-cli/codex-path:/Users/zengyy/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override:/Users/zengyy/miniconda3/condabin:/Users/zengyy/.local/bin:/Library/Frameworks/Python.framework/Versions/3.13/bin:/Users/zengyy/Library/Application Support/JetBrains/Toolbox/scripts:/usr/local/mysql/bin:/Users/zengyy/develop/apache-maven-3.9.13/bin:/Users/zengyy/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback:/Applications/ChatGPT.app/Contents/Resources:/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS:/Users/zengyy/Library/Application Support/JetBrains/Toolbox/scripts:/usr/local/mysql/bin:/Users/zengyy/develop/apache-maven-3.9.13/bin\n# default\nLD = ld\n# default\nTEXI2DVI = texi2dvi\n# default\nYACC = yacc\n# default\nCOMPILE.mod = $(M2C) $(M2FLAGS) $(MODFLAGS) $(TARGET_ARCH)\n# makefile (from `Makefile', line 2)\nCFLAGS = -O0\n# default\nARFLAGS = rv\n# default\nLINK.r = $(FC) $(FFLAGS) $(RFLAGS) $(LDFLAGS) $(TARGET_ARCH)\n# environment\nCODEX_TASK_WORKSPACE_VERIFYING_IDENTITY = MCowBQYDK2VwAyEAN3Gcb+4yfDKPc1eoyOwVmeKSJNLYSsYFWqQL8lOZo/U=\n# default\nLINT = lint\n# default\nCOMPILE.f = $(FC) $(FFLAGS) $(TARGET_ARCH) -c\n# makefile (from `Makefile', line 1)\nMAKEFILE_LIST :=  Makefile\n# default\nLINT.c = $(LINT) $(LINTFLAGS) $(CPPFLAGS) $(TARGET_ARCH)\n# default\nYACC.m = $(YACC) $(YFLAGS)\n# environment\nOSS_ACCESS_KEY_ID = LTAI5tHgaMbpphLT1Pbe3c4y\n# environment\nBROWSER_USE_ACCESS_VERIFYING_IDENTITY = MCowBQYDK2VwAyEAN3Gcb+4yfDKPc1eoyOwVmeKSJNLYSsYFWqQL8lOZo/U=\n# default\nYACC.y = $(YACC) $(YFLAGS)\n# environment\nCODEX_INTERNAL_ORIGINATOR_OVERRIDE = Codex Desktop\n# default\nAR = ar\n# environment\nCODEX_SESSION_ID = 01a12006-319b-7050-8385-60204c921139\n# default\n.FEATURES := target-specific order-only second-expansion else-if archives jobserver check-symlink\n# default\nTANGLE = tangle\n# environment\nDASHSCOPE_API_KEY = <REDACTED_TEST_VALUE>\n# environment\nLOG_FORMAT = json\n# environment\nSSH_AUTH_SOCK = /var/run/com.apple.launchd.rUmpC2PR8K/Listeners\n# default\nGET = get\n# automatic\n%F = $(notdir $%)\n# environment\nCONDA_EXE = /Users/zengyy/miniconda3/bin/conda\n# default\nCOMPILE.F = $(FC) $(FFLAGS) $(CPPFLAGS) $(TARGET_ARCH) -c\n# default\nCTANGLE = ctangle\n# environment\nTAVILY_API_KEY = <REDACTED_TEST_VALUE>\n# default\n.LIBPATTERNS = lib%.so lib%.a\n# default\nLINK.C = $(LINK.cc)\n# environment\nCODEX_SHELL = 1\n# default\nLINK.S = $(CC) $(ASFLAGS) $(CPPFLAGS) $(LDFLAGS) $(TARGET_MACH)\n# default\nPREPROCESS.r = $(FC) $(FFLAGS) $(RFLAGS) $(TARGET_ARCH) -F\n# environment\nOSLogRateLimit = 64\n# default\nLINK.c = $(CC) $(CFLAGS) $(CPPFLAGS) $(LDFLAGS) $(TARGET_ARCH)\n# environment\nOSS_ACCESS_KEY_SECRET = <REDACTED_TEST_VALUE>\n# environment\nRUST_LOG = warn\n# environment\nMANPATH = /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/share/man:/Library/Developer/CommandLineTools/usr/share/man:/Library/Developer/CommandLineTools/Toolchains/XcodeDefault.xctoolchain/usr/share/man:\n# default\nLINK.s = $(CC) $(ASFLAGS) $(LDFLAGS) $(TARGET_MACH)\n# environment\nHOME = /Users/zengyy\n# environment\nCODEX_PERMISSION_PROFILE = :workspace\n# default\nMAKEFILEPATH = $(shell /usr/bin/xcode-select -print-path 2>/dev/null || echo /Developer)/Makefiles\n# environment\nLOGNAME = zengyy\n# environment\nZSH_TMUX_AUTOSTARTED = true\n# automatic\n^D = $(patsubst %/,%,$(dir $^))\n# default\nCOMPILE.m = $(COMPILE.c)\n# environment\nXPC_FLAGS = 0x0\n# environment\nCOLORTERM = \n# default\nMAKE = $(MAKE_COMMAND)\n# environment\nSHLVL = 1\n# default\nAS = as\n# default\nPREPROCESS.S = $(CC) -E $(CPPFLAGS)\n# default\nCOMPILE.p = $(PC) $(PFLAGS) $(CPPFLAGS) $(TARGET_ARCH) -c\n# default\nMAKE_VERSION := 3.81\n# environment\nUSER = zengyy\n# default\nFC = f77\n# makefile\n.DEFAULT_GOAL := app\n# automatic\n%D = $(patsubst %/,%,$(dir $%))\n# environment\nCONDA_SHLVL = 0\n# default\nWEAVE = weave\n# default\nMAKE_COMMAND := /Library/Developer/CommandLineTools/usr/bin/make\n# default\nLINK.cpp = $(LINK.cc)\n# default\nF77 = $(FC)\n# environment\nOLDPWD = /Users/zengyy/NJU/26autumn/DevOps/devops2026\n# environment\nCODEX_CLI_PATH = /Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex\n# default\n.VARIABLES := \n# environment\nTMPDIR = /var/folders/h7/zc66k9p17yl7k86vv9lcfjb40000gn/T/\n# environment\nGH_PAGER = cat\n# automatic\n*F = $(notdir $*)\n# environment\nMallocNanoZone = 0\n# default\nLEX = lex\n# makefile\nMAKEFLAGS = pn\n# environment\nCODEX_VERSION = 0.159.2\n# environment\nMFLAGS = -pn\n# automatic\n*D = $(patsubst %/,%,$(dir $*))\n# default\nLEX.l = $(LEX) $(LFLAGS) -t\n# environment\nXPC_SERVICE_NAME = 0\n# automatic\n+D = $(patsubst %/,%,$(dir $+))\n# default\nCOMPILE.r = $(FC) $(FFLAGS) $(RFLAGS) $(TARGET_ARCH) -c\n# automatic\n+F = $(notdir $+)\n# default\nM2C = m2c\n# environment\nGIT_CONFIG_GLOBAL = /dev/null\n# environment\n_CONDA_ROOT = /Users/zengyy/miniconda3\n# environment\n__CF_USER_TEXT_ENCODING = 0x1F5:0x19:0x34\n# environment\nCODEX_THREAD_ID = 01a12006-319b-7050-8385-60204c921139\n# environment\nCOMMAND_MODE = unix2003\n# default\nMAKEFILES := \n# default\nCOMPILE.cc = $(CXX) $(CXXFLAGS) $(CPPFLAGS) $(TARGET_ARCH) -c\n# automatic\n<F = $(notdir $<)\n# environment\nCODEX_SANDBOX = seatbelt\n# default\nCXX = c++\n# default\nCOFLAGS = \n# environment\nPAGER = cat\n# environment\nPWD = /Users/zengyy/NJU/26autumn/DevOps/devops2026\n# environment\nLC_ALL = C\n# default\nCOMPILE.def = $(M2C) $(M2FLAGS) $(DEFFLAGS) $(TARGET_ARCH)\n# environment\nCONDA_PYTHON_EXE = /Users/zengyy/miniconda3/bin/python\n# default\nCOMPILE.C = $(COMPILE.cc)\n# automatic\n^F = $(notdir $^)\n# default\nCOMPILE.S = $(CC) $(ASFLAGS) $(CPPFLAGS) $(TARGET_MACH) -c\n# default\nLINK.F = $(FC) $(FFLAGS) $(CPPFLAGS) $(LDFLAGS) $(TARGET_ARCH)\n# default\nSUFFIXES := .out .a .ln .o .c .cc .C .cpp .p .f .F .m .r .y .l .ym .lm .s .S .mod .sym .def .h .info .dvi .tex .texinfo .texi .txinfo .w .ch .web .sh .elc .el\n# environment\nDEEPSEEK_API_KEY = <REDACTED_TEST_VALUE>\n# default\nCOMPILE.c = $(CC) $(CFLAGS) $(CPPFLAGS) $(TARGET_ARCH) -c\n# environment\n_CE_M = \n# default\nCOMPILE.s = $(AS) $(ASFLAGS) $(TARGET_MACH)\n# environment\nCODEX_CI = 1\n# environment\nMAKELEVEL := 0\n# default\nMAKEINFO = makeinfo\n# environment\nZSH_TMUX_AUTOSTART = false\n# default\nTEX = tex\n# environment\nCODEX_SAGE_BACKFILL_TRACKER_TAB_REUSE = 1\n# environment\nLANG = C.UTF-8\n# environment\nTERM = dumb\n# environment\nCODEX_MCP_NODE_PATH = /Applications/ChatGPT.app/Contents/Resources/cua_node/bin/node\n# default\nF77FLAGS = $(FFLAGS)\n# default\nLINK.f = $(FC) $(FFLAGS) $(LDFLAGS) $(TARGET_ARCH)\n# environment\n_CE_CONDA = \n# default\nGNUMAKE = YES\n# variable set hash-table stats:\n# Load=155/1024=15%, Rehash=0, Collisions=18/178=10%\n\n# Pattern-specific Variable Values\n\n# No pattern-specific variable values.\n\n# Directories\n\n# SCCS: could not be stat'd.\n# . (device 16777231, inode 20581652): 8 files, 23 impossibilities.\n# RCS: could not be stat'd.\n\n# 8 files, 23 impossibilities in 3 directories.\n\n# Implicit Rules\n\n%.out:\n\n%.a:\n\n%.ln:\n\n%.o:\n\n%: %.o\n#  commands to execute (built-in):\n\t$(LINK.o) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n%.c:\n\n%: %.c\n#  commands to execute (built-in):\n\t$(LINK.c) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n%.ln: %.c\n#  commands to execute (built-in):\n\t$(LINT.c) -C$* $<\n\n%.o: %.c\n#  commands to execute (built-in):\n\t$(COMPILE.c) $(OUTPUT_OPTION) $<\n\n%.cc:\n\n%: %.cc\n#  commands to execute (built-in):\n\t$(LINK.cc) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n%.o: %.cc\n#  commands to execute (built-in):\n\t$(COMPILE.cc) $(OUTPUT_OPTION) $<\n\n%.C:\n\n%: %.C\n#  commands to execute (built-in):\n\t$(LINK.C) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n%.o: %.C\n#  commands to execute (built-in):\n\t$(COMPILE.C) $(OUTPUT_OPTION) $<\n\n%.cpp:\n\n%: %.cpp\n#  commands to execute (built-in):\n\t$(LINK.cpp) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n%.o: %.cpp\n#  commands to execute (built-in):\n\t$(COMPILE.cpp) $(OUTPUT_OPTION) $<\n\n%.p:\n\n%: %.p\n#  commands to execute (built-in):\n\t$(LINK.p) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n%.o: %.p\n#  commands to execute (built-in):\n\t$(COMPILE.p) $(OUTPUT_OPTION) $<\n\n%.f:\n\n%: %.f\n#  commands to execute (built-in):\n\t$(LINK.f) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n%.o: %.f\n#  commands to execute (built-in):\n\t$(COMPILE.f) $(OUTPUT_OPTION) $<\n\n%.F:\n\n%: %.F\n#  commands to execute (built-in):\n\t$(LINK.F) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n%.o: %.F\n#  commands to execute (built-in):\n\t$(COMPILE.F) $(OUTPUT_OPTION) $<\n\n%.f: %.F\n#  commands to execute (built-in):\n\t$(PREPROCESS.F) $(OUTPUT_OPTION) $<\n\n%.m:\n\n%: %.m\n#  commands to execute (built-in):\n\t$(LINK.m) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n%.o: %.m\n#  commands to execute (built-in):\n\t$(COMPILE.m) $(OUTPUT_OPTION) $<\n\n%.r:\n\n%: %.r\n#  commands to execute (built-in):\n\t$(LINK.r) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n%.o: %.r\n#  commands to execute (built-in):\n\t$(COMPILE.r) $(OUTPUT_OPTION) $<\n\n%.f: %.r\n#  commands to execute (built-in):\n\t$(PREPROCESS.r) $(OUTPUT_OPTION) $<\n\n%.y:\n\n%.ln: %.y\n#  commands to execute (built-in):\n\t$(YACC.y) $< \n\t$(LINT.c) -C$* y.tab.c \n\t$(RM) y.tab.c\n\n%.c: %.y\n#  commands to execute (built-in):\n\t$(YACC.y) $< \n\tmv -f y.tab.c $@\n\n%.l:\n\n%.ln: %.l\n#  commands to execute (built-in):\n\t@$(RM) $*.c\n\t$(LEX.l) $< > $*.c\n\t$(LINT.c) -i $*.c -o $@\n\t$(RM) $*.c\n\n%.c: %.l\n#  commands to execute (built-in):\n\t@$(RM) $@ \n\t$(LEX.l) $< > $@\n\n%.r: %.l\n#  commands to execute (built-in):\n\t$(LEX.l) $< > $@ \n\tmv -f lex.yy.r $@\n\n%.ym:\n\n%.m: %.ym\n#  commands to execute (built-in):\n\t$(YACC.m) $< \n\tmv -f y.tab.c $@\n\n%.lm:\n\n%.m: %.lm\n#  commands to execute (built-in):\n\t@$(RM) $@ \n\t$(LEX.m) $< > $@\n\n%.s:\n\n%: %.s\n#  commands to execute (built-in):\n\t$(LINK.s) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n%.o: %.s\n#  commands to execute (built-in):\n\t$(COMPILE.s) -o $@ $<\n\n%.S:\n\n%: %.S\n#  commands to execute (built-in):\n\t$(LINK.S) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n%.o: %.S\n#  commands to execute (built-in):\n\t$(COMPILE.S) -o $@ $<\n\n%.s: %.S\n#  commands to execute (built-in):\n\t$(PREPROCESS.S) $< > $@\n\n%.mod:\n\n%: %.mod\n#  commands to execute (built-in):\n\t$(COMPILE.mod) -o $@ -e $@ $^\n\n%.o: %.mod\n#  commands to execute (built-in):\n\t$(COMPILE.mod) -o $@ $<\n\n%.sym:\n\n%.def:\n\n%.sym: %.def\n#  commands to execute (built-in):\n\t$(COMPILE.def) -o $@ $<\n\n%.h:\n\n%.info:\n\n%.dvi:\n\n%.tex:\n\n%.dvi: %.tex\n#  commands to execute (built-in):\n\t$(TEX) $<\n\n%.texinfo:\n\n%.info: %.texinfo\n#  commands to execute (built-in):\n\t$(MAKEINFO) $(MAKEINFO_FLAGS) $< -o $@\n\n%.dvi: %.texinfo\n#  commands to execute (built-in):\n\t$(TEXI2DVI) $(TEXI2DVI_FLAGS) $<\n\n%.texi:\n\n%.info: %.texi\n#  commands to execute (built-in):\n\t$(MAKEINFO) $(MAKEINFO_FLAGS) $< -o $@\n\n%.dvi: %.texi\n#  commands to execute (built-in):\n\t$(TEXI2DVI) $(TEXI2DVI_FLAGS) $<\n\n%.txinfo:\n\n%.info: %.txinfo\n#  commands to execute (built-in):\n\t$(MAKEINFO) $(MAKEINFO_FLAGS) $< -o $@\n\n%.dvi: %.txinfo\n#  commands to execute (built-in):\n\t$(TEXI2DVI) $(TEXI2DVI_FLAGS) $<\n\n%.w:\n\n%.c: %.w\n#  commands to execute (built-in):\n\t$(CTANGLE) $< - $@\n\n%.tex: %.w\n#  commands to execute (built-in):\n\t$(CWEAVE) $< - $@\n\n%.ch:\n\n%.web:\n\n%.p: %.web\n#  commands to execute (built-in):\n\t$(TANGLE) $<\n\n%.tex: %.web\n#  commands to execute (built-in):\n\t$(WEAVE) $<\n\n%.sh:\n\n%: %.sh\n#  commands to execute (built-in):\n\tcat $< >$@ \n\tchmod a+x $@\n\n%.elc:\n\n%.el:\n\n(%): %\n#  commands to execute (built-in):\n\t$(AR) $(ARFLAGS) $@ $<\n\n%.out: %\n#  commands to execute (built-in):\n\t@rm -f $@ \n\tcp $< $@\n\n%.c: %.w %.ch\n#  commands to execute (built-in):\n\t$(CTANGLE) $^ $@\n\n%.tex: %.w %.ch\n#  commands to execute (built-in):\n\t$(CWEAVE) $^ $@\n\n%:: %,v\n#  commands to execute (built-in):\n\t$(CHECKOUT,v)\n\n%:: RCS/%,v\n#  commands to execute (built-in):\n\t$(CHECKOUT,v)\n\n%:: RCS/%\n#  commands to execute (built-in):\n\t$(CHECKOUT,v)\n\n%:: s.%\n#  commands to execute (built-in):\n\t$(GET) $(GFLAGS) $(SCCS_OUTPUT_OPTION) $<\n\n%:: SCCS/s.%\n#  commands to execute (built-in):\n\t$(GET) $(GFLAGS) $(SCCS_OUTPUT_OPTION) $<\n\n# 93 implicit rules, 5 (5.4%) terminal.\n\n# Files\n\n# Not a target:\n.web.p:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(TANGLE) $<\n\n# Not a target:\n.l.r:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(LEX.l) $< > $@ \n\tmv -f lex.yy.r $@\n\n# Not a target:\n.dvi:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.ym:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.F.o:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(COMPILE.F) $(OUTPUT_OPTION) $<\n\n# Not a target:\n.l:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.m:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(LINK.m) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n# Not a target:\n.y.ln:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(YACC.y) $< \n\t$(LINT.c) -C$* y.tab.c \n\t$(RM) y.tab.c\n\n# Not a target:\n.o:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(LINK.o) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n# Not a target:\n.y:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.def.sym:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(COMPILE.def) -o $@ $<\n\n# Not a target:\nunused.h:\n#  Implicit rule search has been done.\n#  Last modified 2026-10-09 17:53:09\n#  File has been updated.\n#  Successfully updated.\n# variable set hash-table stats:\n# Load=0/32=0%, Rehash=0, Collisions=0/0=0%\n\n.PHONY: clean\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.p.o:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(COMPILE.p) $(OUTPUT_OPTION) $<\n\n# Not a target:\n.p:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(LINK.p) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n# Not a target:\n.txinfo.dvi:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(TEXI2DVI) $(TEXI2DVI_FLAGS) $<\n\n# Not a target:\nmain.c:\n#  Implicit rule search has been done.\n#  Last modified 2026-10-09 17:53:06\n#  File has been updated.\n#  Successfully updated.\n# variable set hash-table stats:\n# Load=0/32=0%, Rehash=0, Collisions=0/0=0%\n\n# Not a target:\n.a:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.l.ln:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t@$(RM) $*.c\n\t$(LEX.l) $< > $*.c\n\t$(LINT.c) -i $*.c -o $@\n\t$(RM) $*.c\n\n# Not a target:\n.w.c:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(CTANGLE) $< - $@\n\n# Not a target:\n.texi.dvi:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(TEXI2DVI) $(TEXI2DVI_FLAGS) $<\n\n# Not a target:\n.sh:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\tcat $< >$@ \n\tchmod a+x $@\n\n# Not a target:\n.m.o:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(COMPILE.m) $(OUTPUT_OPTION) $<\n\n# Not a target:\n.cc:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(LINK.cc) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n# Not a target:\n.cc.o:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(COMPILE.cc) $(OUTPUT_OPTION) $<\n\n# Not a target:\n.def:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.SUFFIXES: .out .a .ln .o .c .cc .C .cpp .p .f .F .m .r .y .l .ym .lm .s .S .mod .sym .def .h .info .dvi .tex .texinfo .texi .txinfo .w .ch .web .sh .elc .el\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.c.o:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(COMPILE.c) $(OUTPUT_OPTION) $<\n\n# Not a target:\nMakefile:\n#  Implicit rule search has been done.\n#  Last modified 2026-10-09 17:53:06\n#  File has been updated.\n#  Successfully updated.\n# variable set hash-table stats:\n# Load=0/32=0%, Rehash=0, Collisions=0/0=0%\n\n# Not a target:\n.r.o:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(COMPILE.r) $(OUTPUT_OPTION) $<\n\n# Not a target:\n.r:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(LINK.r) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n# Not a target:\n.lm:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\napp: main.o\n#  Implicit rule search has not been done.\n#  Last modified 2026-10-09 17:53:09\n#  File has been updated.\n#  Successfully updated.\n# variable set hash-table stats:\n# Load=0/32=0%, Rehash=0, Collisions=0/0=0%\n#  commands to execute (from `Makefile', line 5):\n\t$(CC) main.o -o app\n\t\n\n# Not a target:\n.ym.m:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(YACC.m) $< \n\tmv -f y.tab.c $@\n\n# Not a target:\n.info:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.elc:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.l.c:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t@$(RM) $@ \n\t$(LEX.l) $< > $@\n\n# Not a target:\n.out:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.C:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(LINK.C) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n# Not a target:\n.r.f:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(PREPROCESS.r) $(OUTPUT_OPTION) $<\n\n# Not a target:\n.S:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(LINK.S) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n# Not a target:\n.texinfo.info:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(MAKEINFO) $(MAKEINFO_FLAGS) $< -o $@\n\n# Not a target:\n.c:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(LINK.c) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n# Not a target:\n.w.tex:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(CWEAVE) $< - $@\n\n# Not a target:\n.c.ln:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(LINT.c) -C$* $<\n\n# Not a target:\n.s.o:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(COMPILE.s) -o $@ $<\n\n# Not a target:\n.s:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(LINK.s) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n# Not a target:\n.texinfo.dvi:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(TEXI2DVI) $(TEXI2DVI_FLAGS) $<\n\n# Not a target:\n.el:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.texinfo:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.lm.m:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t@$(RM) $@ \n\t$(LEX.m) $< > $@\n\n# Not a target:\n.y.c:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(YACC.y) $< \n\tmv -f y.tab.c $@\n\n# Not a target:\n.web.tex:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(WEAVE) $<\n\n# Not a target:\n.texi.info:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(MAKEINFO) $(MAKEINFO_FLAGS) $< -o $@\n\n# Not a target:\n.DEFAULT:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.h:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.tex.dvi:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(TEX) $<\n\n# Not a target:\n.cpp.o:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(COMPILE.cpp) $(OUTPUT_OPTION) $<\n\n# Not a target:\n.cpp:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(LINK.cpp) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\nclean:\n#  Phony target (prerequisite of .PHONY).\n#  Implicit rule search has not been done.\n#  File does not exist.\n#  File has not been updated.\n#  commands to execute (from `Makefile', line 12):\n\trm -f main.o app\n\t\n\n# Not a target:\n.C.o:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(COMPILE.C) $(OUTPUT_OPTION) $<\n\n# Not a target:\n.ln:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.texi:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.txinfo:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.tex:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.txinfo.info:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(MAKEINFO) $(MAKEINFO_FLAGS) $< -o $@\n\n# Not a target:\n.ch:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\nmain.o: main.c unused.h\n#  Implicit rule search has not been done.\n#  Last modified 2026-10-09 17:53:09\n#  File has been updated.\n#  Successfully updated.\n# variable set hash-table stats:\n# Load=0/32=0%, Rehash=0, Collisions=0/0=0%\n#  commands to execute (from `Makefile', line 8):\n\t$(CC) $(CFLAGS) -c main.c -o main.o\n\t\n\n# Not a target:\n.S.s:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(PREPROCESS.S) $< > $@\n\n# Not a target:\n.mod:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(COMPILE.mod) -o $@ -e $@ $^\n\n# Not a target:\n.mod.o:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(COMPILE.mod) -o $@ $<\n\n# Not a target:\n.F.f:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(PREPROCESS.F) $(OUTPUT_OPTION) $<\n\n# Not a target:\n.w:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.S.o:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(COMPILE.S) -o $@ $<\n\n# Not a target:\n.F:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(LINK.F) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n# Not a target:\n.web:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.sym:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n\n# Not a target:\n.f:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(LINK.f) $^ $(LOADLIBES) $(LDLIBS) -o $@\n\n# Not a target:\n.f.o:\n#  Implicit rule search has not been done.\n#  Modification time never checked.\n#  File has not been updated.\n#  commands to execute (built-in):\n\t$(COMPILE.f) $(OUTPUT_OPTION) $<\n\n# files hash-table stats:\n# Load=79/1024=8%, Rehash=0, Collisions=426/1513=28%\n# VPATH Search Paths\n\n# No `vpath' search paths.\n\n# No general (`VPATH' variable) search path.\n\n# # of strings in strcache: 1\n# # of strcache buffers: 1\n# strcache size: total = 4096 / max = 4096 / min = 4096 / avg = 4096\n# strcache free: total = 4087 / max = 4087 / min = 4087 / avg = 4087\n\n# Finished Make data base on Fri Oct  9 17:53:09 2026\n\n",
+    "stderr": "",
+    "seconds": 0.009326
+  },
+  {
+    "argv": [
+      "git",
+      "init",
+      "-b",
+      "baseline"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "Initialized empty Git repository in /Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits/.git/\n",
+    "stderr": "",
+    "seconds": 0.014879
+  },
+  {
+    "argv": [
+      "git",
+      "config",
+      "user.name",
+      "ZengYY1117"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "seconds": 0.008707
+  },
+  {
+    "argv": [
+      "git",
+      "config",
+      "user.email",
+      "ZengYY1117@noreply.gitcode.com"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "seconds": 0.008397
+  },
+  {
+    "argv": [
+      "git",
+      "add",
+      "."
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "seconds": 0.010527
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "core.hooksPath=/dev/null",
+      "-c",
+      "commit.gpgsign=false",
+      "commit",
+      "-m",
+      "C0: E3 course baseline"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "[baseline (root-commit) d7b80ca] C0: E3 course baseline\n 4 files changed, 26 insertions(+)\n create mode 100644 .gitignore\n create mode 100644 Makefile\n create mode 100644 config.h\n create mode 100644 main.c\n",
+    "stderr": "",
+    "seconds": 0.016393
+  },
+  {
+    "argv": [
+      "git",
+      "tag",
+      "C0"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "seconds": 0.009264
+  },
+  {
+    "argv": [
+      "git",
+      "rev-parse",
+      "HEAD"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "d7b80ca46543a012b0a4161a87db1164505fcd43\n",
+    "stderr": "",
+    "seconds": 0.008286
+  },
+  {
+    "argv": [
+      "git",
+      "show",
+      "-s",
+      "--format=%P",
+      "HEAD"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "\n",
+    "stderr": "",
+    "seconds": 0.009074
+  },
+  {
+    "argv": [
+      "git",
+      "ls-files"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": ".gitignore\nMakefile\nconfig.h\nmain.c\n",
+    "stderr": "",
+    "seconds": 0.008568
+  },
+  {
+    "argv": [
+      "make",
+      "clean"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "rm -f main.o app\n",
+    "stderr": "",
+    "seconds": 0.009607
+  },
+  {
+    "argv": [
+      "make"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "cc -O0 -c main.c -o main.o\ncc main.o -o app\n",
+    "stderr": "",
+    "seconds": 0.052863
+  },
+  {
+    "argv": [
+      "./app"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "10\n",
+    "stderr": "",
+    "seconds": 0.269629
+  },
+  {
+    "argv": [
+      "git",
+      "add",
+      "."
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "seconds": 0.010932
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "core.hooksPath=/dev/null",
+      "-c",
+      "commit.gpgsign=false",
+      "commit",
+      "-m",
+      "C1: E3 course baseline"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "[baseline ab7f38f] C1: E3 course baseline\n 2 files changed, 3 insertions(+), 1 deletion(-)\n create mode 100644 feature.h\n",
+    "stderr": "",
+    "seconds": 0.017228
+  },
+  {
+    "argv": [
+      "git",
+      "tag",
+      "C1"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "seconds": 0.009521
+  },
+  {
+    "argv": [
+      "git",
+      "rev-parse",
+      "HEAD"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "ab7f38f676d8d63f5c8ce7d51b0bd53cf64cd2cb\n",
+    "stderr": "",
+    "seconds": 0.008357
+  },
+  {
+    "argv": [
+      "git",
+      "show",
+      "-s",
+      "--format=%P",
+      "HEAD"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "d7b80ca46543a012b0a4161a87db1164505fcd43\n",
+    "stderr": "",
+    "seconds": 0.008661
+  },
+  {
+    "argv": [
+      "git",
+      "ls-files"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": ".gitignore\nMakefile\nconfig.h\nfeature.h\nmain.c\n",
+    "stderr": "",
+    "seconds": 0.00842
+  },
+  {
+    "argv": [
+      "make",
+      "clean"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "rm -f main.o app\n",
+    "stderr": "",
+    "seconds": 0.008922
+  },
+  {
+    "argv": [
+      "make"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "cc -O0 -c main.c -o main.o\ncc main.o -o app\n",
+    "stderr": "",
+    "seconds": 0.053267
+  },
+  {
+    "argv": [
+      "./app"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "12\n",
+    "stderr": "",
+    "seconds": 0.254426
+  },
+  {
+    "argv": [
+      "make",
+      "-n",
+      "-B",
+      "main.o"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "cc -O0 -c main.c -o main.o\n",
+    "stderr": "",
+    "seconds": 0.008662
+  },
+  {
+    "argv": [
+      "make"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "make: `app' is up to date.\n",
+    "stderr": "",
+    "seconds": 0.008232
+  },
+  {
+    "argv": [
+      "./app"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "12\n",
+    "stderr": "",
+    "seconds": 0.002521
+  },
+  {
+    "argv": [
+      "make",
+      "clean"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "rm -f main.o app\n",
+    "stderr": "",
+    "seconds": 0.00931
+  },
+  {
+    "argv": [
+      "make"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "cc -O0 -c main.c -o main.o\ncc main.o -o app\n",
+    "stderr": "",
+    "seconds": 0.053862
+  },
+  {
+    "argv": [
+      "./app"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "13\n",
+    "stderr": "",
+    "seconds": 0.257635
+  },
+  {
+    "argv": [
+      "git",
+      "restore",
+      "feature.h"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "seconds": 0.010892
+  },
+  {
+    "argv": [
+      "make",
+      "clean"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "rm -f main.o app\n",
+    "stderr": "",
+    "seconds": 0.009387
+  },
+  {
+    "argv": [
+      "make"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "cc -O0 -c main.c -o main.o\ncc main.o -o app\n",
+    "stderr": "",
+    "seconds": 0.055606
+  },
+  {
+    "argv": [
+      "./app"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "12\n",
+    "stderr": "",
+    "seconds": 0.058924
+  },
+  {
+    "argv": [
+      "git",
+      "add",
+      "."
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "seconds": 0.01011
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "core.hooksPath=/dev/null",
+      "-c",
+      "commit.gpgsign=false",
+      "commit",
+      "-m",
+      "C2: E3 course baseline"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "[baseline dd07243] C2: E3 course baseline\n 1 file changed, 1 insertion(+), 1 deletion(-)\n",
+    "stderr": "",
+    "seconds": 0.016874
+  },
+  {
+    "argv": [
+      "git",
+      "tag",
+      "C2"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "seconds": 0.009085
+  },
+  {
+    "argv": [
+      "git",
+      "rev-parse",
+      "HEAD"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "dd07243e387fb0d7abf79b50a3933c436857a905\n",
+    "stderr": "",
+    "seconds": 0.007735
+  },
+  {
+    "argv": [
+      "git",
+      "show",
+      "-s",
+      "--format=%P",
+      "HEAD"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "ab7f38f676d8d63f5c8ce7d51b0bd53cf64cd2cb\n",
+    "stderr": "",
+    "seconds": 0.008672
+  },
+  {
+    "argv": [
+      "git",
+      "ls-files"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": ".gitignore\nMakefile\nconfig.h\nfeature.h\nmain.c\n",
+    "stderr": "",
+    "seconds": 0.007959
+  },
+  {
+    "argv": [
+      "git",
+      "diff",
+      "--name-only",
+      "C1",
+      "C2"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "Makefile\n",
+    "stderr": "",
+    "seconds": 0.008363
+  },
+  {
+    "argv": [
+      "make",
+      "-n",
+      "-B",
+      "main.o"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "cc -O0 -DMODE=7 -c main.c -o main.o\n",
+    "stderr": "",
+    "seconds": 0.007476
+  },
+  {
+    "argv": [
+      "make"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "make: `app' is up to date.\n",
+    "stderr": "",
+    "seconds": 0.007782
+  },
+  {
+    "argv": [
+      "./app"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "12\n",
+    "stderr": "",
+    "seconds": 0.00214
+  },
+  {
+    "argv": [
+      "make",
+      "clean"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "rm -f main.o app\n",
+    "stderr": "",
+    "seconds": 0.008719
+  },
+  {
+    "argv": [
+      "make"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "cc -O0 -DMODE=7 -c main.c -o main.o\ncc main.o -o app\n",
+    "stderr": "",
+    "seconds": 0.052918
+  },
+  {
+    "argv": [
+      "./app"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "19\n",
+    "stderr": "",
+    "seconds": 0.263016
+  },
+  {
+    "argv": [
+      "git",
+      "status",
+      "--porcelain"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "seconds": 0.010152
+  },
+  {
+    "argv": [
+      "git",
+      "cat-file",
+      "-t",
+      "d7b80ca46543a012b0a4161a87db1164505fcd43"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "commit\n",
+    "stderr": "",
+    "seconds": 0.008978
+  },
+  {
+    "argv": [
+      "git",
+      "cat-file",
+      "-t",
+      "ab7f38f676d8d63f5c8ce7d51b0bd53cf64cd2cb"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "commit\n",
+    "stderr": "",
+    "seconds": 0.008094
+  },
+  {
+    "argv": [
+      "git",
+      "cat-file",
+      "-t",
+      "dd07243e387fb0d7abf79b50a3933c436857a905"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "commit\n",
+    "stderr": "",
+    "seconds": 0.008588
+  },
+  {
+    "argv": [
+      "git",
+      "bundle",
+      "create",
+      "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/evidence/20261009-175307-177907/baseline.bundle",
+      "--all"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "seconds": 0.015725
+  },
+  {
+    "argv": [
+      "git",
+      "bundle",
+      "verify",
+      "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/evidence/20261009-175307-177907/baseline.bundle"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "The bundle contains these 5 refs:\ndd07243e387fb0d7abf79b50a3933c436857a905 refs/heads/baseline\nd7b80ca46543a012b0a4161a87db1164505fcd43 refs/tags/C0\nab7f38f676d8d63f5c8ce7d51b0bd53cf64cd2cb refs/tags/C1\ndd07243e387fb0d7abf79b50a3933c436857a905 refs/tags/C2\ndd07243e387fb0d7abf79b50a3933c436857a905 HEAD\nThe bundle records a complete history.\nThe bundle uses this hash algorithm: sha1\n",
+    "stderr": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/evidence/20261009-175307-177907/baseline.bundle is okay\n",
+    "seconds": 0.008344
+  },
+  {
+    "argv": [
+      "git",
+      "log",
+      "--reverse",
+      "-p",
+      "--format=fuller"
+    ],
+    "cwd": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/work/20261009-175307-177907/commits",
+    "exit_code": 0,
+    "stdout": "commit d7b80ca46543a012b0a4161a87db1164505fcd43\nAuthor:     ZengYY1117 <ZengYY1117@noreply.gitcode.com>\nAuthorDate: Fri Oct 9 17:53:09 2026 +0800\nCommit:     ZengYY1117 <ZengYY1117@noreply.gitcode.com>\nCommitDate: Fri Oct 9 17:53:09 2026 +0800\n\n    C0: E3 course baseline\n\ndiff --git a/.gitignore b/.gitignore\nnew file mode 100644\nindex 0000000..f216c56\n--- /dev/null\n+++ b/.gitignore\n@@ -0,0 +1,2 @@\n+app\n+main.o\ndiff --git a/Makefile b/Makefile\nnew file mode 100644\nindex 0000000..acf70ef\n--- /dev/null\n+++ b/Makefile\n@@ -0,0 +1,12 @@\n+CC = cc\n+CFLAGS = -O0\n+\n+app: main.o\n+\t$(CC) main.o -o app\n+\n+main.o: main.c config.h\n+\t$(CC) $(CFLAGS) -c main.c -o main.o\n+\n+.PHONY: clean\n+clean:\n+\trm -f main.o app\ndiff --git a/config.h b/config.h\nnew file mode 100644\nindex 0000000..2f9fed8\n--- /dev/null\n+++ b/config.h\n@@ -0,0 +1 @@\n+#define BASE 10\ndiff --git a/main.c b/main.c\nnew file mode 100644\nindex 0000000..d4c3a0a\n--- /dev/null\n+++ b/main.c\n@@ -0,0 +1,11 @@\n+#include <stdio.h>\n+#include \"config.h\"\n+\n+#ifndef MODE\n+#define MODE 0\n+#endif\n+\n+int main(void) {\n+    printf(\"%d\\n\", BASE + MODE);\n+    return 0;\n+}\n\ncommit ab7f38f676d8d63f5c8ce7d51b0bd53cf64cd2cb\nAuthor:     ZengYY1117 <ZengYY1117@noreply.gitcode.com>\nAuthorDate: Fri Oct 9 17:53:09 2026 +0800\nCommit:     ZengYY1117 <ZengYY1117@noreply.gitcode.com>\nCommitDate: Fri Oct 9 17:53:09 2026 +0800\n\n    C1: E3 course baseline\n\ndiff --git a/feature.h b/feature.h\nnew file mode 100644\nindex 0000000..f1480bd\n--- /dev/null\n+++ b/feature.h\n@@ -0,0 +1 @@\n+#define FEATURE 2\ndiff --git a/main.c b/main.c\nindex d4c3a0a..7864a84 100644\n--- a/main.c\n+++ b/main.c\n@@ -1,11 +1,12 @@\n #include <stdio.h>\n #include \"config.h\"\n+#include \"feature.h\"\n \n #ifndef MODE\n #define MODE 0\n #endif\n \n int main(void) {\n-    printf(\"%d\\n\", BASE + MODE);\n+    printf(\"%d\\n\", BASE + FEATURE + MODE);\n     return 0;\n }\n\ncommit dd07243e387fb0d7abf79b50a3933c436857a905\nAuthor:     ZengYY1117 <ZengYY1117@noreply.gitcode.com>\nAuthorDate: Fri Oct 9 17:53:10 2026 +0800\nCommit:     ZengYY1117 <ZengYY1117@noreply.gitcode.com>\nCommitDate: Fri Oct 9 17:53:10 2026 +0800\n\n    C2: E3 course baseline\n\ndiff --git a/Makefile b/Makefile\nindex acf70ef..1c35af4 100644\n--- a/Makefile\n+++ b/Makefile\n@@ -1,5 +1,5 @@\n CC = cc\n-CFLAGS = -O0\n+CFLAGS = -O0 -DMODE=7\n \n app: main.o\n \t$(CC) main.o -o app\n",
+    "stderr": "",
+    "seconds": 0.009359
+  }
+]

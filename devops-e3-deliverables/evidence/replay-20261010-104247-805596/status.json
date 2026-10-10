@@ -1,0 +1,11 @@
+{
+  "status": "PASSED",
+  "source_bundle": "/Users/zengyy/NJU/26autumn/DevOps/devops2026/devops-e3-deliverables/evidence/20261009-175307-177907/baseline.bundle",
+  "detector_executed": false,
+  "checks_passed": 6,
+  "commits": {
+    "C0": "d7b80ca46543a012b0a4161a87db1164505fcd43",
+    "C1": "ab7f38f676d8d63f5c8ce7d51b0bd53cf64cd2cb",
+    "C2": "dd07243e387fb0d7abf79b50a3933c436857a905"
+  }
+}

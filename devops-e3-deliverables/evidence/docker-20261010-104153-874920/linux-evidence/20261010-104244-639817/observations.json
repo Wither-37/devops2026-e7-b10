@@ -1,0 +1,114 @@
+[
+  {
+    "name": "MD initial output",
+    "actual": "1",
+    "expected": "1",
+    "passed": true
+  },
+  {
+    "name": "MD incremental stale output",
+    "actual": "1",
+    "expected": "1",
+    "passed": true
+  },
+  {
+    "name": "MD clean fresh output",
+    "actual": "2",
+    "expected": "2",
+    "passed": true
+  },
+  {
+    "name": "RD unnecessary compilation",
+    "actual": true,
+    "expected": true,
+    "passed": true
+  },
+  {
+    "name": "RD unchanged program output",
+    "actual": "2",
+    "expected": "2",
+    "passed": true
+  },
+  {
+    "name": "C0 clean output",
+    "actual": "10",
+    "expected": "10",
+    "passed": true
+  },
+  {
+    "name": "C1 clean output",
+    "actual": "12",
+    "expected": "12",
+    "passed": true
+  },
+  {
+    "name": "C1 changed feature header stale output",
+    "actual": "12",
+    "expected": "12",
+    "passed": true
+  },
+  {
+    "name": "C1 changed feature header clean output",
+    "actual": "13",
+    "expected": "13",
+    "passed": true
+  },
+  {
+    "name": "C1 restored output",
+    "actual": "12",
+    "expected": "12",
+    "passed": true
+  },
+  {
+    "name": "C2 changed files",
+    "actual": [
+      "Makefile"
+    ],
+    "expected": [
+      "Makefile"
+    ],
+    "passed": true
+  },
+  {
+    "name": "C2 compile flag change",
+    "actual": "cc -O0 -DMODE=7 -c main.c -o main.o",
+    "expected": "cc -O0 -DMODE=7 -c main.c -o main.o",
+    "passed": true
+  },
+  {
+    "name": "C2 incremental stale output",
+    "actual": "12",
+    "expected": "12",
+    "passed": true
+  },
+  {
+    "name": "C2 clean output",
+    "actual": "19",
+    "expected": "19",
+    "passed": true
+  },
+  {
+    "name": "sample working tree clean",
+    "actual": "",
+    "expected": "",
+    "passed": true
+  },
+  {
+    "name": "C0 real commit",
+    "actual": "commit",
+    "expected": "commit",
+    "passed": true
+  },
+  {
+    "name": "C1 real commit",
+    "actual": "commit",
+    "expected": "commit",
+    "passed": true
+  },
+  {
+    "name": "C2 real commit",
+    "actual": "commit",
+    "expected": "commit",
+    "passed": true
+  }
+]

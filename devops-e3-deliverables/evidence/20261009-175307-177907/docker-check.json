@@ -1,0 +1,9 @@
+{
+  "argv": [
+    "docker",
+    "version"
+  ],
+  "exit_code": 1,
+  "stdout": "Client:\n Version:           29.6.1\n API version:       1.55\n Go version:        go1.26.4\n Git commit:        8900f1d\n Built:             Fri Jun 26 11:39:35 2026\n OS/Arch:           darwin/arm64\n Context:           desktop-linux\n",
+  "stderr": "failed to connect to the docker API at unix:///Users/zengyy/.docker/run/docker.sock; check if the path is correct and if the daemon is running: dial unix /Users/zengyy/.docker/run/docker.sock: connect: no such file or directory\n"
+}

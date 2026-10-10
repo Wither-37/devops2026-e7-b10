@@ -1,0 +1,14 @@
+{
+  "provenance": "INSTRUCTOR_ORACLE",
+  "source": "E3 并行测试基线课件，文件顺序第17–28页；由本次实现转录，不是原实验包文件",
+  "scope": "main.o 的项目内源码与头文件依赖；不含系统头文件和链接阶段",
+  "md_rd": [
+    {"type": "MISSING", "target": "main.o", "dependency": "config.h", "reason": "main.c 包含 config.h，而 main.o 规则遗漏该前置依赖"},
+    {"type": "REDUNDANT", "target": "main.o", "dependency": "unused.h", "reason": "main.o 规则声明 unused.h，但样本源码不直接或间接使用该文件"}
+  ],
+  "commits": {
+    "C0": {"findings": [], "clean_output": "10", "compiler_flags": "-O0", "mode": 0},
+    "C1": {"findings": [{"type": "MISSING", "target": "main.o", "dependency": "feature.h"}], "clean_output": "12", "compiler_flags": "-O0", "mode": 0},
+    "C2": {"findings": [{"type": "MISSING", "target": "main.o", "dependency": "feature.h"}], "incremental_output": "12", "clean_output": "19", "compiler_flags": "-O0 -DMODE=7", "mode": 7}
+  }
+}
