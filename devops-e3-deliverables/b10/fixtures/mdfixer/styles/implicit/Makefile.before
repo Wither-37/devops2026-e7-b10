@@ -1,0 +1,13 @@
+CC = cc
+CFLAGS = -O0
+
+app: main.o
+	$(CC) main.o -o app
+
+%.o: %.c
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY: clean
+clean:
+	rm -f main.o app
+

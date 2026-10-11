@@ -1,0 +1,14 @@
+{
+  "status": "PASSED",
+  "broken_build": {
+    "exit_code": 127,
+    "reason": "make: not found"
+  },
+  "reference_build": {
+    "exit_code": 0
+  },
+  "reference_run": {
+    "exit_code": 0,
+    "stdout": "hello E3"
+  }
+}

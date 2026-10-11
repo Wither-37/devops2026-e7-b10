@@ -1,0 +1,49 @@
+[
+    {
+        "Architecture": "amd64",
+        "Config": {
+            "Cmd": [
+                "./hello"
+            ],
+            "Env": [
+                "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+                "PYTHON_VERSION=3.13.16",
+                "PYTHON_SHA256=f4b1bfb3c79b5bb11b8d228a12504163b4c0dab4d679828d8f5f26b6cb6ab35d"
+            ],
+            "WorkingDir": "/work"
+        },
+        "Created": "2026-10-10T07:42:51.51608876Z",
+        "Descriptor": {
+            "digest": "sha256:09432235b3d7e2f7a8e599d48e118655845f91ab0f2de463ee603cdcba9b5b31",
+            "mediaType": "application/vnd.oci.image.manifest.v1+json",
+            "size": 2050
+        },
+        "Id": "sha256:09432235b3d7e2f7a8e599d48e118655845f91ab0f2de463ee603cdcba9b5b31",
+        "Metadata": {
+            "LastTagTime": "2026-10-10T07:42:51.579397184Z"
+        },
+        "Os": "linux",
+        "Parent": "sha256:f8195fd056e38997bc5e795385f72b7ea2d58f68ff0384a7a0928f4f48668918",
+        "RepoDigests": [
+            "nju-e3-b10-draft-reference@sha256:09432235b3d7e2f7a8e599d48e118655845f91ab0f2de463ee603cdcba9b5b31"
+        ],
+        "RepoTags": [
+            "nju-e3-b10-draft-reference:local"
+        ],
+        "RootFS": {
+            "Layers": [
+                "sha256:15f1c8eb1ab18eae260c7fb6296434cbe1ff0e1e30fd814ae92a80dd54005e62",
+                "sha256:285510654d1d6a26507ed6576cae8fa995ba16469050787032499e9a34cbe9f5",
+                "sha256:acbf34fa608c522642659b109edfd70959b7c26593ea51141f3d339cc1875cfd",
+                "sha256:d175833b7147479e4e08f4f5d9dd2055b5ee746dc2f73520462468538d168bf6",
+                "sha256:ca5857c1b1d8fb5a6c55077c139544fd7f5c3ac2029becbf9794c63019c1827d",
+                "sha256:9db0a7e5ef7b86a4d21732008835e8f3770206daf8021ee081e9c2b0294786e7",
+                "sha256:40bc2f9fc33c2dc768b64b282c7319663ad3d95942c7b5fb66c78b9054c062cd",
+                "sha256:f1a194bf3ccf5266ddf515d45614c7146ca562a5b5a83104d8af3ec64b768812"
+            ],
+            "Type": "layers"
+        },
+        "Size": 116553603
+    }
+]

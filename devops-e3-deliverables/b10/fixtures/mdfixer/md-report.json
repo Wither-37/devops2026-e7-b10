@@ -1,0 +1,14 @@
+{
+  "provenance": "INSTRUCTOR_ORACLE",
+  "source": "devops-e3-deliverables/fixtures/oracle.json",
+  "scope": "main.o 的项目内源码与头文件依赖",
+  "findings": [
+    {
+      "type": "MISSING",
+      "target": "main.o",
+      "dependency": "config.h",
+      "reason": "main.c 包含 config.h，而 main.o 规则遗漏该前置依赖"
+    }
+  ]
+}
+

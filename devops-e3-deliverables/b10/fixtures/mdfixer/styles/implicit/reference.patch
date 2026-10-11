@@ -1,0 +1,20 @@
+warning: in the working copy of 'D:\3333333333\devops\project\ai\.staging_b10\fixtures\mdfixer\styles\implicit\Makefile.before', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'D:\3333333333\devops\project\ai\.staging_b10\fixtures\mdfixer\styles\implicit\Makefile.reference', LF will be replaced by CRLF the next time Git touches it
+diff --git a/Makefile b/Makefile
+index d9913b9..e4524dd 100644
+--- a/Makefile
++++ b/Makefile
+@@ -5,9 +5,11 @@ app: main.o
+ 	$(CC) main.o -o app
+ 
+ %.o: %.c
+-	$(CC) $(CFLAGS) -c $< -o $@
++	$(CC) $(CFLAGS) -MMD -MP -c $< -o $@
++
++-include main.d
+ 
+ .PHONY: clean
+ clean:
+-	rm -f main.o app
++	rm -f main.o main.d app
+ 

@@ -1,0 +1,17 @@
+{
+  "status": "PASSED",
+  "image": "nju-e3-b10-draft-reference:local",
+  "observations": {
+    "before_incremental": "1",
+    "after_clean": "2",
+    "after_incremental": "3",
+    "invalid_candidate": "REJECTED",
+    "restored_output": "1",
+    "declaration_styles": {
+      "target": "PASSED",
+      "macro": "PASSED",
+      "hybrid": "PASSED",
+      "implicit": "PASSED"
+    }
+  }
+}

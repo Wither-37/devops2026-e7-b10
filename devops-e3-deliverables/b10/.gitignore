@@ -1,0 +1,16 @@
+work/
+scripts/__pycache__/
+*.pyc
+
+# 本机调试过程保留在磁盘，不纳入最终交付。
+evidence/draft-first-run/
+evidence/mdfixer-20261010-155206/
+evidence/mdfixer-20261010-155314/
+evidence/mdfixer-20261010-155428/
+evidence/mdfixer-20261010-155513/
+evidence/mdfixer-20261010-155620/
+evidence/mdfixer-20261010-155730/
+
+# 证据保存源码、日志和依赖文件，不提交平台相关二进制产物。
+evidence/**/app
+evidence/**/main.o

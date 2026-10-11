@@ -1,0 +1,98 @@
+[
+  {
+    "name": "before-clean",
+    "exit_code": 0
+  },
+  {
+    "name": "before-incremental",
+    "exit_code": 0
+  },
+  {
+    "name": "reference-patch-check",
+    "exit_code": 0
+  },
+  {
+    "name": "reference-patch-apply",
+    "exit_code": 0
+  },
+  {
+    "name": "after-clean",
+    "exit_code": 0
+  },
+  {
+    "name": "after-incremental",
+    "exit_code": 0
+  },
+  {
+    "name": "invalid-patch-apply",
+    "exit_code": 0
+  },
+  {
+    "name": "invalid-build",
+    "exit_code": 2
+  },
+  {
+    "name": "restored-build",
+    "exit_code": 0
+  },
+  {
+    "name": "style-macro-before-clean",
+    "exit_code": 0
+  },
+  {
+    "name": "style-macro-before-incremental",
+    "exit_code": 0
+  },
+  {
+    "name": "style-macro-patch-apply",
+    "exit_code": 0
+  },
+  {
+    "name": "style-macro-after-clean",
+    "exit_code": 0
+  },
+  {
+    "name": "style-macro-after-incremental",
+    "exit_code": 0
+  },
+  {
+    "name": "style-hybrid-before-clean",
+    "exit_code": 0
+  },
+  {
+    "name": "style-hybrid-before-incremental",
+    "exit_code": 0
+  },
+  {
+    "name": "style-hybrid-patch-apply",
+    "exit_code": 0
+  },
+  {
+    "name": "style-hybrid-after-clean",
+    "exit_code": 0
+  },
+  {
+    "name": "style-hybrid-after-incremental",
+    "exit_code": 0
+  },
+  {
+    "name": "style-implicit-before-clean",
+    "exit_code": 0
+  },
+  {
+    "name": "style-implicit-before-incremental",
+    "exit_code": 0
+  },
+  {
+    "name": "style-implicit-patch-apply",
+    "exit_code": 0
+  },
+  {
+    "name": "style-implicit-after-clean",
+    "exit_code": 0
+  },
+  {
+    "name": "style-implicit-after-incremental",
+    "exit_code": 0
+  }
+]

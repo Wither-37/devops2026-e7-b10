@@ -1,0 +1,3 @@
+cc -O0 -c main.c -o main.o
+cc main.o -o app
+3

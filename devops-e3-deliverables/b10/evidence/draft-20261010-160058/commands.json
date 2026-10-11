@@ -1,0 +1,22 @@
+[
+  {
+    "name": "docker-version",
+    "exit_code": 0
+  },
+  {
+    "name": "broken-build",
+    "exit_code": 127
+  },
+  {
+    "name": "reference-build",
+    "exit_code": 0
+  },
+  {
+    "name": "reference-run",
+    "exit_code": 0
+  },
+  {
+    "name": "reference-image-inspect",
+    "exit_code": 0
+  }
+]
