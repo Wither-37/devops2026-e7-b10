@@ -1,30 +1,48 @@
 # DevOps Build Dependency Replication
 
+## E4 B10 DRAFT 可重复工程环境
+
+本仓库在 E4 中建立可重复环境，E5 起在 `services/draft/` 中实现论文方法。
+
+## 第一次使用
+
+```sh
+mkdir -p ~/<学号> && cd ~/<学号>
+git clone <本组仓库地址> && cd <仓库>
+git config user.name  "<学号>"        # 统一用学号；服务器账号是共用的，不要加 --global
+git config user.email "<学号>@localhost"  # E4 不推送，填本地示例值即可
+make all
+```
+
+`git remote -v` 应指向真正的本组远程仓库。课堂试跑所用的 `/root/E4实验包/B-draft` 只是本地模板；从它克隆不会自动同步到课程平台。共享服务器上的学号目录与 Git 身份只隔离个人工作和标记未来的提交，运行 `make all` 本身不会产生 Git 提交。
+
+## 命令
+
+| 命令 | 作用 | 证据（work/<时间>/） |
+| --- | --- | --- |
+| `make doctor` | 服务器与 Git 身份自检 | env.json |
+| `make build` | 构建服务镜像 | build.log、image.json、toolchain.lock |
+| `make test` | 容器内运行单元测试 | test.log |
+| `make smoke` | 用 E3 样例做冒烟测试 | smoke.json |
+| `make scan` | 密钥检查（工作区、Git 历史、镜像） | secret-scan.txt |
+| `make all` | 以上五步 | 同一个证据目录 |
+| `make shell` | 进入服务容器；仓库的 `work/` 挂到容器的 `/app/work`，在那里保存的文件退出后仍保留 | — |
+| `make lock` | 修改 requirements-dev.in 后重新生成锁文件 | requirements-dev.lock |
+
+预期：`make test` 的 4 个测试全部通过；`make smoke` 输出 `"passed": true`，`Dockerfile.broken` 故意构建失败，`build_exit_code` 非零，`make_error_line` 保留含 `make: not found` 的关键行；`make scan` 显示"未发现问题"。`log_tail` 只保留末尾几行，不保证包含这条关键行。E5 仍须重新保存完整原始构建日志和退出码。
+
+## 约定
+
+- Python 基础镜像、Docker 客户端镜像和冒烟样例均通过镜像站按 digest 固定；更换时须核验 digest 与架构，并在提交说明中写明来源。服务镜像从 `docker:cli` 复制客户端，不在容器里另装 Docker 引擎；`docker_server` 记录的是宿主机引擎版本。
+- 新增 Python 依赖：写进 `requirements-dev.in`，执行 `make lock`，两个文件一起提交。
+- 密钥只放在 `.env`（权限 600），不提交、不进镜像、不打印到日志。
+- E4 每名组员各自在学号目录运行一次 `make all`，记录成功的 `work/<时间>/` 和所测源码 SHA，再与另一名组员对照。`work/` 默认不提交；E4 不要求个人创建分支、提交或合并。后续课程若要求提交原始证据，另按当时要求处理。
+- 服务容器通过挂载的 `/var/run/docker.sock` 使用宿主机 Docker。这等同于宿主机 root 权限；容器的资源限制管不到它发起的构建。只构建课程指定的项目。
+
+## E2 与 E3 历史成果
+
 - 配对组：A10、B10
 - GitLab：https://git.nju.edu.cn/devops2026/devops2026
-- 当前阶段：E2 需求与接口契约初稿
-
-当前成果位于 [`devops-e2-deliverables/`](devops-e2-deliverables/README.md)，包括统一任务 Schema、四类任务样例、接口契约、ADR、Backlog、A10 四人分工与贡献记录和验证脚本。
-
-E2 提交范围、完成情况和提交前检查见 [`SUBMISSION.md`](SUBMISSION.md)。
-
-E3 的 A10 本地基线与四人分工见 [`devops-e3-deliverables/`](devops-e3-deliverables/README.md)：MD/RD、C0/C1/C2 行为已在 macOS 和 Linux 验证，Linux 原始跟踪已保存；不是检测器实现或跨组联调结果。
-
-A10 四人的固定主责、依赖顺序与完成标准见 [`devops-e2-deliverables/docs/A10_WORK_PLAN.md`](devops-e2-deliverables/docs/A10_WORK_PLAN.md)。
-
-`examples/` 中的仓库 URL、提交 SHA 和镜像名称目前只用于契约测试。E3 确定第一个 C/Make 实验项目后，再用真实仓库与 C0/C1/C2 替换。
-
-在 PowerShell 7（`pwsh`）中验证当前契约：
-
-```powershell
-cd devops-e2-deliverables
-.\validate.ps1
-```
-
-Windows 自带的 PowerShell 5.1 没有 `Test-Json`，此时改用 Python（需安装 `jsonschema`）：
-
-```powershell
-cd devops-e2-deliverables
-python validate.py
-python validate_artifacts.py
-```
+- E2 接口契约与验证材料位于 [`devops-e2-deliverables/`](devops-e2-deliverables/README.md)。
+- E3 的 A10 与 B10 基线位于 [`devops-e3-deliverables/`](devops-e3-deliverables/README.md)。B10 已保存 DRAFT 和 MDFixer 的固定输入、预期结果与运行证据。
+- 根目录 [`SUBMISSION.md`](SUBMISSION.md) 保留 E2 提交总览；E4 的提交与验收材料将在本分支单独补充。
