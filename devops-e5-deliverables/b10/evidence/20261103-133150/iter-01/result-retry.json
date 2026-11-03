@@ -1,0 +1,19 @@
+{
+  "stage": "E5",
+  "track": "B",
+  "method": "DRAFT",
+  "started_at": "2026-11-03T05:31:53.747162+00:00",
+  "command": [
+    "docker",
+    "build",
+    "--progress=plain",
+    "-f",
+    "/app/work/20261103-133150/e5/iter-01/Dockerfile",
+    "-t",
+    "e5-draft-broken:241250085",
+    "/app/work/20261103-133150/e5/project"
+  ],
+  "build_exit_code": 1,
+  "expected_failure": "make: not found",
+  "passed": true
+}

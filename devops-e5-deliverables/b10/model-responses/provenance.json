@@ -1,0 +1,30 @@
+{
+  "student": {
+    "name": "吴雨泽",
+    "student_id": "241250085",
+    "group": "B10"
+  },
+  "interaction_date": "2026-11-03",
+  "provider": "OpenAI",
+  "model": "Codex (GPT-5-based)",
+  "acquisition": "Manual conversation using prompts generated from the real cloud build; no API call",
+  "interactions": [
+    {
+      "kind": "error-driven",
+      "prompt": "../evidence/20261103-133150/iter-01/prompt-error-driven.txt",
+      "prompt_sha256": "99b68db52db678493b0c6c1a02fd6b3cffc3f4991f77c726fd33116f0061d675",
+      "response": "error-driven-response.md",
+      "response_sha256": "fd2f100354f40ef2ea6dd8ec8f4ef0c4b640af3998020611875c6dbac0b498bb",
+      "manual_edits": false
+    },
+    {
+      "kind": "context-driven",
+      "prompt": "../evidence/20261103-133150/iter-01/prompt-context-driven.txt",
+      "prompt_sha256": "c9a9a9c474572de4623f55cd604a6c310df80d29b22c495ea941176f9336bf2a",
+      "response": "context-driven-response.md",
+      "response_sha256": "df71e78d91cd3417fcd947ea3f5466e767b45e733f94f3eecc6f376c3679a6c3",
+      "manual_edits": false
+    }
+  ],
+  "selection": "Pending E6 build and program verification"
+}

@@ -34,4 +34,18 @@ make e5
 
 ## 执行结果
 
-待云服务器完成真实构建后回填提交 SHA、镜像 ID、证据路径、退出码与模型来源。
+- 执行日期：2026-11-03
+- 环境：Ubuntu 22.04.5 LTS / x86_64 / Docker 29.1.3
+- 实现提交：`943b62f`
+- DRAFT 服务镜像 ID：`sha256:aed6e93818d4cfa3ad8ae1d754059478093f2eda0e98ff38b233db449c763309a`
+- 服务器原始路径：`/root/241250085/e5-draft/work/20261103-133150/e5`
+- 仓库证据路径：`devops-e5-deliverables/b10/evidence/20261103-133150`
+- Docker 构建退出码：`1`
+- 根因：`/bin/sh: 1: make: not found`
+- 复现判定：`passed: true`
+
+## 两份候选的复现记录
+
+将两份实际生成的提示分别交给 OpenAI Codex（GPT-5-based），日期为 2026-11-03，未使用 API 批量调用。错误驱动回复显式安装 `make gcc libc6-dev`；加入 README 的上下文驱动回复安装 `build-essential`。原始回复、提示摘要和“无人工修改”记录位于 `devops-e5-deliverables/b10/model-responses/`。
+
+E5 只保存候选生成记录，未宣称候选已通过构建和程序验证。这两项属于 E6。

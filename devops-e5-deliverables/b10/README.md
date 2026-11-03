@@ -1,0 +1,44 @@
+# E5 B10 DRAFT 交付说明
+
+## 身份与范围
+
+- 姓名/学号：吴雨泽 / 241250085
+- 小组/轨道：B10 / B
+- 论文方法：DRAFT
+- 本次范围：E5 论文 1 复现基线
+
+## 复现结果
+
+2026-11-03 在课程云服务器 Ubuntu 22.04.5 LTS / x86_64 / Docker 29.1.3 上执行 `make e5`。固定样例在 `RUN make` 处真实失败：
+
+- Docker 构建退出码：`1`
+- 根因行：`/bin/sh: 1: make: not found`
+- 复现判定：`passed: true`
+- 源码提交：`943b62f`
+- DRAFT 服务镜像 ID：`sha256:aed6e93818d4cfa3ad8ae1d754059478093f2eda0e98ff38b233db449c763309a`
+
+选定的原始证据位于 `evidence/20261103-133150/`。
+
+## 模型交互
+
+将真实日志生成的两份提示分别交给 OpenAI Codex（GPT-5），未通过 API 批量调用，日期为 2026-11-03。
+
+| 提示 | 原始回复 | 观察 |
+| --- | --- | --- |
+| `prompt-error-driven.txt` | `model-responses/error-driven-response.md` | 根据失败日志显式安装 make、gcc 和 C 库开发文件 |
+| `prompt-context-driven.txt` | `model-responses/context-driven-response.md` | 根据 README 中的 C 编译器与 GNU Make 需求安装 build-essential |
+
+两份文件均保存对话模型的原始回复，未做人工修改。E5 不对候选进行自动构建或选择，候选验证留到 E6。
+
+## 证据索引
+
+| 文件 | 用途 |
+| --- | --- |
+| `iter-01/Dockerfile` | 真实构建输入 |
+| `iter-01/build-retry.log` | 完整 Docker BuildKit 原始日志 |
+| `iter-01/result-retry.json` | 命令、退出码和复现判定 |
+| `iter-01/error-localization.json` | 关键词命中与根因行 |
+| `iter-01/prompt-error-driven.txt` | 错误驱动提示 |
+| `iter-01/prompt-context-driven.txt` | 加入 README 的上下文驱动提示 |
+| `project/` | 实验时的固定项目副本 |
+| `SHA256SUMS` | 所有提交证据和模型回复的完整性摘要 |
