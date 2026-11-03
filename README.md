@@ -4,6 +4,23 @@
 
 本仓库在 E4 中建立可重复环境，E5 起在 `services/draft/` 中实现论文方法。
 
+## E5 B10 DRAFT 复现基线
+
+E5 使用 E4 的固定环境和 E3 的 `fixtures/draft` 样例，真实构建缺少 GNU Make 的 Dockerfile。执行：
+
+```sh
+make e5
+```
+
+预期 Docker 构建在 `RUN make` 处失败，日志包含 `make: not found`，构建退出码非 0；`make e5` 自身返回 0，表示已正确取得这个预期失败。证据保存在 `work/<时间>/e5/iter-01/`，包含：
+
+- `Dockerfile`：实际构建输入。
+- `build-retry.log` 和 `result-retry.json`：完整原始日志与退出码。
+- `error-localization.json`：从真实日志提取的错误行。
+- `prompt-error-driven.txt` 和 `prompt-context-driven.txt`：错误驱动与加入项目说明的两份提示词。
+
+E5 只到“复现失败、生成提示、保存两份模型原始回复”。候选 Dockerfile 的自动构建、验证和迭代属于 E6。
+
 ## 第一次使用
 
 ```sh
@@ -24,6 +41,7 @@ make all
 | `make build` | 构建服务镜像 | build.log、image.json、toolchain.lock |
 | `make test` | 容器内运行单元测试 | test.log |
 | `make smoke` | 用 E3 样例做冒烟测试 | smoke.json |
+| `make e5` | 复现 DRAFT 缺少 make 的构建失败并准备提示 | build-retry.log、result-retry.json、error-localization.json、两份 prompt |
 | `make scan` | 密钥检查（工作区、Git 历史、镜像） | secret-scan.txt |
 | `make all` | 以上五步 | 同一个证据目录 |
 | `make shell` | 进入服务容器；仓库的 `work/` 挂到容器的 `/app/work`，在那里保存的文件退出后仍保留 | — |

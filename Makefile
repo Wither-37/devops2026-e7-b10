@@ -5,7 +5,8 @@
 #   make test    在容器里运行本组单元测试        → test.log
 #   make smoke   用 E3 样例做冒烟测试            → smoke.json
 #   make scan    检查工作区、Git 历史、镜像中的密钥 → secret-scan.txt
-#   make shell   进入服务容器，work/ 挂到 /app/work（E5 在这里做复现）
+#   make e5      复现 DRAFT 失败并保存完整日志、退出码和两份提示词
+#   make shell   进入服务容器，work/ 挂到 /app/work
 #   make lock    修改 requirements-dev.in 后重新生成带哈希的锁文件
 #   make clean   删除自己构建的镜像
 # 镜像名带学号（取自本仓库的 git config user.name），同一台服务器上组员互不覆盖。
@@ -24,7 +25,7 @@ export DOCKER_GID
 export STUDENT_ID
 COMPOSE    := docker compose -p e4-$(SERVICE)-$(shell echo $(STUDENT_ID) | tr A-Z a-z)
 
-.PHONY: all doctor build test smoke scan shell lock clean
+.PHONY: all doctor build test smoke e5 scan shell lock clean
 
 all: doctor build test smoke scan
 	@echo "证据目录：$(RUN)"
@@ -49,6 +50,11 @@ test: .env | $(RUN)
 
 smoke: .env | $(RUN)
 	timeout $(TIMEOUT) $(COMPOSE) run --rm -T --interactive=false $(SERVICE) python3 -m $(SERVICE) smoke | tee $(RUN)/smoke.json; test $${PIPESTATUS[0]} -eq 0
+
+e5: .env | $(RUN)
+	$(COMPOSE) build --progress=plain
+	timeout $$(( $(TIMEOUT) + 60 )) $(COMPOSE) run --rm -T --interactive=false --user $$(id -u):$$(id -g) -e HOME=/tmp -v "$$PWD/work:/app/work" $(SERVICE) python3 -m $(SERVICE) e5 --out /app/$(RUN)/e5 --tag e5-draft-broken:$(STUDENT_ID) --build-timeout $(TIMEOUT) | tee $(RUN)/e5-console.log; test $${PIPESTATUS[0]} -eq 0
+	@echo "E5 证据目录：$(RUN)/e5"
 
 scan: | $(RUN)
 	python3 scripts/secret_scan.py . --history --image $(IMAGE) | tee $(RUN)/secret-scan.txt; test $${PIPESTATUS[0]} -eq 0
