@@ -1,0 +1,23 @@
+{
+  "iteration": "iter-01",
+  "strategy": "error-driven + context-driven",
+  "selection_rule": "R2_MINIMAL_TOOLCHAIN_THEN_ERROR_MATCH",
+  "selected_candidate": 1,
+  "matching_candidates": [
+    1
+  ],
+  "comparison_profile": "Both candidates keep the pinned FROM digest, WORKDIR, COPY, RUN make and CMD; only the package installation line differs.",
+  "raw_text_identical": false,
+  "candidate_sha256": {
+    "1": "ead5e02779e58e13aa3dfb105893464adf576c5dae533c1a273b97b3e4017073",
+    "2": "6a4d140656ccf87df59295ff64d33ba387fbedf8e5385d3b7c44178bed1e03f8"
+  },
+  "reason": "Candidate 1 installs exactly the tool named by the failing command (make) plus the compiler and libc headers the fixture needs, and it matches the error line directly. Candidate 2 installs build-essential, a broader metapackage that also works but exceeds the missing dependency. Minimal footprint plus direct error match selects candidate 1; candidate 2 is kept as a fallback for E6.",
+  "course_adaptation": "The two prompt strategies of D-05 are reproduced as two candidates. The selection step (D-06) applies an explicit teaching rule; it is not a reproduction of the paper's LLM-based selector.",
+  "r1_history_check": "Both candidates differ from the recorded failed Dockerfile by adding a dependency installation step; no previously built candidates were supplied in E5.",
+  "model_acquisition": "Human transfer to an OpenAI Codex conversation on 2026-11-03; the exact model version and generation parameters were not recorded.",
+  "validation_status": "NOT_BUILT",
+  "build_result": null,
+  "program_verification_result": null,
+  "note": "Selection is recorded here. Building, program verification and iteration belong to E6."
+}

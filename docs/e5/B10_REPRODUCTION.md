@@ -30,7 +30,8 @@ make e5
 
 - 本次使用单个课程编写的 C/Make 微型样例，用于复现 DRAFT 的“构建失败—错误反馈—候选生成”流程，不等同于重跑论文的全部项目数据集。
 - 提示词是课程适配版，保留了实际失败 Dockerfile 和构建日志，不声称为论文原始提示模板。
-- E5 记录两份候选的产生过程；自动构建、程序输出验证和迭代终止在 E6 完成。
+- 两条提示策略（D-05）各生成一个候选；候选选择（D-06）使用显式教学规则“最小依赖 + 直接命中错误行”，不是论文中 LLM 选择器的复现。
+- E5 记录候选与选择理由；自动构建、程序输出验证和迭代终止在 E6 完成。
 
 ## 执行结果
 
@@ -46,6 +47,12 @@ make e5
 
 ## 两份候选的复现记录
 
-将两份实际生成的提示分别交给 OpenAI Codex（GPT-5-based），日期为 2026-11-03，未使用 API 批量调用。错误驱动回复显式安装 `make gcc libc6-dev`；加入 README 的上下文驱动回复安装 `build-essential`。原始回复、提示摘要和“无人工修改”记录位于 `devops-e5-deliverables/b10/model-responses/`。
+将两份实际生成的提示分别交给 OpenAI Codex，日期为 2026-11-03，未使用 API 批量调用；具体模型版本未记录。错误驱动回复显式安装 `make gcc libc6-dev`；加入 README 的上下文驱动回复安装 `build-essential`。原始回复、提示摘要和“无人工修改”记录位于 `devops-e5-deliverables/b10/model-responses/`。
 
-E5 只保存候选生成记录，未宣称候选已通过构建和程序验证。这两项属于 E6。
+## 候选与选择
+
+- `candidate-01.Dockerfile`：错误驱动，选定。安装的正是失败命令缺失的 `make`，外加该样例需要的编译器与 libc 头文件。
+- `candidate-02.Dockerfile`：上下文驱动，保留为 E6 备选。`build-essential` 范围更宽，超出缺失依赖。
+- 候选哈希、选择规则、历史去重检查与 `validation_status: NOT_BUILT` 见 `iter-01/candidates/decision.json`；两份来源记录按课程模板 `templates/候选来源记录.json` 的字段填写。
+
+E5 只保存候选与选择记录，未宣称候选已通过构建和程序验证。这两项属于 E6。

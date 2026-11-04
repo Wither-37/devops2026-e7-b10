@@ -1,0 +1,14 @@
+{
+  "provider": "OpenAI Codex",
+  "model_version": "未记录",
+  "date": "2026-11-03",
+  "prompt_path": "evidence/20261103-133150/iter-01/prompt-error-driven.txt",
+  "raw_response_path": "model-responses/error-driven-response.md",
+  "candidate_path": "evidence/20261103-133150/iter-01/candidates/candidate-01.Dockerfile",
+  "candidate_sha256": "ead5e02779e58e13aa3dfb105893464adf576c5dae533c1a273b97b3e4017073",
+  "manual_changes": [
+    "Removed the Markdown code fence when extracting the reply into the .Dockerfile file; instruction content otherwise unchanged."
+  ],
+  "selection_reason": "Selected: installs the missing make, plus gcc and libc headers, matching the failing command directly and keeping the installed footprint minimal.",
+  "is_recorded_replay": false
+}

@@ -6,7 +6,8 @@
   },
   "interaction_date": "2026-11-03",
   "provider": "OpenAI",
-  "model": "Codex (GPT-5-based)",
+  "model": "未记录",
+  "model_note": "The user supplied only the platform name (OpenAI Codex); the exact model version and generation parameters were not recorded.",
   "acquisition": "Manual conversation using prompts generated from the real cloud build; no API call",
   "interactions": [
     {
@@ -26,5 +27,26 @@
       "manual_edits": false
     }
   ],
-  "selection": "Pending E6 build and program verification"
+  "candidates": [
+    {
+      "candidate_id": 1,
+      "strategy": "error-driven",
+      "path": "../evidence/20261103-133150/iter-01/candidates/candidate-01.Dockerfile",
+      "sha256": "ead5e02779e58e13aa3dfb105893464adf576c5dae533c1a273b97b3e4017073",
+      "source_record": "../evidence/20261103-133150/iter-01/candidates/candidate-01-source.json"
+    },
+    {
+      "candidate_id": 2,
+      "strategy": "context-driven",
+      "path": "../evidence/20261103-133150/iter-01/candidates/candidate-02.Dockerfile",
+      "sha256": "6a4d140656ccf87df59295ff64d33ba387fbedf8e5385d3b7c44178bed1e03f8",
+      "source_record": "../evidence/20261103-133150/iter-01/candidates/candidate-02-source.json"
+    }
+  ],
+  "selection": {
+    "selected_candidate": 1,
+    "rule": "R2_MINIMAL_TOOLCHAIN_THEN_ERROR_MATCH",
+    "record": "../evidence/20261103-133150/iter-01/candidates/decision.json",
+    "validation_status": "NOT_BUILT"
+  }
 }

@@ -1,0 +1,14 @@
+{
+  "provider": "OpenAI Codex",
+  "model_version": "未记录",
+  "date": "2026-11-03",
+  "prompt_path": "evidence/20261103-133150/iter-01/prompt-context-driven.txt",
+  "raw_response_path": "model-responses/context-driven-response.md",
+  "candidate_path": "evidence/20261103-133150/iter-01/candidates/candidate-02.Dockerfile",
+  "candidate_sha256": "6a4d140656ccf87df59295ff64d33ba387fbedf8e5385d3b7c44178bed1e03f8",
+  "manual_changes": [
+    "Removed the Markdown code fence when extracting the reply into the .Dockerfile file; instruction content otherwise unchanged."
+  ],
+  "selection_reason": "Not selected in E5: build-essential is broader than the missing dependency. Kept as the E6 fallback candidate.",
+  "is_recorded_replay": false
+}
