@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "trace_id": "e6-b-d05559136ee14b1bb5cf6790844b1f0b",
+  "baseline_failure": "MISSING_MAKE",
+  "fixed_build_exit_code": 0,
+  "verify_exit_code": 0,
+  "verified_output": "hello E3",
+  "candidate_sha256": "ead5e02779e58e13aa3dfb105893464adf576c5dae533c1a273b97b3e4017073",
+  "image_id": "sha256:ec0abd284d3a32406d1c7c070896b3b1a11775558150b7254bfd192c730f3942",
+  "scope": "Saved evidence consistency; does not independently rerun builds"
+}

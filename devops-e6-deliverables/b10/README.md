@@ -20,6 +20,15 @@
 
 配套：`draft e6` CLI、`make e6` 目标、`scripts/verify_e6_b_evidence.py` 证据校验脚本、单元测试。
 
+## 执行结果
+
+2026-11-04 在课程云主机（Ubuntu 22.04.5 / Docker 29.1.3）执行 `make e6`：
+
+- 第一轮构建：退出码 1，`MISSING_MAKE`（`make: not found`）
+- 第二轮构建：退出码 0，镜像 `sha256:ec0abd284d3a32406d1c7c070896b3b1a11775558150b7254bfd192c730f3942`
+- 运行验证：同一镜像 ID、`--network none`、退出码 0、输出 `hello E3`
+- 校验脚本：`passed: true`，`trace_id=e6-b-d05559136ee14b1bb5cf6790844b1f0b`
+
 ## 运行
 
 ```sh
@@ -27,21 +36,21 @@ make e6
 make e6 CANDIDATE=devops-e5-deliverables/b10/evidence/20261103-133150/iter-01/candidates/candidate-02.Dockerfile
 ```
 
-## 证据索引（生成后填写）
+## 证据索引
+
+目录：`evidence/20261104-232948-e6/`
 
 | 文件 | 用途 |
 | --- | --- |
-| `iter-01/build-stdout.log`、`iter-01/build-stderr.log` | 第一次构建原始日志（预期 make 缺失） |
+| `iter-01/build-stderr.log` | 第一次构建原始日志（`/bin/sh: 1: make: not found`，exit 127） |
 | `iter-01/Dockerfile` | 第一次构建的固定输入 |
-| `iter-02/Dockerfile` | 候选 Dockerfile |
-| `iter-02/build-stdout.log`、`iter-02/build-stderr.log` | 候选构建日志 |
+| `iter-02/Dockerfile` | 选定的候选 Dockerfile（`candidate-01`） |
+| `iter-02/build-stderr.log` | 候选构建日志（安装 make/gcc/libc6-dev） |
 | `iter-02/image-inspect.json` | 镜像 inspect 原始输出 |
-| `verify.log`、`verify-stderr.log` | 同镜像运行输出与错误 |
-| `result.json` | 两轮退出码、失败分类、镜像 ID、验证结论、`trace_id` |
-| `verify-container-id.txt`、`cleanup.log` | 容器清理记录 |
+| `verify.log`、`verify-stderr.log` | 同镜像运行输出（`hello E3`）与错误 |
+| `result.json` | 两轮退出码、失败分类、镜像 ID、验证结论、`trace_id`、耗时 |
+| `verify-container-id.txt`、`cleanup-stderr.log` | 容器 ID 与清理记录（`--rm` 已移除，`docker rm` 报 `No such container`） |
+| `e6-verify.json` | 宿主侧证据校验结果（`passed: true`） |
+| `SHA256SUMS` | 上述证据的完整性摘要 |
 
-## 状态
-
-- 代码与单元测试完成（本地 33 项通过）。
-- 真实构建与运行验证待云主机执行：本机无 Docker，`result.json` 与镜像证据尚未生成。
-- 详细方法与差异见 `docs/e6/B10_MVP.md`。
+详细方法与差异见 `docs/e6/B10_MVP.md`。

@@ -33,6 +33,8 @@ make e6 CANDIDATE=devops-e5-deliverables/b10/evidence/20261103-133150/iter-01/ca
 
 判定口径：第一轮必须失败且分类为 `MISSING_MAKE`；候选只允许新增 `RUN`，FROM 的 digest 固定不变；第二轮构建成功；同一镜像 ID 运行退出码 0 且输出 `hello E3`。证据保存在 `work/<时间>/e6/`，`make e6` 末尾自动运行 `scripts/verify_e6_b_evidence.py` 复核。方法、差异与当前状态见 [`docs/e6/B10_MVP.md`](docs/e6/B10_MVP.md)。
 
+2026-11-04 已在课程云主机（Ubuntu 22.04.5 / Docker 29.1.3）执行通过：第一次构建 `MISSING_MAKE`，第二次构建 exit 0，同一镜像 `sha256:ec0abd28…` 运行输出 `hello E3`，证据见 [`devops-e6-deliverables/b10/evidence/20261104-232948-e6/`](devops-e6-deliverables/b10/evidence/20261104-232948-e6/)。
+
 ## 第一次使用
 
 ```sh
