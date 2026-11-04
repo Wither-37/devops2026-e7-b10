@@ -19,7 +19,19 @@ make e5
 - `error-localization.json`：从真实日志提取的错误行。
 - `prompt-error-driven.txt` 和 `prompt-context-driven.txt`：错误驱动与加入项目说明的两份提示词。
 
-E5 只到“复现失败、生成提示、保存两份模型原始回复”。候选 Dockerfile 的自动构建、验证和迭代属于 E6。
+E5 只到“复现失败、生成提示、保存两份模型原始回复与候选”。候选的构建、验证由 E6 完成，归档见 [`devops-e5-deliverables/b10/`](devops-e5-deliverables/b10/README.md)。
+
+## E6 B10 DRAFT MVP
+
+E6 在 `services/draft/` 中实现 `autobuild`：校验 E5 选定的候选，执行两轮真实构建，再用同一镜像在 `--network none` 下运行并校验输出。
+
+```sh
+make e6
+# 换候选
+make e6 CANDIDATE=devops-e5-deliverables/b10/evidence/20261103-133150/iter-01/candidates/candidate-02.Dockerfile
+```
+
+判定口径：第一轮必须失败且分类为 `MISSING_MAKE`；候选只允许新增 `RUN`，FROM 的 digest 固定不变；第二轮构建成功；同一镜像 ID 运行退出码 0 且输出 `hello E3`。证据保存在 `work/<时间>/e6/`，`make e6` 末尾自动运行 `scripts/verify_e6_b_evidence.py` 复核。方法、差异与当前状态见 [`docs/e6/B10_MVP.md`](docs/e6/B10_MVP.md)。
 
 ## 第一次使用
 
@@ -42,16 +54,17 @@ make all
 | `make test` | 容器内运行单元测试 | test.log |
 | `make smoke` | 用 E3 样例做冒烟测试 | smoke.json |
 | `make e5` | 复现 DRAFT 缺少 make 的构建失败并准备提示 | build-retry.log、result-retry.json、error-localization.json、两份 prompt |
+| `make e6` | 候选校验、两轮构建与同镜像运行验证 | iter-01/、iter-02/、verify.log、result.json、e6-verify.json |
 | `make scan` | 密钥检查（工作区、Git 历史、镜像） | secret-scan.txt |
 | `make all` | 以上五步 | 同一个证据目录 |
 | `make shell` | 进入服务容器；仓库的 `work/` 挂到容器的 `/app/work`，在那里保存的文件退出后仍保留 | — |
 | `make lock` | 修改 requirements-dev.in 后重新生成锁文件 | requirements-dev.lock |
 
-预期：`make test` 的 4 个测试全部通过；`make smoke` 输出 `"passed": true`，`Dockerfile.broken` 故意构建失败，`build_exit_code` 非零，`make_error_line` 保留含 `make: not found` 的关键行；`make scan` 显示"未发现问题"。`log_tail` 只保留末尾几行，不保证包含这条关键行。E5 仍须重新保存完整原始构建日志和退出码。
+预期：`make test` 全部测试通过（当前代码 33 个）；`make smoke` 输出 `"passed": true`，`Dockerfile.broken` 故意构建失败，`build_exit_code` 非零，`make_error_line` 保留含 `make: not found` 的关键行；`make e6` 返回 0 且 `result.json` 为 `SUCCEEDED`；`make scan` 显示"未发现问题"。`log_tail` 只保留末尾几行，不保证包含这条关键行。
 
 ## 约定
 
-- Python 基础镜像、Docker 客户端镜像和冒烟样例均通过镜像站按 digest 固定；更换时须核验 digest 与架构，并在提交说明中写明来源。服务镜像从 `docker:cli` 复制客户端，不在容器里另装 Docker 引擎；`docker_server` 记录的是宿主机引擎版本。
+- Python 基础镜像、Docker 客户端镜像和冒烟样例均通过镜像站按 digest 固定；更换时须核验 digest 与架构，并在提交说明里写明来源。服务镜像从 `docker:cli` 复制客户端，不在容器里另装 Docker 引擎；`docker_server` 记录的是宿主机引擎版本。
 - 新增 Python 依赖：写进 `requirements-dev.in`，执行 `make lock`，两个文件一起提交。
 - 密钥只放在 `.env`（权限 600），不提交、不进镜像、不打印到日志。
 - E4 每名组员各自在学号目录运行一次 `make all`，记录成功的 `work/<时间>/` 和所测源码 SHA，再与另一名组员对照。`work/` 默认不提交；E4 不要求个人创建分支、提交或合并。后续课程若要求提交原始证据，另按当时要求处理。

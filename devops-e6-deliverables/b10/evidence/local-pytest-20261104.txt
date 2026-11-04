@@ -1,0 +1,26 @@
+E6 单元测试记录（本地运行，非云主机容器）
+
+日期：2026-11-04
+环境：Windows-11-10.0.26200 / Python 3.13.7 / pytest 9.1.1
+代码：services/draft（与本次提交内容一致）
+命令：python -m pytest -v
+
+说明：
+- 本机没有 Docker（WSL 内也没有），本文只覆盖不需要 Docker 的单元测试与编排测试，
+  docker 命令一律用桩替代，不代表真实构建。
+- pytest 默认以 0o700 创建临时目录，本机沙箱策略会拒绝再次列目录；本次运行用临时
+  conftest 覆盖 tmp_path，该 conftest 不提交，测试代码与提交内容相同。
+- 真实的两轮构建与同镜像运行验证需在云主机执行 `make e6`，结果另存证据目录。
+============================= test session starts =============================
+platform win32 -- Python 3.13.7, pytest-9.1.1, pluggy-1.6.0
+rootdir: C:\Users\SMILE\OneDrive\�ɥ������\deepseek-harness\default-workspace\_e6run\draft-svc
+configfile: pytest.ini
+testpaths: tests
+plugins: anyio-4.14.1
+collected 33 items
+
+tests\test_autobuild.py ................                                 [ 48%]
+tests\test_cli.py ....                                                   [ 60%]
+tests\test_e6_workflow.py .............                                  [100%]
+
+============================= 33 passed in 0.59s ==============================
