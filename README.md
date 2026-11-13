@@ -46,6 +46,9 @@ make e7
 产出 `work/<时间>/e7/gate-result.json` 与 `results.csv`；`--inject-bad-oracle` 可故意让 `success` 失败，演示门禁会拦截。方法、判定口径与差异见 [`docs/e7/B10_VERIFICATION.md`](docs/e7/B10_VERIFICATION.md)。
 
 2026-11-13 已在课程云主机（Ubuntu 22.04.5 / Docker 29.1.3）执行通过：容器内 41 项测试、五个场景全部 `passed=true`，`gate-result.json` 为 `passed=true`；门禁自检按预期返回 1。证据见 [`devops-e7-deliverables/b10/evidence/20261113-211219-e7/`](devops-e7-deliverables/b10/evidence/20261113-211219-e7/)。
+## C05/C06 GitLab 流水线与合并门禁
+
+`.gitlab-ci.yml` 在项目已有的 `linux-docker` 运行器上执行 `unit-tests` 与 `secret-scan`；正常、失败、恢复三次真实运行与合并门禁现状见 [`docs/cicd/B10_C05_C06.md`](docs/cicd/B10_C05_C06.md)。
 ## 第一次使用
 
 ```sh

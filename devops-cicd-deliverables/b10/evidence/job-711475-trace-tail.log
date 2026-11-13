@@ -1,0 +1,81 @@
+2026-11-13T13:53:09.937380Z 00O [0KRunning with gitlab-runner 19.5.3 (33227fd4)[0;m
+2026-11-13T13:53:09.937393Z 00O [0K  on linux-docker D4Cxz9WoY, system ID: r_nZIhUiKJAvXX[0;m
+2026-11-13T13:53:09.937395Z 00O [0K  UUID: 019fb868-82ec-71d4-8f7d-70ad12847b90[0;m
+2026-11-13T13:53:09.937399Z 00O [0K  feature flags: FF_NETWORK_PER_BUILD:true[0;m
+2026-11-13T13:53:09.937416Z 00O [0K[36;1mResolving secrets[0;m[0;m
+2026-11-13T13:53:09.937651Z 00O section_start:1794577989:prepare_executor
+[0K
+2026-11-13T13:53:09.937653Z 00O+[0K[36;1mPreparing the "docker" executor[0;m[0;m
+2026-11-13T13:53:09.948080Z 00O [0KUsing Docker executor with image python:3.13-slim@sha256:f82c96458eedc847b233e582eb31336f4954b39cae020b6dcf5b3ed0e5cbcd74 ...[0;m
+2026-11-13T13:53:10.220652Z 00O [0KUsing effective pull policy of [always] for container python:3.13-slim@sha256:f82c96458eedc847b233e582eb31336f4954b39cae020b6dcf5b3ed0e5cbcd74[0;m
+2026-11-13T13:53:10.221260Z 00O [0KPulling docker image python:3.13-slim@sha256:f82c96458eedc847b233e582eb31336f4954b39cae020b6dcf5b3ed0e5cbcd74 ...[0;m
+2026-11-13T13:53:10.246547Z 00O [0KUsing docker image sha256:766526d7df273580d690fca6c0bccdc4f988c70f4062ed999d18998ad560edc1 for python:3.13-slim@sha256:f82c96458eedc847b233e582eb31336f4954b39cae020b6dcf5b3ed0e5cbcd74 with digest python@sha256:f82c96458eedc847b233e582eb31336f4954b39cae020b6dcf5b3ed0e5cbcd74 ...[0;m
+2026-11-13T13:53:10.246560Z 00O section_end:1794577990:prepare_executor
+[0K
+2026-11-13T13:53:10.246694Z 00O+section_start:1794577990:prepare_script
+[0K
+2026-11-13T13:53:10.246698Z 00O+[0K[36;1mPreparing environment[0;m[0;m
+2026-11-13T13:53:10.247386Z 00O [0KUsing effective pull policy of [always] for container sha256:925e216a7c7f5cca366a734f683207e8e2137a918e7f2c8ce7d67bc79166b544[0;m
+2026-11-13T13:53:10.366679Z 01O Running on runner-d4cxz9woy-project-24798-concurrent-0 via 381c79f00a7e...
+2026-11-13T13:53:10.369927Z 01O Running on CPU: Intel(R) Xeon(R) Platinum 8358 CPU @ 2.60GHz (avx, avx2, avx512f)
+2026-11-13T13:53:10.448103Z 00O section_end:1794577990:prepare_script
+[0K
+2026-11-13T13:53:10.448633Z 00O+section_start:1794577990:get_sources
+[0K
+2026-11-13T13:53:10.448637Z 00O+[0K[36;1mGetting source from Git repository[0;m[0;m
+2026-11-13T13:53:10.604193Z 01O [32;1mGitaly correlation ID: 01M7AJXZZFG52FTD50RDT7Y4Y5[0;m
+2026-11-13T13:53:10.609773Z 01O [32;1mFetching changes...[0;m
+2026-11-13T13:53:10.612197Z 01O Initialized empty Git repository in /builds/devops2026/devops2026/.git/
+2026-11-13T13:53:10.614054Z 01O [32;1mCreated fresh repository.[0;m
+2026-11-13T13:53:11.318711Z 01O [32;1mChecking out 716702bc as detached HEAD (ref is ci/b10-demo-failure)...[0;m
+2026-11-13T13:53:11.392463Z 01O 
+2026-11-13T13:53:11.392475Z 01O [32;1mSkipping Git submodules setup[0;m
+2026-11-13T13:53:11.471496Z 00O section_end:1794577991:get_sources
+[0K
+2026-11-13T13:53:11.472666Z 00O+section_start:1794577991:step_script
+[0K
+2026-11-13T13:53:11.472675Z 00O+[0K[36;1mExecuting "step_script" stage of the job script[0;m[0;m
+2026-11-13T13:53:11.472690Z 00O [0KUsing effective pull policy of [always] for container python:3.13-slim@sha256:f82c96458eedc847b233e582eb31336f4954b39cae020b6dcf5b3ed0e5cbcd74[0;m
+2026-11-13T13:53:11.473362Z 00O [0KUsing docker image sha256:766526d7df273580d690fca6c0bccdc4f988c70f4062ed999d18998ad560edc1 for python:3.13-slim@sha256:f82c96458eedc847b233e582eb31336f4954b39cae020b6dcf5b3ed0e5cbcd74 with digest python@sha256:f82c96458eedc847b233e582eb31336f4954b39cae020b6dcf5b3ed0e5cbcd74 ...[0;m
+2026-11-13T13:53:11.604812Z 01O [32;1m$ python -V[0;m
+2026-11-13T13:53:11.606289Z 01O Python 3.13.14
+2026-11-13T13:53:11.606448Z 01O [32;1m$ pip install --no-cache-dir pytest==9.1.1[0;m
+2026-11-13T13:53:12.942230Z 01O Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple
+2026-11-13T13:53:13.319337Z 01O Collecting pytest==9.1.1
+2026-11-13T13:53:13.357040Z 01O   Downloading pytest-9.1.1-py3-none-any.whl (386 kB)
+2026-11-13T13:53:13.463215Z 01O Collecting iniconfig>=1.0.1 (from pytest==9.1.1)
+2026-11-13T13:53:13.496549Z 01O   Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+2026-11-13T13:53:13.537523Z 01O Collecting packaging>=22 (from pytest==9.1.1)
+2026-11-13T13:53:13.570271Z 01O   Downloading packaging-26.3-py3-none-any.whl (129 kB)
+2026-11-13T13:53:13.618142Z 01O Collecting pluggy<2,>=1.5 (from pytest==9.1.1)
+2026-11-13T13:53:13.652693Z 01O   Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+2026-11-13T13:53:13.761548Z 01O Collecting pygments>=2.7.2 (from pytest==9.1.1)
+2026-11-13T13:53:13.795439Z 01O   Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+2026-11-13T13:53:13.891887Z 01O      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 20.8 MB/s  0:00:00
+2026-11-13T13:53:13.917890Z 01O Installing collected packages: pygments, pluggy, packaging, iniconfig, pytest
+2026-11-13T13:53:14.929485Z 01O 
+2026-11-13T13:53:14.930729Z 01O Successfully installed iniconfig-2.3.1 packaging-26.3 pluggy-1.7.0 pygments-2.21.0 pytest-9.1.1
+2026-11-13T13:53:14.930945Z 01E WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+2026-11-13T13:53:14.999873Z 01O [32;1m$ mkdir -p artifacts[0;m
+2026-11-13T13:53:15.001017Z 01O [32;1m$ cd services/draft[0;m
+2026-11-13T13:53:15.001020Z 01O [32;1m$ pytest -q --junitxml="$CI_PROJECT_DIR/artifacts/unit-tests.xml"[0;m
+2026-11-13T13:53:15.429214Z 01O .........................................                                [100%]
+2026-11-13T13:53:15.666231Z 00O section_end:1794577995:step_script
+[0K
+2026-11-13T13:53:15.666953Z 00O+section_start:1794577995:upload_artifacts_on_success
+[0K
+2026-11-13T13:53:15.666959Z 00O+[0K[36;1mUploading artifacts for successful job[0;m[0;m
+2026-11-13T13:53:15.836296Z 01O [32;1mUploading artifacts...[0;m
+2026-11-13T13:53:15.881500Z 01E artifacts/unit-tests.xml: found 1 matching artifact files and directories[0;m 
+2026-11-13T13:53:16.115011Z 01E Uploading artifacts as "archive" to coordinator... 201 Created[0;m  correlation_id[0;m=01M7AJY63X8H34V7ZP3GG7X5NN id[0;m=711475 status[0;m=201 token[0;m=eyJraWQiO
+2026-11-13T13:53:16.162448Z 01O [32;1mUploading artifacts...[0;m
+2026-11-13T13:53:16.206706Z 01E artifacts/unit-tests.xml: found 1 matching artifact files and directories[0;m 
+2026-11-13T13:53:16.387538Z 01E Uploading artifacts as "junit" to coordinator... 201 Created[0;m  correlation_id[0;m=01M7AJY6E215SPZR31A8E3TXWP id[0;m=711475 status[0;m=201 token[0;m=eyJraWQiO
+2026-11-13T13:53:16.457543Z 00O section_end:1794577996:upload_artifacts_on_success
+[0K
+2026-11-13T13:53:16.457871Z 00O+section_start:1794577996:cleanup_file_variables
+[0K
+2026-11-13T13:53:16.457875Z 00O+[0K[36;1mCleaning up project directory and file based variables[0;m[0;m
+2026-11-13T13:53:16.685069Z 00O section_end:1794577996:cleanup_file_variables
+[0K
+2026-11-13T13:53:16.840561Z 00O [32;1mJob succeeded[0;m

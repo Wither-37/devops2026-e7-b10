@@ -1,0 +1,303 @@
+{
+  "protected_main": {
+    "id": 23499,
+    "name": "main",
+    "push_access_levels": [
+      {
+        "id": 24163,
+        "access_level": 40,
+        "access_level_description": "Maintainers",
+        "deploy_key_id": null,
+        "user_id": null,
+        "group_id": null,
+        "member_role_id": null,
+        "member_role_name": null
+      }
+    ],
+    "merge_access_levels": [
+      {
+        "id": 24039,
+        "access_level": 40,
+        "access_level_description": "Maintainers",
+        "user_id": null,
+        "group_id": null,
+        "member_role_id": null,
+        "member_role_name": null
+      }
+    ],
+    "allow_force_push": false,
+    "unprotect_access_levels": [],
+    "code_owner_approval_required": false,
+    "inherited": false
+  },
+  "project_gate": {
+    "only_allow_merge_if_pipeline_succeeds": false,
+    "only_allow_merge_if_all_discussions_are_resolved": false,
+    "merge_method": "merge",
+    "default_branch": "main"
+  },
+  "normal": [
+    {
+      "pipeline": 353043,
+      "status": "success",
+      "sha": "4aad959a",
+      "web_url": "https://git.nju.edu.cn/devops2026/devops2026/-/pipelines/353043",
+      "created_at": "2026-11-13T21:41:51.681+08:00",
+      "jobs": [
+        {
+          "id": 711460,
+          "name": "secret-scan",
+          "status": "success",
+          "failure_reason": null,
+          "web_url": "https://git.nju.edu.cn/devops2026/devops2026/-/jobs/711460"
+        },
+        {
+          "id": 711459,
+          "name": "unit-tests",
+          "status": "success",
+          "failure_reason": null,
+          "web_url": "https://git.nju.edu.cn/devops2026/devops2026/-/jobs/711459"
+        }
+      ]
+    },
+    {
+      "pipeline": 353042,
+      "status": "failed",
+      "sha": "dca9a3f3",
+      "web_url": "https://git.nju.edu.cn/devops2026/devops2026/-/pipelines/353042",
+      "created_at": "2026-11-13T21:39:45.370+08:00",
+      "jobs": [
+        {
+          "id": 711458,
+          "name": "secret-scan",
+          "status": "failed",
+          "failure_reason": "script_failure",
+          "web_url": "https://git.nju.edu.cn/devops2026/devops2026/-/jobs/711458"
+        },
+        {
+          "id": 711457,
+          "name": "unit-tests",
+          "status": "success",
+          "failure_reason": null,
+          "web_url": "https://git.nju.edu.cn/devops2026/devops2026/-/jobs/711457"
+        }
+      ]
+    },
+    {
+      "pipeline": 353041,
+      "status": "failed",
+      "sha": "ab219ee5",
+      "web_url": "https://git.nju.edu.cn/devops2026/devops2026/-/pipelines/353041",
+      "created_at": "2026-11-13T21:36:14.571+08:00",
+      "jobs": [
+        {
+          "id": 711456,
+          "name": "secret-scan",
+          "status": "failed",
+          "failure_reason": "script_failure",
+          "web_url": "https://git.nju.edu.cn/devops2026/devops2026/-/jobs/711456"
+        },
+        {
+          "id": 711455,
+          "name": "unit-tests",
+          "status": "success",
+          "failure_reason": null,
+          "web_url": "https://git.nju.edu.cn/devops2026/devops2026/-/jobs/711455"
+        }
+      ]
+    }
+  ],
+  "failure_recovery": [
+    {
+      "pipeline": 353051,
+      "status": "success",
+      "sha": "716702bc",
+      "web_url": "https://git.nju.edu.cn/devops2026/devops2026/-/pipelines/353051",
+      "created_at": "2026-11-13T21:53:06.311+08:00",
+      "jobs": [
+        {
+          "id": 711476,
+          "name": "secret-scan",
+          "status": "success",
+          "failure_reason": null,
+          "web_url": "https://git.nju.edu.cn/devops2026/devops2026/-/jobs/711476"
+        },
+        {
+          "id": 711475,
+          "name": "unit-tests",
+          "status": "success",
+          "failure_reason": null,
+          "web_url": "https://git.nju.edu.cn/devops2026/devops2026/-/jobs/711475"
+        }
+      ]
+    },
+    {
+      "pipeline": 353048,
+      "status": "failed",
+      "sha": "e2b1b65c",
+      "web_url": "https://git.nju.edu.cn/devops2026/devops2026/-/pipelines/353048",
+      "created_at": "2026-11-13T21:50:09.816+08:00",
+      "jobs": [
+        {
+          "id": 711469,
+          "name": "secret-scan",
+          "status": "skipped",
+          "failure_reason": null,
+          "web_url": "https://git.nju.edu.cn/devops2026/devops2026/-/jobs/711469"
+        },
+        {
+          "id": 711468,
+          "name": "unit-tests",
+          "status": "failed",
+          "failure_reason": "script_failure",
+          "web_url": "https://git.nju.edu.cn/devops2026/devops2026/-/jobs/711468"
+        }
+      ]
+    }
+  ],
+  "merge_request_5": {
+    "id": 16439,
+    "iid": 5,
+    "project_id": 24798,
+    "title": "B10 E7 gate baseline check (CI demo)",
+    "description": null,
+    "state": "opened",
+    "created_at": "2026-11-13T21:51:45.027+08:00",
+    "updated_at": "2026-11-13T21:56:41.151+08:00",
+    "merged_by": null,
+    "merge_user": null,
+    "merged_at": null,
+    "closed_by": null,
+    "closed_at": null,
+    "target_branch": "main",
+    "source_branch": "ci/b10-demo-failure",
+    "user_notes_count": 0,
+    "upvotes": 0,
+    "downvotes": 0,
+    "author": {
+      "id": 12004,
+      "username": "smileHan",
+      "public_email": null,
+      "name": "han xiao",
+      "state": "active",
+      "locked": false,
+      "avatar_url": "https://secure.gravatar.com/avatar/6c3d2324762509d26be51eee3004c49042cf7600e6bf05a35731c8f78f4b3f6b?s=80&d=identicon",
+      "web_url": "https://git.nju.edu.cn/smileHan",
+      "bot": false
+    },
+    "assignees": [],
+    "assignee": null,
+    "reviewers": [],
+    "source_project_id": 24798,
+    "target_project_id": 24798,
+    "labels": [],
+    "draft": false,
+    "imported": false,
+    "imported_from": "none",
+    "work_in_progress": false,
+    "milestone": null,
+    "merge_when_pipeline_succeeds": false,
+    "merge_status": "can_be_merged",
+    "detailed_merge_status": "mergeable",
+    "merge_after": null,
+    "sha": "716702bc899fcc75bdecb1acba103131eeb660f2",
+    "merge_commit_sha": null,
+    "squash_commit_sha": null,
+    "discussion_locked": null,
+    "should_remove_source_branch": null,
+    "force_remove_source_branch": false,
+    "prepared_at": "2026-11-13T21:51:46.739+08:00",
+    "reference": "!5",
+    "references": {
+      "short": "!5",
+      "relative": "!5",
+      "full": "devops2026/devops2026!5"
+    },
+    "web_url": "https://git.nju.edu.cn/devops2026/devops2026/-/merge_requests/5",
+    "time_stats": {
+      "time_estimate": 0,
+      "total_time_spent": 0,
+      "human_time_estimate": null,
+      "human_total_time_spent": null
+    },
+    "squash": false,
+    "squash_on_merge": false,
+    "task_completion_status": {
+      "count": 0,
+      "completed_count": 0
+    },
+    "has_conflicts": false,
+    "blocking_discussions_resolved": true,
+    "approvals_before_merge": null,
+    "subscribed": true,
+    "changes_count": "466",
+    "latest_build_started_at": "2026-11-13T21:53:09.890+08:00",
+    "latest_build_finished_at": "2026-11-13T21:56:28.036+08:00",
+    "first_deployed_to_production_at": null,
+    "pipeline": {
+      "id": 353051,
+      "iid": 12,
+      "project_id": 24798,
+      "sha": "716702bc899fcc75bdecb1acba103131eeb660f2",
+      "ref": "ci/b10-demo-failure",
+      "status": "success",
+      "source": "push",
+      "created_at": "2026-11-13T21:53:06.311+08:00",
+      "updated_at": "2026-11-13T21:56:28.044+08:00",
+      "web_url": "https://git.nju.edu.cn/devops2026/devops2026/-/pipelines/353051"
+    },
+    "head_pipeline": {
+      "id": 353051,
+      "iid": 12,
+      "project_id": 24798,
+      "sha": "716702bc899fcc75bdecb1acba103131eeb660f2",
+      "ref": "ci/b10-demo-failure",
+      "status": "success",
+      "source": "push",
+      "created_at": "2026-11-13T21:53:06.311+08:00",
+      "updated_at": "2026-11-13T21:56:28.044+08:00",
+      "web_url": "https://git.nju.edu.cn/devops2026/devops2026/-/pipelines/353051",
+      "before_sha": "e2b1b65cfd22f48f5c7cd9d0c7f21244eb80dcb8",
+      "tag": false,
+      "yaml_errors": null,
+      "user": {
+        "id": 12004,
+        "username": "smileHan",
+        "public_email": null,
+        "name": "han xiao",
+        "state": "active",
+        "locked": false,
+        "avatar_url": "https://secure.gravatar.com/avatar/6c3d2324762509d26be51eee3004c49042cf7600e6bf05a35731c8f78f4b3f6b?s=80&d=identicon",
+        "web_url": "https://git.nju.edu.cn/smileHan"
+      },
+      "started_at": "2026-11-13T21:53:09.890+08:00",
+      "finished_at": "2026-11-13T21:56:28.036+08:00",
+      "committed_at": null,
+      "duration": 197,
+      "queued_duration": 3,
+      "coverage": null,
+      "detailed_status": {
+        "icon": "status_success",
+        "text": "Passed",
+        "label": "passed",
+        "group": "success",
+        "tooltip": "passed",
+        "has_details": true,
+        "details_path": "/devops2026/devops2026/-/pipelines/353051",
+        "illustration": null,
+        "favicon": "/assets/ci_favicons/favicon_status_success-8451333011eee8ce9f2ab25dc487fe24a8758c694827a582f17f42b0a90446a2.png"
+      },
+      "archived": false
+    },
+    "diff_refs": {
+      "base_sha": "f065b07c0152760bb86e11a471f881f9e0cb4a6c",
+      "head_sha": "716702bc899fcc75bdecb1acba103131eeb660f2",
+      "start_sha": "f065b07c0152760bb86e11a471f881f9e0cb4a6c"
+    },
+    "merge_error": null,
+    "first_contribution": false,
+    "user": {
+      "can_merge": false
+    }
+  }
+}
