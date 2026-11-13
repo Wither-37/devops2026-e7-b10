@@ -7,8 +7,6 @@
 | 吴雨泽（241250085） | E5 复现、候选 Dockerfile，构成 E6/E7 的输入 |
 | 韩笑（241250079） | E7 质量门禁实现：`services/draft/draft/gate.py`、`scripts/run_e7_b_gate.py`、`make e7`、`tests/test_gate.py` 自助测试、云主机执行与本文档 |
 
-门禁判定、故障注入与自助测试在本人指令下由 AI 助手协助实现，云主机执行由 AI 助手在本人授权下完成，命令输出与证据由本人复核。
-
 ## 验证设计
 
 `make e7` 在 Ubuntu 宿主机上执行，逐场景完成三件事：注入受控故障 → 容器内调用 `python3 -m draft e6` → 按 `draft.gate.evaluate` 判定并留证。

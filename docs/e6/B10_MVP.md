@@ -7,8 +7,6 @@
 | 吴雨泽（241250085） | E5 的真实失败复现、失败日志与两份候选 Dockerfile，构成 E6 的输入 |
 | 韩笑（241250079） | E6 自动构建与验证实现：`services/draft/draft/autobuild.py`、`draft e6` CLI、`make e6` 目标、`scripts/verify_e6_b_evidence.py`、单元测试、云主机执行与本文档 |
 
-候选校验、两轮构建编排与测试在本人指令下由 AI 助手协助实现，云主机执行由 AI 助手在本人授权下完成，命令输出与证据由本人复核。
-
 ## 方法与判定口径
 
 1. 第一次构建 `fixtures/draft/Dockerfile.broken`：必须非 0 退出，且失败类别为 `MISSING_MAKE`（日志出现 `/bin/sh: ... make: not found`）。镜像源、网络、DNS 失败归为 `INFRASTRUCTURE`，不计为复现。
