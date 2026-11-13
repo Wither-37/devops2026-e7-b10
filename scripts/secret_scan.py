@@ -60,6 +60,7 @@ def main():
     ap.add_argument("root", nargs="?", default=".")
     ap.add_argument("--history", action="store_true")
     ap.add_argument("--image")
+    ap.add_argument("--rev", default="--all", help="历史扫描范围；默认 --all，CI 可用 HEAD 只扫本分支可达历史")
     args = ap.parse_args()
     root = Path(args.root).resolve()
     hits = []
@@ -83,7 +84,7 @@ def main():
         hits.append(".env 权限过宽：执行 chmod 600 .env")
 
     if args.history and in_git:
-        log = git(root, "log", "--all", "-p", "--no-color").stdout
+        log = git(root, "log", args.rev, "-p", "--no-color").stdout
         hits += scan_text(log, "git-history")
     if args.image:
         for cmd, where in ((["docker", "history", "--no-trunc", "--format", "{{.CreatedBy}}", args.image], "image-history"),

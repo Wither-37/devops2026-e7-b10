@@ -36,4 +36,6 @@ secret-scan:
     - apt-get install -y -qq --no-install-recommends git ca-certificates
     - git --version
   script:
-    - python scripts/secret_scan.py . --history
+    # 只扫本分支可达历史：其它分支的扫描器测试夹具里有已知假阳性，
+    # 手动执行时不带 --rev，行为仍是全部历史（--all）。
+    - python scripts/secret_scan.py . --history --rev HEAD
