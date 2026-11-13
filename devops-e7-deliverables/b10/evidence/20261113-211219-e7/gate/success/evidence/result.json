@@ -1,0 +1,73 @@
+{
+  "status": "SUCCEEDED",
+  "detector": "DRAFT_E6_AUTOBUILD",
+  "trace_id": "e6-b-369940e0bc1044d3a26667226120ada1",
+  "candidate_source": "Manual model response replayed from E5; no model/API call in this command",
+  "candidate_sha256": "ead5e02779e58e13aa3dfb105893464adf576c5dae533c1a273b97b3e4017073",
+  "attempts": [
+    {
+      "iteration": 1,
+      "tag": "e6-draft:369940e0bc1044d3a26667226120ada1-1",
+      "command": [
+        "docker",
+        "build",
+        "--progress=plain",
+        "-f",
+        "/evidence/iter-01/Dockerfile",
+        "-t",
+        "e6-draft:369940e0bc1044d3a26667226120ada1-1",
+        "/evidence/project"
+      ],
+      "dockerfile_sha256": "e3a8a0b8cd3f526f49af8c54b954f5d1ee7f8da508362949fcdc185e81d4a03d",
+      "build_exit_code": 1,
+      "failure_class": "MISSING_MAKE"
+    },
+    {
+      "iteration": 2,
+      "tag": "e6-draft:369940e0bc1044d3a26667226120ada1-2",
+      "command": [
+        "docker",
+        "build",
+        "--progress=plain",
+        "-f",
+        "/evidence/iter-02/Dockerfile",
+        "-t",
+        "e6-draft:369940e0bc1044d3a26667226120ada1-2",
+        "/evidence/project"
+      ],
+      "dockerfile_sha256": "ead5e02779e58e13aa3dfb105893464adf576c5dae533c1a273b97b3e4017073",
+      "build_exit_code": 0,
+      "image_id": "sha256:d3106a903bc3a0996af08132ee7bd0aefdcb5a500d7893938c6c3b4a4627d99f"
+    }
+  ],
+  "input_sha256": {
+    ".dockerignore": "4e2d01841cd05ae77ebcac6d7ed12f277fc7ab86506a5eb0186d2b7600e6487c",
+    "Dockerfile.broken": "e3a8a0b8cd3f526f49af8c54b954f5d1ee7f8da508362949fcdc185e81d4a03d",
+    "Makefile": "7ed3f5b85a10827cf4c177ee9fa9855b1c70166b5339e5da8e81f4decee74cc3",
+    "README.md": "706f5780103451757caa6327b11159989d0bbcd80688405a25e5f15eaa57c011",
+    "main.c": "05f3bcbf50c51513eb01dd78b3a9a4ae0a01115140fed7d1030cc47451807bc1"
+  },
+  "verification": {
+    "command": [
+      "docker",
+      "run",
+      "--rm",
+      "--network",
+      "none",
+      "--cpus",
+      "1",
+      "--memory",
+      "128m",
+      "--pids-limit",
+      "64",
+      "--cidfile",
+      "/evidence/verify-container-id.txt",
+      "sha256:d3106a903bc3a0996af08132ee7bd0aefdcb5a500d7893938c6c3b4a4627d99f"
+    ],
+    "exit_code": 0,
+    "expected_output": "hello E3",
+    "actual_output": "hello E3\n",
+    "output_matches": true
+  },
+  "elapsed_ms": 1194
+}

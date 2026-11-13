@@ -1,0 +1,7 @@
+case,passed,exit_code,workflow_status,trace_id,error
+unit-tests,True,0,,,
+success,True,0,SUCCEEDED,e6-b-369940e0bc1044d3a26667226120ada1,
+wrong-output,True,1,FAILED,e6-b-a6c502930b5b4145ae6f9ba1573a0fd0,
+invalid-candidate,True,1,FAILED,,
+build-failed,True,1,FAILED,e6-b-7d6ba370843d489ba2a7b58cca72f5b3,
+runtime-timeout,True,1,TIMED_OUT,e6-b-1127946c77a14a26ab2fb6c6ee2b493a,

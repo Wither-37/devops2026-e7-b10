@@ -46,6 +46,26 @@ python3 scripts/run_e7_b_gate.py --image e4-draft:241250079 --candidate <候选>
 - 每个失败场景的错误必须是"预期失败"而非环境故障：`build-failed` 要求日志出现注入的 `exit code: 23`，`runtime-timeout` 要求 `TIMED_OUT` 且容器 inspect 报 `No such container`；
 - `gate-result.json` 的 `passed` 为总判定，`results.csv` 为逐场景明细。
 
+## 执行结果（2026-11-13）
+
+- 主机：课程云主机，Ubuntu 22.04.5 LTS / x86_64 / Docker 29.1.3
+- 仓库：`/root/241250079/e7run`，分支 `e7-b10-draft-verification`，提交 `d5cd057`
+- 命令：`make e7`，run 目录 `work/20261113-211219/e7`
+- 服务测试：容器内 `41 passed`
+- 五个场景：`success`、`wrong-output`、`invalid-candidate`、`build-failed`、`runtime-timeout` 全部 `passed=true`
+- `gate-result.json`：`passed=true`；`results.csv` 六行（含 `unit-tests`）全部 `True`
+- 超时清理：`runtime-timeout/evidence/cleanup-check` 返回 `No such container`
+- 门禁自检：`--case success --inject-bad-oracle` 退出码 1、`passed=false`，证明门禁会拦截错误结果
+
+## 当前状态
+
+| 项目 | 状态 |
+| --- | --- |
+| 门禁判定逻辑 `draft/gate.py` | 完成 |
+| 门禁执行脚本 `scripts/run_e7_b_gate.py` | 完成 |
+| 自助测试 `tests/test_gate.py`（8 项） | 完成，容器内共 41 项测试通过 |
+| 五个真实场景 | 完成（2026-11-13，云主机） |
+| 证据归档 | `devops-e7-deliverables/b10/evidence/20261113-211219-e7/` |
 ## 与论文原型的差异
 
 - 使用单个课程样例与 E5 保存的候选，不覆盖论文数据集与统计结论；

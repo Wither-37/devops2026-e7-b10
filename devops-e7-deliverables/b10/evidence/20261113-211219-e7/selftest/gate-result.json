@@ -1,0 +1,23 @@
+{
+  "passed": false,
+  "image": "e4-draft:241250079",
+  "cases": [
+    {
+      "case": "unit-tests",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "case": "success",
+      "passed": false,
+      "exit_code": 0,
+      "error": "Intentional failing oracle: valid output was required to be different"
+    }
+  ],
+  "intentional_failure": true,
+  "selected_cases": [
+    "success"
+  ],
+  "build_timeout_seconds": 300,
+  "scope": "Recorded candidate replay for selected real workflow cases; not model generation or a three-project benchmark"
+}

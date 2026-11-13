@@ -1,0 +1,11 @@
+[
+  "docker",
+  "run",
+  "--rm",
+  "--network",
+  "none",
+  "--cidfile",
+  "/root/241250079/e7run/work/20261113-211219/e7/unit-tests/service-container-id.txt",
+  "e4-draft:241250079",
+  "pytest"
+]

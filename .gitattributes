@@ -1,9 +1,10 @@
 # Artifact hashes are calculated from the exact LF bytes stored in Git.
 devops-e2-deliverables/examples/artifact-fixtures/** -text
 
-# E5/E6 证据的 SHA-256 按 LF 字节计算；固定检出换行，避免 Windows 检出后摘要失配。
+# E5–E7 证据的 SHA-256 按原始字节计算；文本文件固定 LF，含 CR 的日志按二进制保存。
 devops-e5-deliverables/** text eol=lf
 devops-e6-deliverables/** text eol=lf
+devops-e7-deliverables/** text eol=lf
 
-# 证据日志含构建进度产生的 CR，按二进制保存，保证与原始字节哈希一致。
 devops-e6-deliverables/b10/evidence/** -text
+devops-e7-deliverables/b10/evidence/** -text

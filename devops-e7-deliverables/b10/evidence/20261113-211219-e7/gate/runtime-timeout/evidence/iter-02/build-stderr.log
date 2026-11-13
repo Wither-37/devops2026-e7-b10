@@ -1,0 +1,43 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 371B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for m.daocloud.io/docker.io/library/python@sha256:f82c96458eedc847b233e582eb31336f4954b39cae020b6dcf5b3ed0e5cbcd74
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 57B done
+#3 DONE 0.0s
+
+#4 [1/5] FROM m.daocloud.io/docker.io/library/python@sha256:f82c96458eedc847b233e582eb31336f4954b39cae020b6dcf5b3ed0e5cbcd74
+#4 resolve m.daocloud.io/docker.io/library/python@sha256:f82c96458eedc847b233e582eb31336f4954b39cae020b6dcf5b3ed0e5cbcd74 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 54B done
+#5 DONE 0.0s
+
+#6 [4/5] RUN apt-get update     && apt-get install -y --no-install-recommends make gcc libc6-dev     && rm -rf /var/lib/apt/lists/*
+#6 CACHED
+
+#7 [2/5] WORKDIR /work
+#7 CACHED
+
+#8 [3/5] COPY main.c Makefile ./
+#8 CACHED
+
+#9 [5/5] RUN make
+#9 CACHED
+
+#10 exporting to image
+#10 exporting layers done
+#10 exporting manifest sha256:0fe1d0ba7bdc41021ea5313a4451438b928e700fd48cf80f3af7acd9eb960efa 0.0s done
+#10 exporting config sha256:265b550586e70a23125a63243d1992f5adb27d6ec718424f0664e2c09854dfc0 0.0s done
+#10 exporting attestation manifest sha256:441f1da083c8570899957bf031efdebd072ae00a53a23dadced4f0d0174eaed9 0.0s done
+#10 exporting manifest list sha256:7ec154991ce626a3e236682add5a8f9347dde9068965e9bbb65bca077210c6d3
+#10 exporting manifest list sha256:7ec154991ce626a3e236682add5a8f9347dde9068965e9bbb65bca077210c6d3 0.0s done
+#10 naming to docker.io/library/e6-draft:1127946c77a14a26ab2fb6c6ee2b493a-2 done
+#10 unpacking to docker.io/library/e6-draft:1127946c77a14a26ab2fb6c6ee2b493a-2 done
+#10 DONE 0.1s

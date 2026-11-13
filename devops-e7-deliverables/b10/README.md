@@ -11,10 +11,19 @@
 ## 做了什么
 
 1. `services/draft/draft/gate.py`：门禁判定逻辑，纯函数，可单元测试；
-2. `scripts/run_e7_b_gate.py`：在宿主机逐场景注入故障、调用容器内 `draft e6`、校验证据并汇总；
+2. `scripts/run_e7_b_gate.py`：逐场景注入受控故障、调用容器内 `draft e6`、校验证据并汇总；
 3. `make e7`：一条命令跑完服务测试与五个场景，产出 `gate-result.json` 与 `results.csv`；
-4. `services/draft/tests/test_gate.py`：自助测试，验证门禁会拒绝错误结果；
+4. `services/draft/tests/test_gate.py`：8 项自助测试，验证门禁会拒绝错误结果；
 5. `--inject-bad-oracle`：故意让 `success` 判定失败，演示门禁拦截。
+
+## 执行结果
+
+2026-11-13 在课程云主机（Ubuntu 22.04.5 / Docker 29.1.3）执行 `make e7`：
+
+- 容器内服务测试：`41 passed`
+- 五个场景全部通过：`success`（SUCCEEDED）、`wrong-output`（正确拒绝）、`invalid-candidate`（构建前拒绝）、`build-failed`（exit 23 后停止）、`runtime-timeout`（TIMED_OUT 且容器已清理）
+- `gate-result.json` 的 `passed=true`
+- 自检：`--inject-bad-oracle` 退出码 1、`passed=false`
 
 ## 运行
 
@@ -22,18 +31,18 @@
 make e7
 ```
 
-证据目录：`work/<时间>/e7/`，包含：
+## 证据索引
 
-| 文件/目录 | 用途 |
+目录：`evidence/20261113-211219-e7/`
+
+| 路径 | 用途 |
 | --- | --- |
-| `image/` | 服务镜像 inspect 结果 |
-| `unit-tests/` | 容器内 pytest 日志与退出码 |
-| `success/`、`wrong-output/`、`invalid-candidate/`、`build-failed/`、`runtime-timeout/` | 每个场景的注入输入、命令、日志与工作流证据 |
-| `runtime-timeout/fault-injection.json` | 超时注入说明（延迟 10 秒、验证预算 1 秒） |
-| `runtime-timeout/evidence/cleanup-check/` | 超时容器清理核查 |
-| `gate-result.json` | 总判定与逐场景结果 |
-| `results.csv` | 逐场景明细表 |
+| `gate/` | 正式门禁运行：`gate-result.json`、`results.csv`、`image/`、`unit-tests/`、五个场景目录 |
+| `gate/runtime-timeout/fault-injection.json` | 超时注入说明（延迟 10 秒、验证预算 1 秒） |
+| `gate/runtime-timeout/evidence/cleanup-check/` | 超时容器清理核查（`No such container`） |
+| `selftest/` | 故意让 `success` 失败的自检运行，证明门禁会拦截 |
+| `SHA256SUMS` | 全部证据的完整性摘要 |
 
-## 判定标准
+各场景目录内含 `command.json`、`stdout.log`、`stderr.log`、`fixture/`、`candidate.Dockerfile` 与 `evidence/`（`iter-01`、`iter-02`、`result.json` 等）。
 
-服务测试通过 + 五个场景全部 `passed=true`，`make e7` 返回 0。详见 `docs/e7/B10_VERIFICATION.md`。
+详细判定口径与差异见 `docs/e7/B10_VERIFICATION.md`。

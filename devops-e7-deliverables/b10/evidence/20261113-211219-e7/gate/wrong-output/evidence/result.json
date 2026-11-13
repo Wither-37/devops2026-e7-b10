@@ -1,0 +1,74 @@
+{
+  "status": "FAILED",
+  "detector": "DRAFT_E6_AUTOBUILD",
+  "trace_id": "e6-b-a6c502930b5b4145ae6f9ba1573a0fd0",
+  "candidate_source": "Manual model response replayed from E5; no model/API call in this command",
+  "candidate_sha256": "ead5e02779e58e13aa3dfb105893464adf576c5dae533c1a273b97b3e4017073",
+  "attempts": [
+    {
+      "iteration": 1,
+      "tag": "e6-draft:a6c502930b5b4145ae6f9ba1573a0fd0-1",
+      "command": [
+        "docker",
+        "build",
+        "--progress=plain",
+        "-f",
+        "/evidence/iter-01/Dockerfile",
+        "-t",
+        "e6-draft:a6c502930b5b4145ae6f9ba1573a0fd0-1",
+        "/evidence/project"
+      ],
+      "dockerfile_sha256": "e3a8a0b8cd3f526f49af8c54b954f5d1ee7f8da508362949fcdc185e81d4a03d",
+      "build_exit_code": 1,
+      "failure_class": "MISSING_MAKE"
+    },
+    {
+      "iteration": 2,
+      "tag": "e6-draft:a6c502930b5b4145ae6f9ba1573a0fd0-2",
+      "command": [
+        "docker",
+        "build",
+        "--progress=plain",
+        "-f",
+        "/evidence/iter-02/Dockerfile",
+        "-t",
+        "e6-draft:a6c502930b5b4145ae6f9ba1573a0fd0-2",
+        "/evidence/project"
+      ],
+      "dockerfile_sha256": "ead5e02779e58e13aa3dfb105893464adf576c5dae533c1a273b97b3e4017073",
+      "build_exit_code": 0,
+      "image_id": "sha256:2773eb32f8db7beae1738e1c2bcd398c34346fd678adb1c6c1751d347163d445"
+    }
+  ],
+  "input_sha256": {
+    ".dockerignore": "4e2d01841cd05ae77ebcac6d7ed12f277fc7ab86506a5eb0186d2b7600e6487c",
+    "Dockerfile.broken": "e3a8a0b8cd3f526f49af8c54b954f5d1ee7f8da508362949fcdc185e81d4a03d",
+    "Makefile": "7ed3f5b85a10827cf4c177ee9fa9855b1c70166b5339e5da8e81f4decee74cc3",
+    "README.md": "706f5780103451757caa6327b11159989d0bbcd80688405a25e5f15eaa57c011",
+    "main.c": "05f3bcbf50c51513eb01dd78b3a9a4ae0a01115140fed7d1030cc47451807bc1"
+  },
+  "verification": {
+    "command": [
+      "docker",
+      "run",
+      "--rm",
+      "--network",
+      "none",
+      "--cpus",
+      "1",
+      "--memory",
+      "128m",
+      "--pids-limit",
+      "64",
+      "--cidfile",
+      "/evidence/verify-container-id.txt",
+      "sha256:2773eb32f8db7beae1738e1c2bcd398c34346fd678adb1c6c1751d347163d445"
+    ],
+    "exit_code": 0,
+    "expected_output": "intentionally wrong output",
+    "actual_output": "hello E3\n",
+    "output_matches": false
+  },
+  "error": "Program verification failed: nonzero exit or unexpected output",
+  "elapsed_ms": 1043
+}

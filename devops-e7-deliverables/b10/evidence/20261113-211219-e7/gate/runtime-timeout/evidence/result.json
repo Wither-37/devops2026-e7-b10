@@ -1,0 +1,52 @@
+{
+  "status": "TIMED_OUT",
+  "detector": "DRAFT_E6_AUTOBUILD",
+  "trace_id": "e6-b-1127946c77a14a26ab2fb6c6ee2b493a",
+  "candidate_source": "Manual model response replayed from E5; no model/API call in this command",
+  "candidate_sha256": "1837998f393466c6d77abd83695f17499fb8fc1abdd6089353e781ba8326338c",
+  "attempts": [
+    {
+      "iteration": 1,
+      "tag": "e6-draft:1127946c77a14a26ab2fb6c6ee2b493a-1",
+      "command": [
+        "docker",
+        "build",
+        "--progress=plain",
+        "-f",
+        "/evidence/iter-01/Dockerfile",
+        "-t",
+        "e6-draft:1127946c77a14a26ab2fb6c6ee2b493a-1",
+        "/evidence/project"
+      ],
+      "dockerfile_sha256": "057d90213994d65148403466cca32dce9c831564e2e4af1b6193ada88e63dcc2",
+      "build_exit_code": 1,
+      "failure_class": "MISSING_MAKE"
+    },
+    {
+      "iteration": 2,
+      "tag": "e6-draft:1127946c77a14a26ab2fb6c6ee2b493a-2",
+      "command": [
+        "docker",
+        "build",
+        "--progress=plain",
+        "-f",
+        "/evidence/iter-02/Dockerfile",
+        "-t",
+        "e6-draft:1127946c77a14a26ab2fb6c6ee2b493a-2",
+        "/evidence/project"
+      ],
+      "dockerfile_sha256": "1837998f393466c6d77abd83695f17499fb8fc1abdd6089353e781ba8326338c",
+      "build_exit_code": 0,
+      "image_id": "sha256:7ec154991ce626a3e236682add5a8f9347dde9068965e9bbb65bca077210c6d3"
+    }
+  ],
+  "input_sha256": {
+    ".dockerignore": "4e2d01841cd05ae77ebcac6d7ed12f277fc7ab86506a5eb0186d2b7600e6487c",
+    "Dockerfile.broken": "057d90213994d65148403466cca32dce9c831564e2e4af1b6193ada88e63dcc2",
+    "Makefile": "7ed3f5b85a10827cf4c177ee9fa9855b1c70166b5339e5da8e81f4decee74cc3",
+    "README.md": "706f5780103451757caa6327b11159989d0bbcd80688405a25e5f15eaa57c011",
+    "main.c": "05f3bcbf50c51513eb01dd78b3a9a4ae0a01115140fed7d1030cc47451807bc1"
+  },
+  "error": "Docker client command exceeded 1s",
+  "elapsed_ms": 1879
+}
