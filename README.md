@@ -35,6 +35,15 @@ make e6 CANDIDATE=devops-e5-deliverables/b10/evidence/20261103-133150/iter-01/ca
 
 2026-11-04 已在课程云主机（Ubuntu 22.04.5 / Docker 29.1.3）执行通过：第一次构建 `MISSING_MAKE`，第二次构建 exit 0，同一镜像 `sha256:ec0abd28…` 运行输出 `hello E3`，证据见 [`devops-e6-deliverables/b10/evidence/20261104-232948-e6/`](devops-e6-deliverables/b10/evidence/20261104-232948-e6/)。
 
+## E7 B10 DRAFT 验证
+
+E7 用 `scripts/run_e7_b_gate.py` 逐场景注入受控故障，在容器内调用 `draft e6`，再按 `draft.gate.evaluate` 判定并留证：`success`、`wrong-output`、`invalid-candidate`、`build-failed`、`runtime-timeout`，另有容器内服务测试。
+
+```sh
+make e7
+```
+
+产出 `work/<时间>/e7/gate-result.json` 与 `results.csv`；`--inject-bad-oracle` 可故意让 `success` 失败，演示门禁会拦截。方法、判定口径与差异见 [`docs/e7/B10_VERIFICATION.md`](docs/e7/B10_VERIFICATION.md)。
 ## 第一次使用
 
 ```sh
@@ -57,12 +66,13 @@ make all
 | `make smoke` | 用 E3 样例做冒烟测试 | smoke.json |
 | `make e5` | 复现 DRAFT 缺少 make 的构建失败并准备提示 | build-retry.log、result-retry.json、error-localization.json、两份 prompt |
 | `make e6` | 候选校验、两轮构建与同镜像运行验证 | iter-01/、iter-02/、verify.log、result.json、e6-verify.json |
+| `make e7` | 五个真实场景 + 服务测试的质量门禁 | gate-result.json、results.csv、各场景日志 |
 | `make scan` | 密钥检查（工作区、Git 历史、镜像） | secret-scan.txt |
 | `make all` | 以上五步 | 同一个证据目录 |
 | `make shell` | 进入服务容器；仓库的 `work/` 挂到容器的 `/app/work`，在那里保存的文件退出后仍保留 | — |
 | `make lock` | 修改 requirements-dev.in 后重新生成锁文件 | requirements-dev.lock |
 
-预期：`make test` 全部测试通过（当前代码 33 个）；`make smoke` 输出 `"passed": true`，`Dockerfile.broken` 故意构建失败，`build_exit_code` 非零，`make_error_line` 保留含 `make: not found` 的关键行；`make e6` 返回 0 且 `result.json` 为 `SUCCEEDED`；`make scan` 显示"未发现问题"。`log_tail` 只保留末尾几行，不保证包含这条关键行。
+预期：`make test` 全部测试通过（当前代码 41 个）；`make smoke` 输出 `"passed": true`，`Dockerfile.broken` 故意构建失败，`build_exit_code` 非零，`make_error_line` 保留含 `make: not found` 的关键行；`make e6` 返回 0 且 `result.json` 为 `SUCCEEDED`；`make scan` 显示"未发现问题"。`log_tail` 只保留末尾几行，不保证包含这条关键行。
 
 ## 约定
 

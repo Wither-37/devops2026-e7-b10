@@ -6,6 +6,7 @@
   python3 -m draft e6 --candidate work/candidate/candidate-01.Dockerfile --out work/e6-01
 
 E5 复现真实失败并准备提示词；E6 校验候选、执行两轮构建并做同镜像运行验证。
+E7 的判定逻辑在 draft.gate，由 scripts/run_e7_b_gate.py 调用。
 """
 import argparse
 import json
@@ -49,15 +50,19 @@ def main(argv=None):
         print(json.dumps(result, ensure_ascii=False, indent=2))
         return 0 if result["passed"] else 1
     if args.cmd == "e6":
-        result = auto_build(
-            args.fixture,
-            args.candidate,
-            args.out,
-            expected_output=args.expected_output,
-            build_timeout=args.build_timeout,
-            verify_timeout=args.verify_timeout,
-            tag_prefix=args.tag_prefix,
-        )
+        try:
+            result = auto_build(
+                args.fixture,
+                args.candidate,
+                args.out,
+                expected_output=args.expected_output,
+                build_timeout=args.build_timeout,
+                verify_timeout=args.verify_timeout,
+                tag_prefix=args.tag_prefix,
+            )
+        except ValueError as exc:
+            # 候选被拒绝等前置错误：保留 FAILED 语义，便于 E7 门禁按 JSON 判定。
+            result = {"status": "FAILED", "error": str(exc)}
         print(json.dumps(result, ensure_ascii=False, indent=2))
         return 0 if result["status"] == "SUCCEEDED" else 1
     result = reproduce(args.fixture, args.out, args.tag, args.build_timeout)
