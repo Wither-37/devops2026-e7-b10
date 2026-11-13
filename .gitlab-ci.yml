@@ -1,0 +1,35 @@
+# C05/C06：B10 DRAFT 流水线。
+# 运行器 linux-docker 没有 tag；只依赖 Python 与 PyPI 镜像，不要求 Docker。
+stages:
+  - test
+  - security
+
+default:
+  image: python:3.13-slim@sha256:f82c96458eedc847b233e582eb31336f4954b39cae020b6dcf5b3ed0e5cbcd74
+  before_script:
+    - python -V
+
+variables:
+  GIT_DEPTH: "0"
+  PIP_DISABLE_PIP_VERSION_CHECK: "1"
+  PIP_INDEX_URL: "https://pypi.tuna.tsinghua.edu.cn/simple"
+
+unit-tests:
+  stage: test
+  script:
+    - pip install --no-cache-dir pytest==9.1.1
+    - mkdir -p artifacts
+    - cd services/draft
+    - pytest -q --junitxml="$CI_PROJECT_DIR/artifacts/unit-tests.xml"
+  artifacts:
+    when: always
+    expire_in: 1 week
+    paths:
+      - artifacts/unit-tests.xml
+    reports:
+      junit: artifacts/unit-tests.xml
+
+secret-scan:
+  stage: security
+  script:
+    - python scripts/secret_scan.py . --history
