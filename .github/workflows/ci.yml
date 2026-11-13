@@ -1,0 +1,38 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  unit-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install pytest
+        run: pip install --disable-pip-version-check pytest==9.1.1
+      - name: Run unit tests
+        run: |
+          mkdir -p artifacts
+          cd services/draft
+          python -m pytest -q --junitxml="$GITHUB_WORKSPACE/artifacts/unit-tests.xml"
+      - name: Upload JUnit report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: unit-tests
+          path: artifacts/unit-tests.xml
+          if-no-files-found: error
+
+  secret-scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Scan tree and branch history
+        run: python3 scripts/secret_scan.py . --history --rev HEAD
