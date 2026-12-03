@@ -12,3 +12,5 @@ work/
 .pytest_cache/
 artifacts/
 logs/
+
+data/
