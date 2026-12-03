@@ -6,6 +6,10 @@ from unittest.mock import patch
 import pipeline
 import server
 
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'e8e10'))
+from lab import fixture, scan, patch as lab_patch, commit as lab_commit
+
 class Contracts(unittest.TestCase):
     def report(self):return {'schema_version':'e11e12-1','kind':'incremental-check','commit':'a'*40,'status':'SUCCEEDED'}
     def test_accept_current_report(self):pipeline.check_envelope(self.report(),'a'*40,'incremental-check')
@@ -47,5 +51,43 @@ class Contracts(unittest.TestCase):
             store=server.Store(Path(d)/'jobs')
             with self.assertRaises(ValueError):store.submit({'mode':'e11-a','repo':str(Path(d)),'base':'a','target':'b'},'k')
             store.pool.shutdown()
+
+class StudentE11E12B(unittest.TestCase):
+    def test_macro_style_patch_edits_definition_line(self):
+        # E11 自主任务 B：把同样修改扩展到 macro 风格，核对补丁位置在 DEPS 定义行。
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / 'sample'
+            fixture(p, 'macro')
+            report = scan(p)
+            report['findings'] = [{'type': 'MISSING', 'target': 'main.o', 'dependency': 'config.h'}]
+            diff, edits = lab_patch(p, report)
+            self.assertEqual(edits[0]['style'], 'macro')
+            self.assertIn('+DEPS = main.c unused.h config.h', diff)
+            self.assertNotIn('main.o: $(DEPS) config.h', diff)
+            self.assertNotIn('config.h', (p / 'Makefile').read_text())
+
+    def test_mixed_style_patch_keeps_macro_reference(self):
+        # E11 自主任务 B：mixed 风格保留宏引用，只在目标行增补。
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / 'sample'
+            fixture(p, 'mixed')
+            report = scan(p)
+            report['findings'] = [{'type': 'MISSING', 'target': 'main.o', 'dependency': 'config.h'}]
+            diff, edits = lab_patch(p, report)
+            self.assertEqual(edits[0]['style'], 'mixed')
+            self.assertIn('+main.o: main.c $(HEADERS) config.h', diff)
+            self.assertIn('$(HEADERS)', (p / 'Makefile').read_text())
+
+    def test_stale_report_stops_repair(self):
+        # 两组共同自主任务：修改报告 commit 后应记录 STALE_REPORT，停止修复。
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / 'sample'
+            fixture(p)
+            report = scan(p)
+            report['commit'] = '0' * 40
+            with self.assertRaisesRegex(ValueError, 'STALE_REPORT'):
+                lab_patch(p, report)
+            self.assertNotIn('config.h', (p / 'Makefile').read_text())
+
 
 if __name__=='__main__':unittest.main()

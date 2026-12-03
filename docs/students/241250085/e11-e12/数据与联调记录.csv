@@ -1,5 +1,5 @@
 ﻿实验,数据来源,仓库,base_commit,target_commit,job_id,trace_id,报告路径,补丁路径,结果
-E11-A,,,,,,,,,
-E11-B,,,,,,,,,
-E12固定样例,,,,,,,,,
-E12真实项目,,,,,,,,,
+E11-A,课程生成样例,integration-sample/repo,bcbebefb27ddce5b88465cce31c42010713992ec,37862ae64015bb77e824ac7bdba9c920d42bd516,-,-,-,-,由 E12 内部覆盖 full-check/incremental-check
+E11-B,课程生成样例,integration-sample/repo,bcbebefb27ddce5b88465cce31c42010713992ec,37862ae64015bb77e824ac7bdba9c920d42bd516,job-de5a12089287443da8406ab1f68d3066,trace-f633d407cf7149ee8a877194a9cc3a8a,work/e11-b-01/result.json,work/e11-b-01/candidate.patch,SUCCEEDED
+E12固定样例,课程生成样例,integration-sample/repo,bcbebefb27ddce5b88465cce31c42010713992ec,37862ae64015bb77e824ac7bdba9c920d42bd516,job-f5ab66c34a7a4864be030d1559d297f3,trace-31e9bb160ff148ddb4afedd9487876a5,work/e12-01/result.json,work/e12-01/candidate.patch,SUCCEEDED
+E12真实项目,,,,,,,,,未执行（可选扩展项）
