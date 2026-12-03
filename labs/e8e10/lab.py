@@ -115,10 +115,12 @@ def validate(p, patchfile, evidence, fail_test=False):
         checks['no_missing']=not any(f['type']=='MISSING' for f in recheck['findings'])
     except (ValueError,subprocess.TimeoutExpired) as ex: error=str(ex)
     accepted=bool(checks) and all(checks.values()) and error is None
+    # failed_checks: 已执行且为False的检查名；异常中断的检查不在其中，原因看error。
+    failed=[k for k,v in checks.items() if not v]
     # Source remains untouched until all checks pass. Evidence sandbox is retained.
     if accepted: (p/'Makefile').write_bytes((sandbox/'Makefile').read_bytes())
     unchanged=(p/'Makefile').read_bytes()==before
-    result={'accepted':accepted,'checks':checks,'error':error,'source_unchanged':unchanged,'rollback':not accepted and unchanged}
+    result={'accepted':accepted,'checks':checks,'failed_checks':failed,'error':error,'source_unchanged':unchanged,'rollback':not accepted and unchanged}
     save(evidence/'validation.json',result);return result
 
 def buildchecker(p,out):
