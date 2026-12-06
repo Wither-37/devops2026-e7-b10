@@ -31,11 +31,17 @@ def commit(p, msg):
     run(['git','add','.'],p); run(['git','commit','-m',msg],p)
     return run(['git','rev-parse','HEAD'],p).strip()
 
+def object_sources(p):
+    names = {source.name for source in p.glob('*.c')}
+    if names not in ({'main.c'}, {'main.c', 'helper.c'}):
+        raise ValueError('UNSUPPORTED_PROJECT: expected explicit main/helper object rules')
+    return [(name[:-2] + '.o', name) for name in ('main.c', 'helper.c') if name in names]
+
 def declarations(p):
     text=(p/'Makefile').read_text()
     variables=dict(re.findall(r'^(\w+)\s*=\s*(.*)$',text,re.M))
     graph={}
-    for target in ['main.o','helper.o']:
+    for target, _ in object_sources(p):
         m=re.search(r'^'+re.escape(target)+r': ([^\n]*)$',text,re.M)
         if not m: raise ValueError('UNSUPPORTED_RULE '+target)
         dep=m[1]
@@ -54,7 +60,7 @@ def scan(p, old=None):
          'recipes':[l for l in (p/'Makefile').read_text().splitlines() if l.startswith('\t')],
          'flags':flags,'compiler':run(['gcc','--version'],p).splitlines()[0]}
     actual={}; refreshed=[]; reused=[]
-    for target,source in [('main.o','main.c'),('helper.o','helper.c')]:
+    for target,source in object_sources(p):
         if old and old['key']==key and target in old['actual']:
             actual[target]=old['actual'][target]; reused.append(target)
         else:
@@ -94,7 +100,8 @@ def patch(p,report):
     diff=''.join(difflib.unified_diff(original.splitlines(True),changed.splitlines(True),fromfile='a/Makefile',tofile='b/Makefile'))
     return diff,edits
 
-def validate(p, patchfile, evidence, fail_test=False):
+def validate(p, patchfile, evidence, fail_test=False, *, expected_output='1',
+             changed_header='config.h', changed_contents='#define VALUE 2\n', changed_output='2'):
     evidence.mkdir(parents=True); before=(p/'Makefile').read_bytes()
     sandbox=evidence/'sandbox'; shutil.copytree(p,sandbox,ignore=shutil.ignore_patterns('.git','*.o','app'))
     run(['git','init','-b','main'],sandbox)
@@ -106,11 +113,11 @@ def validate(p, patchfile, evidence, fail_test=False):
         run(['git','apply','--check',str(patchfile.resolve())],sandbox); checks['patch_applies']=True
         run(['git','apply',str(patchfile.resolve())],sandbox)
         log=run(['make','clean'],sandbox)+run(['make','app'],sandbox);(evidence/'build.log').write_text(log);checks['build']=True
-        output=run(['./app'],sandbox).strip(); checks['test']=output==('99' if fail_test else '1')
+        output=run(['./app'],sandbox).strip(); checks['test']=output==('99' if fail_test else expected_output)
         # Real header-change build checks the originally broken incremental behavior.
-        time.sleep(1.05); (sandbox/'config.h').write_text('#define VALUE 2\n')
+        time.sleep(1.05); (sandbox/changed_header).write_text(changed_contents)
         (evidence/'incremental.log').write_text(run(['make','app'],sandbox))
-        checks['header_change']=run(['./app'],sandbox).strip()=='2'
+        checks['header_change']=run(['./app'],sandbox).strip()==changed_output
         recheck=scan(sandbox); save(evidence/'recheck.json',recheck)
         checks['no_missing']=not any(f['type']=='MISSING' for f in recheck['findings'])
     except (ValueError,subprocess.TimeoutExpired) as ex: error=str(ex)

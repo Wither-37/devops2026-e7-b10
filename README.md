@@ -49,6 +49,30 @@ make e7
 ## C05/C06 GitLab 流水线与合并门禁
 
 `.gitlab-ci.yml` 在项目已有的 `linux-docker` 运行器上执行 `unit-tests` 与 `secret-scan`；正常、失败、恢复三次真实运行与合并门禁现状见 [`docs/cicd/B10_C05_C06.md`](docs/cicd/B10_C05_C06.md)。
+
+## E13–E14 交叉测试与候选发布
+
+E13 新增 A→B 当次报告交接、传输哈希校验和运行证据密钥扫描；E14 新增 BuildChecker、EChecker、DRAFT、MDFixer 四服务 Compose 编排。先运行不依赖 Docker 的契约门禁：
+
+```sh
+python3 -m py_compile labs/e11e12/pipeline.py labs/e13e14/*.py
+python3 -m unittest discover -s labs/e11e12 -p 'test_*.py' -v
+python3 -m unittest discover -s labs/e13e14/tests -p 'test_*.py' -v
+```
+
+四服务固定样例在已完成 E11–E12 `build` 和 `prepare` 的 Linux 仓库中运行：
+
+```sh
+export E14_ROOT="$PWD" E14_IMAGE=course-e11e12:241250085
+docker compose -f labs/e13e14/compose.yaml -p e14-241250085 up -d --wait
+python3 labs/e13e14/orchestrate.py \
+  --request data/integration-sample/e12.json \
+  --out work/e14-compose-sample-01
+python3 labs/e13e14/scan_runtime_logs.py work/e14-compose-sample-01
+docker compose -f labs/e13e14/compose.yaml -p e14-241250085 down
+```
+
+固定样例只用于流程回归。E13 门禁还需要配对双方实际项目的 C1–C8 记录和教师隐藏测试摘要；这些通过后才能将 `v0.9-rc` 标记为已发布。
 ## 第一次使用
 
 ```sh

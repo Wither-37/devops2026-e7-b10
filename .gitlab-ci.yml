@@ -29,6 +29,13 @@ unit-tests:
     reports:
       junit: artifacts/unit-tests.xml
 
+e13e14-contracts:
+  stage: test
+  script:
+    - python -m py_compile labs/e11e12/pipeline.py labs/e13e14/*.py
+    - cd labs/e11e12 && python -m unittest test_contract.Contracts test_a10_integration -v && cd ../..
+    - python -m unittest discover -s labs/e13e14/tests -p 'test_*.py' -v
+
 secret-scan:
   stage: security
   before_script:

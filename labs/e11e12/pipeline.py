@@ -10,7 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(ROOT / 'labs/e8e10'), str(ROOT / 'labs/e11e12/vendor'), '/app']
-from lab import scan, patch, validate
+from lab import scan, patch, validate, object_sources
 
 class Failure(ValueError):
     def __init__(self, code, message):
@@ -41,6 +41,21 @@ def load_artifact(path, expected_sha256):
         raise Failure('ARTIFACT_HASH_MISMATCH','Artifact content changed during transfer')
     return json.loads(data)
 
+def load_fixed_report(path, expected_sha256=None):
+    data=path.read_bytes()
+    if expected_sha256 is not None:
+        if not re.fullmatch(r'[0-9a-f]{64}', expected_sha256):
+            raise Failure('ARTIFACT_HASH_MISMATCH','Expected a lowercase SHA-256 digest')
+        if hashlib.sha256(data).hexdigest() != expected_sha256:
+            raise Failure('ARTIFACT_HASH_MISMATCH','Fixed report content changed during transfer')
+    try:
+        report=json.loads(data)
+    except (UnicodeDecodeError, json.JSONDecodeError) as ex:
+        raise Failure('INVALID_REPORT','Fixed report is not valid UTF-8 JSON') from ex
+    if not isinstance(report, dict):
+        raise Failure('INVALID_REPORT','Fixed report must be a JSON object')
+    return report
+
 def command(argv, cwd, log):
     log.parent.mkdir(parents=True, exist_ok=True)
     p = subprocess.run(argv, cwd=cwd, capture_output=True, text=True, timeout=120)
@@ -49,14 +64,15 @@ def command(argv, cwd, log):
         raise Failure('COMMAND_FAILED', f'{argv[0]} failed; see {log.name}')
     return p.stdout.strip()
 
-def snapshot(repo, revision, dest, logs):
+def snapshot(repo, revision, dest, logs, profile):
     sha = command(['git','rev-parse','--verify',revision+'^{commit}'], repo, logs/(dest.name+'-resolve.log'))
     command(['git','clone','--no-hardlinks','--no-checkout',str(repo),str(dest)], repo, logs/(dest.name+'-clone.log'))
     command(['git','checkout','--detach',sha], dest, logs/(dest.name+'-checkout.log'))
     # E8-E10 profile; fail early instead of silently ignoring other targets.
     names = {p.name for p in dest.glob('*.c')}
-    if names != {'main.c','helper.c'} or not (dest/'config.h').is_file():
-        raise Failure('UNSUPPORTED_PROJECT', 'Expected main.c/helper.c/config.h and explicit Make rules')
+    expected = {'main.c'} if profile == 'a10-e3' else {'main.c', 'helper.c'}
+    if names != expected or not (dest/'config.h').is_file():
+        raise Failure('UNSUPPORTED_PROJECT', f'Expected {sorted(expected)}, config.h and explicit Make rules')
     return sha
 
 def full(project, folder):
@@ -92,13 +108,18 @@ def execute(request, out, job_id=None):
         if not repo.is_dir():
             raise Failure('INVALID_REQUEST','Repository missing')
         base=out/'base-project'; target=out/'target-project'
-        base_sha=snapshot(repo,request['base'],base,out/'logs')
-        target_sha=snapshot(repo,request['target'],target,out/'logs')
+        profile=request.get('profile','course')
+        if profile not in ('course','a10-e3'):
+            raise Failure('UNSUPPORTED_PROJECT','Unknown project profile')
+        base_sha=snapshot(repo,request['base'],base,out/'logs',profile)
+        target_sha=snapshot(repo,request['target'],target,out/'logs',profile)
         result.update(base_commit=base_sha,target_commit=target_sha)
         if mode in ('e11-b','e12'):
             from draft.autobuild import auto_build
             candidate=Path(request['candidate']).resolve()
-            draft=auto_build(target,candidate,out/'draft-build',request.get('expected_output','1'),timeout=request.get('build_timeout',600))
+            draft=auto_build(target,candidate,out/'draft-build',request.get('expected_output','1'),
+                             timeout=request.get('build_timeout',600),
+                             broken_file=(ROOT/'labs/e11e12/a10-e3/Dockerfile.broken' if profile=='a10-e3' else None))
             if draft['status']!='SUCCEEDED':
                 raise Failure('DRAFT_FAILED',draft.get('error','Inspect draft-build logs'))
             stage('draft',target_sha,draft,[out/'draft-build/result.json'])
@@ -106,7 +127,7 @@ def execute(request, out, job_id=None):
             base_full=full(base,out/'baseline-full')
             old=scan(base)
             edges=json.loads((out/'baseline-full/actual-graph.json').read_text())
-            projected={t:sorted({e['dependency'] for e in edges if e['target']==t}) for t in ('main.o','helper.o')}
+            projected={t:sorted({e['dependency'] for e in edges if e['target']==t}) for t, _ in object_sources(base)}
             if projected != old['actual']:
                 raise Failure('GRAPH_MISMATCH','BuildChecker baseline differs from GCC observations')
             old['actual']=projected
@@ -122,7 +143,7 @@ def execute(request, out, job_id=None):
         else:
             # E11-B still consumes a fixed MD input, separately from A's live output.
             fixed=Path(request['fixed_report'])
-            envelope=json.loads(fixed.read_text(encoding='utf-8'))
+            envelope=load_fixed_report(fixed,request.get('fixed_report_sha256'))
             check_envelope(envelope,target_sha,'fixed-md')
             current=envelope['data']
             if current.get('commit') != target_sha:
@@ -132,7 +153,7 @@ def execute(request, out, job_id=None):
         if mode in ('e11-b','e12'):
             reference=result['stages'][-1]['artifact']
             md_envelope=load_artifact(out/(md_envelope['kind']+'.json'),reference['sha256'])
-            check_envelope(md_envelope,target_sha)
+            check_envelope(md_envelope,target_sha,'incremental-check' if mode=='e12' else 'fixed-md')
             current=md_envelope['data']
             before=(target/'Makefile').read_bytes()
             diff,edits=patch(target,current)
@@ -141,7 +162,10 @@ def execute(request, out, job_id=None):
             patchfile=out/'candidate.patch';patchfile.write_text(diff,encoding='utf-8')
             save(out/'repair-plan.json',edits)
             stage('repair',target_sha,{'edits':edits,'input_report':artifact(out/(md_envelope['kind']+'.json'),out,job_id)},[patchfile,out/'repair-plan.json'])
-            verdict=validate(target,patchfile,out/'validation')
+            options=(dict(expected_output='12',changed_header='feature.h',
+                          changed_contents='#define FEATURE 3\n',changed_output='13')
+                     if profile=='a10-e3' else {})
+            verdict=validate(target,patchfile,out/'validation',**options)
             if not verdict['accepted']:
                 raise Failure('REPAIR_REJECTED',str(verdict))
             final=full(target,out/'final-full')
