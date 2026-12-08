@@ -7,6 +7,8 @@ def save(p, data):
     p.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
 
 def run(cmd, cwd):
+    if cmd[0]=='git':
+        cmd=['git','-c','safe.directory='+str(Path(cwd).resolve()),*cmd[1:]]
     p=subprocess.run(cmd,cwd=cwd,text=True,capture_output=True,timeout=30)
     if p.returncode: raise ValueError('COMMAND_FAILED '+repr(cmd)+'\n'+p.stdout+p.stderr)
     return p.stdout
